@@ -1,0 +1,40 @@
+{
+  "targets": {
+    "stripe-api": {
+      "lastCheckedAt": "2026-12-06T21:00:02.491Z",
+      "lastStatus": 304,
+      "sha256": "7cff4cc46d0654101a36a3302f7544640f5f73e4f3cad6f264f0e23c19fa1776",
+      "etag": "W/\"66ba08254f450bce0bd8d29a246d321c5884608896a23c223994bc75bc4a0a92\"",
+      "lastModified": null
+    },
+    "openai-api": {
+      "lastCheckedAt": "2026-12-06T21:00:02.491Z",
+      "lastStatus": 200,
+      "sha256": "8c58a651176a4e154b2e59c21aea12d1ac84fd4a5d10af82b39e83f3febed12e",
+      "etag": null,
+      "lastModified": null
+    },
+    "github-rest": {
+      "lastCheckedAt": "2026-12-06T21:00:02.491Z",
+      "lastStatus": 304,
+      "sha256": "b3bed8edc0032a53f48c0ee90aa4f99a5895bf1b2123193f17e7554aadf0d6ec",
+      "etag": "W/\"72430044000265dcf822f4672dd94265be620d50154e403310e0bf89047345bb\"",
+      "lastModified": null
+    },
+    "discord-api": {
+      "lastCheckedAt": "2026-12-06T21:00:02.491Z",
+      "lastStatus": 304,
+      "sha256": "33be28e715283003426be4666c0b558a53ce2e9a54f13217666304a2865048ba",
+      "etag": "W/\"3dd217b4a22029740ca7519f51d5d69383f227765b9ed2debed3695a0b4229ee\"",
+      "lastModified": null
+    },
+    "kubernetes-api": {
+      "lastCheckedAt": "2026-12-06T21:00:02.491Z",
+      "lastStatus": 304,
+      "sha256": "a5ffd0509edb2be823776fd0432bd480de8d0783038331a8087435c8ac1de66f",
+      "etag": "W/\"f2dac9c20fdc338a66a948cd27fba8f235e6728f6a0df0d0f77182c49c10552f\"",
+      "lastModified": null
+    }
+  },
+  "lastRunAt": "2026-12-06T21:00:02.491Z"
+}
