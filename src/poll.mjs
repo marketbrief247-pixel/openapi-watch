@@ -7,6 +7,26 @@ import { diffOpenApiSpecs } from "./diff.mjs";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PROJECT_ROOT = path.resolve(__dirname, "..");
 
+const HTTP_METHODS = new Set(["get", "post", "put", "patch", "delete", "head", "options", "trace"]);
+
+function extractSpecMeta(rawText) {
+  try {
+    const parsed = JSON.parse(rawText);
+    const specVersion = parsed?.info?.version ? String(parsed.info.version) : "unknown";
+    let endpointCount = 0;
+    const paths = parsed && typeof parsed.paths === "object" ? parsed.paths : {};
+    for (const pathItem of Object.values(paths)) {
+      if (!pathItem || typeof pathItem !== "object") continue;
+      for (const method of Object.keys(pathItem)) {
+        if (HTTP_METHODS.has(method.toLowerCase())) endpointCount += 1;
+      }
+    }
+    return { specVersion, endpointCount, format: "json" };
+  } catch {
+    return { specVersion: "yaml-raw", endpointCount: null, format: "yaml" };
+  }
+}
+
 function sha256(text) {
   return crypto.createHash("sha256").update(text, "utf8").digest("hex");
 }
@@ -51,7 +71,12 @@ export async function pollTargets(options = {}) {
       clearTimeout(timer);
 
       if (res.status === 304) {
-        state.targets[target.id] = { ...prevState, lastCheckedAt: nowIso, lastStatus: 304 };
+        let extra = {};
+        const latestSnapshotPath = path.join(snapshotsDir, `${target.id}.latest.txt`);
+        if (prevState.endpointCount === undefined && fs.existsSync(latestSnapshotPath)) {
+          extra = extractSpecMeta(fs.readFileSync(latestSnapshotPath, "utf8"));
+        }
+        state.targets[target.id] = { ...prevState, ...extra, lastCheckedAt: nowIso, lastStatus: 304 };
         results.push({ id: target.id, status: "unchanged_304" });
         continue;
       }
@@ -68,8 +93,10 @@ export async function pollTargets(options = {}) {
       const prevBody = fs.existsSync(latestSnapshotPath) ? fs.readFileSync(latestSnapshotPath, "utf8") : null;
 
       if (prevState.sha256 === contentHash && prevBody !== null) {
+        const extra = prevState.endpointCount === undefined ? extractSpecMeta(bodyText) : {};
         state.targets[target.id] = {
           ...prevState,
+          ...extra,
           lastCheckedAt: nowIso,
           lastStatus: res.status,
           etag: res.headers.get("etag") || prevState.etag || null,
@@ -113,12 +140,14 @@ export async function pollTargets(options = {}) {
         fs.writeFileSync(diffFile, JSON.stringify(diffRecord, null, 2) + "\n", "utf8");
       }
 
+      const meta = extractSpecMeta(bodyText);
       state.targets[target.id] = {
         lastCheckedAt: nowIso,
         lastStatus: res.status,
         sha256: contentHash,
         etag: res.headers.get("etag") || null,
-        lastModified: res.headers.get("last-modified") || null
+        lastModified: res.headers.get("last-modified") || null,
+        ...meta
       };
 
       results.push({

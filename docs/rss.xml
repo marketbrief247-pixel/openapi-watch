@@ -3,8 +3,8 @@
   <channel>
     <title>OpenAPI Watch — Silent Breaking-Change Digest</title>
     <link>https://marketbrief247-pixel.github.io/openapi-watch</link>
-    <description>Daily automated OpenAPI diff monitor for major developer and SaaS APIs.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 03:18:33 GMT</lastBuildDate>
+    <description>Daily automated OpenAPI &amp; Swagger diff monitor tracking 13 major developer and SaaS APIs (9,825 endpoints) for silent breaking changes.</description>
+    <lastBuildDate>Mon, 07 Dec 2026 09:39:47 GMT</lastBuildDate>
 
   </channel>
 </rss>

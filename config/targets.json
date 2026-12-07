@@ -3,7 +3,7 @@
   "poll_policy": {
     "max_frequency": "daily",
     "respect_etag": true,
-    "timeout_ms": 20000
+    "timeout_ms": 25000
   },
   "targets": [
     {
@@ -14,19 +14,25 @@
       "category": "Payments"
     },
     {
-      "id": "openai-api",
-      "name": "OpenAI API",
-      "spec_url": "https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml",
-      "docs_url": "https://platform.openai.com/docs/api-reference",
-      "category": "AI",
-      "format_note": "YAML spec; JSON targets are parsed natively while YAML targets are tracked by hash until YAML parser is added."
-    },
-    {
       "id": "github-rest",
       "name": "GitHub REST API",
       "spec_url": "https://raw.githubusercontent.com/github/rest-api-description/main/descriptions/api.github.com/api.github.com.json",
       "docs_url": "https://docs.github.com/en/rest",
       "category": "Developer Tools"
+    },
+    {
+      "id": "cloudflare-api",
+      "name": "Cloudflare API",
+      "spec_url": "https://raw.githubusercontent.com/cloudflare/api-schemas/main/openapi.json",
+      "docs_url": "https://developers.cloudflare.com/api/",
+      "category": "Infrastructure"
+    },
+    {
+      "id": "vercel-api",
+      "name": "Vercel REST API",
+      "spec_url": "https://openapi.vercel.sh/",
+      "docs_url": "https://vercel.com/docs/rest-api",
+      "category": "Cloud & Hosting"
     },
     {
       "id": "discord-api",
@@ -36,11 +42,60 @@
       "category": "Messaging"
     },
     {
+      "id": "slack-web-api",
+      "name": "Slack Web API",
+      "spec_url": "https://raw.githubusercontent.com/slackapi/slack-api-specs/master/web-api/slack_web_openapi_v2.json",
+      "docs_url": "https://api.slack.com/methods",
+      "category": "Messaging"
+    },
+    {
+      "id": "jira-api",
+      "name": "Jira Cloud Platform API",
+      "spec_url": "https://dac-static.atlassian.com/cloud/jira/platform/swagger-v3.v3.json",
+      "docs_url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/",
+      "category": "Project Management"
+    },
+    {
+      "id": "confluence-api",
+      "name": "Confluence Cloud API v2",
+      "spec_url": "https://dac-static.atlassian.com/cloud/confluence/openapi-v2.v3.json",
+      "docs_url": "https://developer.atlassian.com/cloud/confluence/rest/v2/intro/",
+      "category": "Docs & Wiki"
+    },
+    {
+      "id": "twilio-api-v2010",
+      "name": "Twilio REST API (v2010)",
+      "spec_url": "https://raw.githubusercontent.com/twilio/twilio-oai/main/spec/json/twilio_api_v2010.json",
+      "docs_url": "https://www.twilio.com/docs/usage/api",
+      "category": "Communications"
+    },
+    {
+      "id": "pagerduty-api",
+      "name": "PagerDuty REST API v2",
+      "spec_url": "https://raw.githubusercontent.com/PagerDuty/api-schema/main/reference/REST/openapiv3.json",
+      "docs_url": "https://developer.pagerduty.com/api-reference/",
+      "category": "Incident Ops"
+    },
+    {
+      "id": "box-api",
+      "name": "Box Platform API",
+      "spec_url": "https://raw.githubusercontent.com/box/box-openapi/main/openapi.json",
+      "docs_url": "https://developer.box.com/reference/",
+      "category": "Storage & Content"
+    },
+    {
       "id": "kubernetes-api",
       "name": "Kubernetes API",
       "spec_url": "https://raw.githubusercontent.com/kubernetes/kubernetes/master/api/openapi-spec/swagger.json",
       "docs_url": "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.30/",
       "category": "Infrastructure"
+    },
+    {
+      "id": "openai-api",
+      "name": "OpenAI API (YAML hash monitor)",
+      "spec_url": "https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml",
+      "docs_url": "https://platform.openai.com/docs/api-reference",
+      "category": "AI"
     }
   ]
 }
