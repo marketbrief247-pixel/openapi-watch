@@ -3,6 +3,21 @@
   "title": "OpenAPI Watch — Silent Breaking-Change Digest",
   "home_page_url": "https://marketbrief247-pixel.github.io/openapi-watch",
   "feed_url": "https://marketbrief247-pixel.github.io/openapi-watch/feed.json",
-  "updated_at": "2026-12-07T09:39:47.689Z",
-  "items": []
+  "updated_at": "2026-12-08T02:31:40.457Z",
+  "items": [
+    {
+      "id": "vercel-api-2026-12-07T21:00:03.426Z",
+      "title": "Vercel REST API: 0 breaking, 4 non-breaking",
+      "url": "https://vercel.com/docs/rest-api",
+      "date_published": "2026-12-07T21:00:03.426Z",
+      "summary": "0 breaking change(s) detected."
+    },
+    {
+      "id": "cloudflare-api-2026-12-07T21:00:03.426Z",
+      "title": "Cloudflare API: 2 breaking, 16 non-breaking",
+      "url": "https://developers.cloudflare.com/api/",
+      "date_published": "2026-12-07T21:00:03.426Z",
+      "summary": "2 breaking change(s) detected."
+    }
+  ]
 }

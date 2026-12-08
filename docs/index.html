@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>OpenAPI Watch — Silent API Breaking-Change Digest</title>
-  <meta name="description" content="Daily automated OpenAPI &amp; Swagger diff monitor tracking 13 major developer and SaaS APIs (9,825 endpoints) for silent breaking changes.">
+  <meta name="description" content="Daily automated OpenAPI &amp; Swagger diff monitor tracking 22 major developer and SaaS APIs (11,289 endpoints) for silent breaking changes.">
   <meta property="og:title" content="OpenAPI Watch — Silent API Breaking-Change Digest">
-  <meta property="og:description" content="Daily automated OpenAPI &amp; Swagger diff monitor tracking 13 major developer and SaaS APIs (9,825 endpoints) for silent breaking changes.">
+  <meta property="og:description" content="Daily automated OpenAPI &amp; Swagger diff monitor tracking 22 major developer and SaaS APIs (11,289 endpoints) for silent breaking changes.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://marketbrief247-pixel.github.io/openapi-watch">
   <link rel="alternate" type="application/rss+xml" title="OpenAPI Watch RSS" href="./rss.xml">
@@ -14,26 +14,35 @@
     :root { --bg: #0b1020; --card: #131a2e; --text: #e8ecf4; --muted: #9aa7c2; --accent: #4ea1ff; --border: #24304d; }
     * { box-sizing: border-box; }
     body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; }
-    main { max-width: 980px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    main { max-width: 1000px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
     h1, h2, h3 { line-height: 1.25; margin-top: 0; }
     h2 { margin-top: 2rem; }
     .sub { color: var(--muted); }
+    .feed-bar { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
+    .copy-btn { background: transparent; border: 1px solid var(--border); color: var(--text); border-radius: 6px; padding: 0.25rem 0.6rem; cursor: pointer; font-size: 0.85rem; }
+    .copy-btn:hover { border-color: var(--accent); }
     .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 0.85rem; margin: 1.25rem 0; }
     .kpi { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 0.9rem 1rem; }
     .kpi .label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
     .kpi .val { font-size: 1.45rem; font-weight: 700; margin-top: 0.25rem; }
     .cta { background: linear-gradient(135deg, #172342, #131a2e); border: 1px solid #33508a; border-radius: 10px; padding: 1rem 1.25rem; margin: 1.25rem 0; display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; }
     .cta-btn { display: inline-block; background: var(--accent); color: #071022; font-weight: 700; text-decoration: none; padding: 0.55rem 0.95rem; border-radius: 7px; }
-    .search-wrap { margin: 1rem 0 1.25rem; }
-    .search-input { width: 100%; padding: 0.65rem 0.9rem; border-radius: 8px; border: 1px solid var(--border); background: var(--card); color: var(--text); font-size: 0.95rem; }
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin: 1rem 0 1.25rem; }
+    .search-input { flex: 1 1 280px; padding: 0.65rem 0.9rem; border-radius: 8px; border: 1px solid var(--border); background: var(--card); color: var(--text); font-size: 0.95rem; }
+    .toggle-label { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.9rem; color: var(--muted); background: var(--card); border: 1px solid var(--border); padding: 0.55rem 0.85rem; border-radius: 8px; cursor: pointer; }
     .card, .empty, .table-wrap { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1rem 1.25rem; margin-bottom: 1rem; }
     .table-wrap { overflow-x: auto; padding: 0.5rem 1rem; }
-    table { width: 100%; border-collapse: collapse; min-width: 640px; }
+    table { width: 100%; border-collapse: collapse; min-width: 660px; }
     th, td { text-align: left; padding: 0.65rem 0.5rem; border-bottom: 1px solid var(--border); font-size: 0.92rem; }
     a { color: var(--accent); }
-    .badge { display: inline-block; font-size: 0.72rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 4px; }
+    .anchor-link { color: var(--text); text-decoration: none; }
+    .anchor-link:hover { text-decoration: underline; }
+    .badge { display: inline-block; font-size: 0.72rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 4px; vertical-align: middle; }
     .badge-break { background: rgba(255,92,122,0.2); color: #ff8ca1; }
+    .badge-silent { background: rgba(245,158,11,0.2); color: #fbbf24; border: 1px solid rgba(245,158,11,0.45); margin-left: 0.4rem; }
     .badge-info { background: rgba(58,210,159,0.18); color: #6be5bb; }
+    .more-changes { margin-top: 0.65rem; }
+    .more-changes summary { cursor: pointer; color: var(--accent); font-size: 0.9rem; }
     code { font-size: 0.84em; color: #c7d5f2; }
     .hidden { display: none !important; }
   </style>
@@ -42,13 +51,18 @@
   <main>
     <h1>OpenAPI Watch</h1>
     <p class="sub">Daily automated OpenAPI / Swagger diff monitor catching silent breaking changes before production breaks.</p>
-    <p><a href="./rss.xml">RSS Feed</a> · <a href="./feed.json">JSON Feed</a> · <a href="https://github.com/marketbrief247-pixel/openapi-watch" rel="noopener noreferrer">GitHub</a></p>
+    <div class="feed-bar">
+      <a href="./rss.xml">RSS Feed</a> ·
+      <a href="./feed.json">JSON Feed</a> ·
+      <a href="https://github.com/marketbrief247-pixel/openapi-watch" rel="noopener noreferrer">GitHub</a>
+      <button id="copyRssBtn" class="copy-btn" type="button">Copy RSS URL</button>
+    </div>
 
     <section class="kpi-grid" aria-label="Monitoring summary">
-      <div class="kpi"><div class="label">Monitored APIs</div><div class="val">13</div></div>
-      <div class="kpi"><div class="label">Endpoints Tracked</div><div class="val">9,825</div></div>
-      <div class="kpi"><div class="label">Diffs Logged</div><div class="val">0</div></div>
-      <div class="kpi"><div class="label">Last Updated</div><div class="val" style="font-size:1rem;">2026-12-07 09:39 UTC</div></div>
+      <div class="kpi"><div class="label">Monitored APIs</div><div class="val">22</div></div>
+      <div class="kpi"><div class="label">Endpoints Tracked</div><div class="val">11,289</div></div>
+      <div class="kpi"><div class="label">Breaking Catches</div><div class="val">2</div></div>
+      <div class="kpi"><div class="label">Last Updated</div><div class="val" style="font-size:1rem;">2026-12-08 02:31 UTC</div></div>
     </section>
 
     <section class="cta">
@@ -59,45 +73,108 @@
       <a class="cta-btn" href="https://github.com/marketbrief247-pixel/openapi-watch/issues/new?title=Custom+API+Alert+Request" rel="noopener noreferrer">Request Custom Monitor</a>
     </section>
 
-    <div class="search-wrap">
-      <input id="filterInput" class="search-input" type="search" placeholder="Filter APIs or diffs (e.g. stripe, github, cloudflare, slack, payments)..." aria-label="Filter APIs or diffs">
+    <div class="filter-bar">
+      <input id="filterInput" class="search-input" type="search" placeholder="Filter APIs, endpoints, or categories (e.g. cloudflare, stripe, revoke_user, payments)..." aria-label="Filter APIs or diffs">
+      <label class="toggle-label"><input id="breakingOnly" type="checkbox"> Breaking diffs only</label>
     </div>
 
     <h2>Latest Detected API Diffs</h2>
-    <div class="empty">No breaking or schema diffs recorded yet. Daily baseline snapshots are active across 13 APIs (9,825 endpoints).</div>
+    <article id="diff-vercel-api-0" class="card filter-item diff-card" data-breaking="0" data-search="vercel rest api cloud &amp; hosting post /v1/kms/issuers response:201.rotationpolicy post /v1/kms/issuers/{issuerid}/keys/{keyid}/revoke response:200.rotationpolicy get /v1/kms/issuers/{issuerid} response:200.rotationpolicy patch /v1/kms/issuers/{issuerid} response:200.rotationpolicy">
+  <header>
+    <h3><a class="anchor-link" href="#diff-vercel-api-0">Vercel REST API</a></h3>
+    <time>2026-12-07T21:00:03.426Z</time>
+  </header>
+  <p class="counts">Spec version: <code>0.0.1 → 0.0.1</code> · Breaking: <strong>0</strong> · Non-breaking: <strong>4</strong></p>
+  <ul><li><span class="badge badge-info">NON_BREAKING</span> <code>POST /v1/kms/issuers response:201.rotationPolicy</code> — Optional/new response property &#39;rotationPolicy&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>POST /v1/kms/issuers/{issuerId}/keys/{keyId}/revoke response:200.rotationPolicy</code> — Optional/new response property &#39;rotationPolicy&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>GET /v1/kms/issuers/{issuerId} response:200.rotationPolicy</code> — Optional/new response property &#39;rotationPolicy&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>PATCH /v1/kms/issuers/{issuerId} response:200.rotationPolicy</code> — Optional/new response property &#39;rotationPolicy&#39; added.</li></ul>
+  
+</article>
+<article id="diff-cloudflare-api-1" class="card filter-item diff-card" data-breaking="2" data-search="cloudflare api infrastructure post /accounts/{account_id}/access/organizations/revoke_user (query:devices) post /{account_or_zone}/{account_or_zone_id}/access/organizations/revoke_user (query:devices) post /accounts/{account_id}/ai/v1/chat/completions post /accounts/{account_id}/ai/v1/embeddings post /accounts/{account_id}/ai/v1/messages post /accounts/{account_id}/ai/v1/responses post /accounts/{account_id}/r2/temp-access-credentials (header:cf-r2-jurisdiction) put /accounts/{account_id}/resource-library/applications/{id}/tags get /radar/cves get /radar/cves/capecs/{capec_id} get /radar/cves/cwes/{cwe_id} get /radar/cves/summary/{dimension} get /radar/cves/timeseries get /radar/cves/timeseries_groups/{dimension} get /radar/cves/{cve_id} get /radar/cves/{cve_id}/epss get /radar/zero_wire/briefings get /radar/zero_wire/briefings/{slug}">
+  <header>
+    <h3><a class="anchor-link" href="#diff-cloudflare-api-1">Cloudflare API</a> <span class="badge badge-silent">SILENT BREAKING (no version bump: 4.0.0)</span></h3>
+    <time>2026-12-07T21:00:03.426Z</time>
+  </header>
+  <p class="counts">Spec version: <code>4.0.0 → 4.0.0</code> · Breaking: <strong>2</strong> · Non-breaking: <strong>16</strong></p>
+  <ul><li><span class="badge badge-break">BREAKING</span> <code>POST /accounts/{account_id}/access/organizations/revoke_user (query:devices)</code> — Parameter &#39;devices&#39; (query) was removed.</li>
+<li><span class="badge badge-break">BREAKING</span> <code>POST /{account_or_zone}/{account_or_zone_id}/access/organizations/revoke_user (query:devices)</code> — Parameter &#39;devices&#39; (query) was removed.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>POST /accounts/{account_id}/ai/v1/chat/completions</code> — New endpoint operation &#39;POST /accounts/{account_id}/ai/v1/chat/completions&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>POST /accounts/{account_id}/ai/v1/embeddings</code> — New endpoint operation &#39;POST /accounts/{account_id}/ai/v1/embeddings&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>POST /accounts/{account_id}/ai/v1/messages</code> — New endpoint operation &#39;POST /accounts/{account_id}/ai/v1/messages&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>POST /accounts/{account_id}/ai/v1/responses</code> — New endpoint operation &#39;POST /accounts/{account_id}/ai/v1/responses&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>POST /accounts/{account_id}/r2/temp-access-credentials (header:cf-r2-jurisdiction)</code> — Optional parameter &#39;cf-r2-jurisdiction&#39; (header) added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>PUT /accounts/{account_id}/resource-library/applications/{id}/tags</code> — New endpoint operation &#39;PUT /accounts/{account_id}/resource-library/applications/{id}/tags&#39; added.</li></ul>
+  <details class="more-changes"><summary>Show 10 more change(s)</summary><ul><li><span class="badge badge-info">NON_BREAKING</span> <code>GET /radar/cves</code> — New endpoint operation &#39;GET /radar/cves&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>GET /radar/cves/capecs/{capec_id}</code> — New endpoint operation &#39;GET /radar/cves/capecs/{capec_id}&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>GET /radar/cves/cwes/{cwe_id}</code> — New endpoint operation &#39;GET /radar/cves/cwes/{cwe_id}&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>GET /radar/cves/summary/{dimension}</code> — New endpoint operation &#39;GET /radar/cves/summary/{dimension}&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>GET /radar/cves/timeseries</code> — New endpoint operation &#39;GET /radar/cves/timeseries&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>GET /radar/cves/timeseries_groups/{dimension}</code> — New endpoint operation &#39;GET /radar/cves/timeseries_groups/{dimension}&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>GET /radar/cves/{cve_id}</code> — New endpoint operation &#39;GET /radar/cves/{cve_id}&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>GET /radar/cves/{cve_id}/epss</code> — New endpoint operation &#39;GET /radar/cves/{cve_id}/epss&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>GET /radar/zero_wire/briefings</code> — New endpoint operation &#39;GET /radar/zero_wire/briefings&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>GET /radar/zero_wire/briefings/{slug}</code> — New endpoint operation &#39;GET /radar/zero_wire/briefings/{slug}&#39; added.</li></ul></details>
+</article>
 
     <h2>Monitored Public Specs</h2>
     <div class="table-wrap">
       <table>
         <thead><tr><th>API</th><th>Category</th><th>Spec Version</th><th>Endpoints</th><th>Last Checked</th><th>Docs</th></tr></thead>
-        <tbody><tr class="filter-item" data-search="stripe rest api payments stripe-api"><td><strong>Stripe REST API</strong></td><td>Payments</td><td><code>2026-09-30.endive</code></td><td>612</td><td>2026-12-07 09:39 UTC</td><td><a href="https://docs.stripe.com/api" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="github rest api developer tools github-rest"><td><strong>GitHub REST API</strong></td><td>Developer Tools</td><td><code>1.1.4</code></td><td>1,288</td><td>2026-12-07 09:39 UTC</td><td><a href="https://docs.github.com/en/rest" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="cloudflare api infrastructure cloudflare-api"><td><strong>Cloudflare API</strong></td><td>Infrastructure</td><td><code>4.0.0</code></td><td>3,982</td><td>2026-12-07 09:39 UTC</td><td><a href="https://developers.cloudflare.com/api/" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="vercel rest api cloud &amp; hosting vercel-api"><td><strong>Vercel REST API</strong></td><td>Cloud &amp; Hosting</td><td><code>0.0.1</code></td><td>495</td><td>2026-12-07 09:39 UTC</td><td><a href="https://vercel.com/docs/rest-api" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="discord http api messaging discord-api"><td><strong>Discord HTTP API</strong></td><td>Messaging</td><td><code>10</code></td><td>250</td><td>2026-12-07 09:39 UTC</td><td><a href="https://discord.com/developers/docs/intro" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="slack web api messaging slack-web-api"><td><strong>Slack Web API</strong></td><td>Messaging</td><td><code>1.7.0</code></td><td>174</td><td>2026-12-07 09:39 UTC</td><td><a href="https://api.slack.com/methods" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="jira cloud platform api project management jira-api"><td><strong>Jira Cloud Platform API</strong></td><td>Project Management</td><td><code>1001.0.0-SNAPSHOT-46831ff5698f6e11eac9cb4841e4f2b84df2f950</code></td><td>630</td><td>2026-12-07 09:39 UTC</td><td><a href="https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="confluence cloud api v2 docs &amp; wiki confluence-api"><td><strong>Confluence Cloud API v2</strong></td><td>Docs &amp; Wiki</td><td><code>2.0.0</code></td><td>252</td><td>2026-12-07 09:39 UTC</td><td><a href="https://developer.atlassian.com/cloud/confluence/rest/v2/intro/" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="twilio rest api (v2010) communications twilio-api-v2010"><td><strong>Twilio REST API (v2010)</strong></td><td>Communications</td><td><code>1.0.0</code></td><td>197</td><td>2026-12-07 09:39 UTC</td><td><a href="https://www.twilio.com/docs/usage/api" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="pagerduty rest api v2 incident ops pagerduty-api"><td><strong>PagerDuty REST API v2</strong></td><td>Incident Ops</td><td><code>2.0.0</code></td><td>473</td><td>2026-12-07 09:39 UTC</td><td><a href="https://developer.pagerduty.com/api-reference/" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="box platform api storage &amp; content box-api"><td><strong>Box Platform API</strong></td><td>Storage &amp; Content</td><td><code>2024.0</code></td><td>297</td><td>2026-12-07 09:39 UTC</td><td><a href="https://developer.box.com/reference/" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="kubernetes api infrastructure kubernetes-api"><td><strong>Kubernetes API</strong></td><td>Infrastructure</td><td><code>unversioned</code></td><td>1,175</td><td>2026-12-07 09:39 UTC</td><td><a href="https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.30/" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="openai api (yaml hash monitor) ai openai-api"><td><strong>OpenAI API (YAML hash monitor)</strong></td><td>AI</td><td><code>yaml-raw</code></td><td>hash</td><td>2026-12-07 09:39 UTC</td><td><a href="https://platform.openai.com/docs/api-reference" rel="noopener noreferrer">Docs</a></td></tr></tbody>
+        <tbody><tr class="filter-item" data-search="stripe rest api payments stripe-api"><td><strong>Stripe REST API</strong></td><td>Payments</td><td><code>2026-09-30.endive</code></td><td>612</td><td>2026-12-08 02:31 UTC</td><td><a href="https://docs.stripe.com/api" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="square connect api payments square-api"><td><strong>Square Connect API</strong></td><td>Payments</td><td><code>2.0</code></td><td>332</td><td>2026-12-08 02:31 UTC</td><td><a href="https://developer.squareup.com/reference/square" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="github rest api developer tools github-rest"><td><strong>GitHub REST API</strong></td><td>Developer Tools</td><td><code>1.1.4</code></td><td>1,288</td><td>2026-12-08 02:31 UTC</td><td><a href="https://docs.github.com/en/rest" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="circleci api v2 ci/cd circleci-api"><td><strong>CircleCI API v2</strong></td><td>CI/CD</td><td><code>v2</code></td><td>112</td><td>2026-12-08 02:31 UTC</td><td><a href="https://circleci.com/docs/api/v2/index.html" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="cloudflare api infrastructure cloudflare-api"><td><strong>Cloudflare API</strong></td><td>Infrastructure</td><td><code>4.0.0</code></td><td>3,997</td><td>2026-12-08 02:31 UTC</td><td><a href="https://developers.cloudflare.com/api/" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="vercel rest api cloud &amp; hosting vercel-api"><td><strong>Vercel REST API</strong></td><td>Cloud &amp; Hosting</td><td><code>0.0.1</code></td><td>495</td><td>2026-12-08 02:31 UTC</td><td><a href="https://vercel.com/docs/rest-api" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="supabase management api database supabase-api"><td><strong>Supabase Management API</strong></td><td>Database</td><td><code>1.0.0</code></td><td>174</td><td>2026-12-08 02:31 UTC</td><td><a href="https://supabase.com/docs/reference/api/introduction" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="kubernetes api infrastructure kubernetes-api"><td><strong>Kubernetes API</strong></td><td>Infrastructure</td><td><code>unversioned</code></td><td>1,175</td><td>2026-12-08 02:31 UTC</td><td><a href="https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.30/" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="sentry api observability sentry-api"><td><strong>Sentry API</strong></td><td>Observability</td><td><code>v0</code></td><td>295</td><td>2026-12-08 02:31 UTC</td><td><a href="https://docs.sentry.io/api/" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="grafana http api observability grafana-api"><td><strong>Grafana HTTP API</strong></td><td>Observability</td><td><code>0.0.1</code></td><td>318</td><td>2026-12-08 02:31 UTC</td><td><a href="https://grafana.com/docs/grafana/latest/developers/http_api/" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="pagerduty rest api v2 incident ops pagerduty-api"><td><strong>PagerDuty REST API v2</strong></td><td>Incident Ops</td><td><code>2.0.0</code></td><td>473</td><td>2026-12-08 02:31 UTC</td><td><a href="https://developer.pagerduty.com/api-reference/" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="discord http api messaging discord-api"><td><strong>Discord HTTP API</strong></td><td>Messaging</td><td><code>10</code></td><td>250</td><td>2026-12-08 02:31 UTC</td><td><a href="https://discord.com/developers/docs/intro" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="slack web api messaging slack-web-api"><td><strong>Slack Web API</strong></td><td>Messaging</td><td><code>1.7.0</code></td><td>174</td><td>2026-12-08 02:31 UTC</td><td><a href="https://api.slack.com/methods" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="twilio rest api (v2010) communications twilio-api-v2010"><td><strong>Twilio REST API (v2010)</strong></td><td>Communications</td><td><code>1.0.0</code></td><td>197</td><td>2026-12-08 02:31 UTC</td><td><a href="https://www.twilio.com/docs/usage/api" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="twilio messaging api v1 communications twilio-messaging"><td><strong>Twilio Messaging API v1</strong></td><td>Communications</td><td><code>1.0.0</code></td><td>58</td><td>2026-12-08 02:31 UTC</td><td><a href="https://www.twilio.com/docs/messaging/api" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="twilio verify api v2 communications twilio-verify"><td><strong>Twilio Verify API v2</strong></td><td>Communications</td><td><code>1.0.0</code></td><td>57</td><td>2026-12-08 02:31 UTC</td><td><a href="https://www.twilio.com/docs/verify/api" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="twilio conversations api v1 communications twilio-conversations"><td><strong>Twilio Conversations API v1</strong></td><td>Communications</td><td><code>1.0.0</code></td><td>103</td><td>2026-12-08 02:31 UTC</td><td><a href="https://www.twilio.com/docs/conversations/api" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="mailchimp marketing api marketing mailchimp-api"><td><strong>Mailchimp Marketing API</strong></td><td>Marketing</td><td><code>3.0.91</code></td><td>0</td><td>2026-12-08 02:31 UTC</td><td><a href="https://mailchimp.com/developer/marketing/api/" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="jira cloud platform api project management jira-api"><td><strong>Jira Cloud Platform API</strong></td><td>Project Management</td><td><code>1001.0.0-SNAPSHOT-46831ff5698f6e11eac9cb4841e4f2b84df2f950</code></td><td>630</td><td>2026-12-08 02:31 UTC</td><td><a href="https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="confluence cloud api v2 docs &amp; wiki confluence-api"><td><strong>Confluence Cloud API v2</strong></td><td>Docs &amp; Wiki</td><td><code>2.0.0</code></td><td>252</td><td>2026-12-08 02:31 UTC</td><td><a href="https://developer.atlassian.com/cloud/confluence/rest/v2/intro/" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="box platform api storage &amp; content box-api"><td><strong>Box Platform API</strong></td><td>Storage &amp; Content</td><td><code>2024.0</code></td><td>297</td><td>2026-12-08 02:31 UTC</td><td><a href="https://developer.box.com/reference/" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="openai api (yaml hash monitor) ai openai-api"><td><strong>OpenAI API (YAML hash monitor)</strong></td><td>AI</td><td><code>yaml-raw</code></td><td>hash</td><td>2026-12-08 02:31 UTC</td><td><a href="https://platform.openai.com/docs/api-reference" rel="noopener noreferrer">Docs</a></td></tr></tbody>
       </table>
     </div>
   </main>
   <script>
     (function () {
       var input = document.getElementById("filterInput");
-      if (!input) return;
-      input.addEventListener("input", function () {
-        var q = input.value.trim().toLowerCase();
+      var breakingToggle = document.getElementById("breakingOnly");
+      var copyBtn = document.getElementById("copyRssBtn");
+      function applyFilters() {
+        var q = input ? input.value.trim().toLowerCase() : "";
+        var onlyBreak = Boolean(breakingToggle && breakingToggle.checked);
         var items = document.querySelectorAll(".filter-item");
         for (var i = 0; i < items.length; i++) {
           var hay = items[i].getAttribute("data-search") || "";
-          items[i].classList.toggle("hidden", q !== "" && hay.indexOf(q) === -1);
+          var matchText = q === "" || hay.indexOf(q) !== -1;
+          var isDiff = items[i].classList.contains("diff-card");
+          var bCount = Number(items[i].getAttribute("data-breaking") || "0");
+          var matchBreak = !onlyBreak || !isDiff || bCount > 0;
+          items[i].classList.toggle("hidden", !(matchText && matchBreak));
         }
-      });
+      }
+      if (input) input.addEventListener("input", applyFilters);
+      if (breakingToggle) breakingToggle.addEventListener("change", applyFilters);
+      if (copyBtn && navigator.clipboard) {
+        copyBtn.addEventListener("click", function () {
+          var rssUrl = new URL("./rss.xml", window.location.href).href;
+          navigator.clipboard.writeText(rssUrl).then(function () {
+            copyBtn.textContent = "Copied!";
+            setTimeout(function () { copyBtn.textContent = "Copy RSS URL"; }, 1800);
+          });
+        });
+      }
     })();
   </script>
 </body>

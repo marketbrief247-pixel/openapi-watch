@@ -53,6 +53,8 @@ export function buildSite(options = {}) {
     }
   }
 
+  const totalBreaking = diffs.reduce((acc, d) => acc + (d.breakingCount || 0), 0);
+
   const targetRows = targets
     .map((t) => {
       const st = state.targets?.[t.id] || {};
@@ -68,22 +70,37 @@ export function buildSite(options = {}) {
     diffs.length === 0
       ? `<div class="empty">No breaking or schema diffs recorded yet. Daily baseline snapshots are active across ${targets.length} APIs (${totalEndpoints.toLocaleString("en-US")} endpoints).</div>`
       : diffs
-          .map((d) => {
-            const topChanges = (d.breaking || []).concat(d.nonBreaking || []).slice(0, 8);
-            const itemsHtml = topChanges
-              .map(
-                (c) =>
-                  `<li><span class="badge ${c.severity === "BREAKING" ? "badge-break" : "badge-info"}">${escapeHtml(c.severity)}</span> <code>${escapeHtml(c.location)}</code> — ${escapeHtml(c.detail)}</li>`
-              )
-              .join("\n");
-            const searchText = escapeHtml(`${d.targetName || d.targetId} ${d.category || ""}`.toLowerCase());
-            return `<article class="card filter-item" data-search="${searchText}">
+          .map((d, idx) => {
+            const ordered = (d.breaking || []).concat(d.nonBreaking || []);
+            const visible = ordered.slice(0, 8);
+            const rest = ordered.slice(8);
+            const renderItem = (c) =>
+              `<li><span class="badge ${c.severity === "BREAKING" ? "badge-break" : "badge-info"}">${escapeHtml(c.severity)}</span> <code>${escapeHtml(c.location)}</code> — ${escapeHtml(c.detail)}</li>`;
+
+            const itemsHtml = visible.map(renderItem).join("\n");
+            const restHtml =
+              rest.length > 0
+                ? `<details class="more-changes"><summary>Show ${rest.length} more change(s)</summary><ul>${rest.map(renderItem).join("\n")}</ul></details>`
+                : "";
+
+            const isSilentBreaking =
+              (d.breakingCount || 0) > 0 && d.prevVersion && d.nextVersion && d.prevVersion === d.nextVersion;
+            const silentBadge = isSilentBreaking
+              ? ` <span class="badge badge-silent">SILENT BREAKING (no version bump: ${escapeHtml(d.nextVersion)})</span>`
+              : "";
+            const anchorId = `diff-${String(d.targetId || idx).replace(/[^a-zA-Z0-9_-]/g, "")}-${idx}`;
+            const searchText = escapeHtml(
+              `${d.targetName || d.targetId} ${d.category || ""} ${ordered.map((c) => c.location).join(" ")}`.toLowerCase()
+            );
+
+            return `<article id="${anchorId}" class="card filter-item diff-card" data-breaking="${d.breakingCount || 0}" data-search="${searchText}">
   <header>
-    <h3>${escapeHtml(d.targetName || d.targetId)}</h3>
+    <h3><a class="anchor-link" href="#${anchorId}">${escapeHtml(d.targetName || d.targetId)}</a>${silentBadge}</h3>
     <time>${escapeHtml(d.detectedAt)}</time>
   </header>
-  <p class="counts">Breaking: <strong>${d.breakingCount}</strong> | Non-breaking: <strong>${d.nonBreakingCount}</strong></p>
+  <p class="counts">Spec version: <code>${escapeHtml(d.prevVersion || "?")} → ${escapeHtml(d.nextVersion || "?")}</code> · Breaking: <strong>${d.breakingCount}</strong> · Non-breaking: <strong>${d.nonBreakingCount}</strong></p>
   <ul>${itemsHtml}</ul>
+  ${restHtml}
 </article>`;
           })
           .join("\n");
@@ -106,26 +123,35 @@ export function buildSite(options = {}) {
     :root { --bg: #0b1020; --card: #131a2e; --text: #e8ecf4; --muted: #9aa7c2; --accent: #4ea1ff; --border: #24304d; }
     * { box-sizing: border-box; }
     body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; }
-    main { max-width: 980px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    main { max-width: 1000px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
     h1, h2, h3 { line-height: 1.25; margin-top: 0; }
     h2 { margin-top: 2rem; }
     .sub { color: var(--muted); }
+    .feed-bar { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
+    .copy-btn { background: transparent; border: 1px solid var(--border); color: var(--text); border-radius: 6px; padding: 0.25rem 0.6rem; cursor: pointer; font-size: 0.85rem; }
+    .copy-btn:hover { border-color: var(--accent); }
     .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 0.85rem; margin: 1.25rem 0; }
     .kpi { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 0.9rem 1rem; }
     .kpi .label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
     .kpi .val { font-size: 1.45rem; font-weight: 700; margin-top: 0.25rem; }
     .cta { background: linear-gradient(135deg, #172342, #131a2e); border: 1px solid #33508a; border-radius: 10px; padding: 1rem 1.25rem; margin: 1.25rem 0; display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; }
     .cta-btn { display: inline-block; background: var(--accent); color: #071022; font-weight: 700; text-decoration: none; padding: 0.55rem 0.95rem; border-radius: 7px; }
-    .search-wrap { margin: 1rem 0 1.25rem; }
-    .search-input { width: 100%; padding: 0.65rem 0.9rem; border-radius: 8px; border: 1px solid var(--border); background: var(--card); color: var(--text); font-size: 0.95rem; }
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin: 1rem 0 1.25rem; }
+    .search-input { flex: 1 1 280px; padding: 0.65rem 0.9rem; border-radius: 8px; border: 1px solid var(--border); background: var(--card); color: var(--text); font-size: 0.95rem; }
+    .toggle-label { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.9rem; color: var(--muted); background: var(--card); border: 1px solid var(--border); padding: 0.55rem 0.85rem; border-radius: 8px; cursor: pointer; }
     .card, .empty, .table-wrap { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1rem 1.25rem; margin-bottom: 1rem; }
     .table-wrap { overflow-x: auto; padding: 0.5rem 1rem; }
-    table { width: 100%; border-collapse: collapse; min-width: 640px; }
+    table { width: 100%; border-collapse: collapse; min-width: 660px; }
     th, td { text-align: left; padding: 0.65rem 0.5rem; border-bottom: 1px solid var(--border); font-size: 0.92rem; }
     a { color: var(--accent); }
-    .badge { display: inline-block; font-size: 0.72rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 4px; }
+    .anchor-link { color: var(--text); text-decoration: none; }
+    .anchor-link:hover { text-decoration: underline; }
+    .badge { display: inline-block; font-size: 0.72rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 4px; vertical-align: middle; }
     .badge-break { background: rgba(255,92,122,0.2); color: #ff8ca1; }
+    .badge-silent { background: rgba(245,158,11,0.2); color: #fbbf24; border: 1px solid rgba(245,158,11,0.45); margin-left: 0.4rem; }
     .badge-info { background: rgba(58,210,159,0.18); color: #6be5bb; }
+    .more-changes { margin-top: 0.65rem; }
+    .more-changes summary { cursor: pointer; color: var(--accent); font-size: 0.9rem; }
     code { font-size: 0.84em; color: #c7d5f2; }
     .hidden { display: none !important; }
   </style>
@@ -134,12 +160,17 @@ export function buildSite(options = {}) {
   <main>
     <h1>OpenAPI Watch</h1>
     <p class="sub">Daily automated OpenAPI / Swagger diff monitor catching silent breaking changes before production breaks.</p>
-    <p><a href="./rss.xml">RSS Feed</a> · <a href="./feed.json">JSON Feed</a> · <a href="https://github.com/marketbrief247-pixel/openapi-watch" rel="noopener noreferrer">GitHub</a></p>
+    <div class="feed-bar">
+      <a href="./rss.xml">RSS Feed</a> ·
+      <a href="./feed.json">JSON Feed</a> ·
+      <a href="https://github.com/marketbrief247-pixel/openapi-watch" rel="noopener noreferrer">GitHub</a>
+      <button id="copyRssBtn" class="copy-btn" type="button">Copy RSS URL</button>
+    </div>
 
     <section class="kpi-grid" aria-label="Monitoring summary">
       <div class="kpi"><div class="label">Monitored APIs</div><div class="val">${targets.length}</div></div>
       <div class="kpi"><div class="label">Endpoints Tracked</div><div class="val">${totalEndpoints.toLocaleString("en-US")}</div></div>
-      <div class="kpi"><div class="label">Diffs Logged</div><div class="val">${diffs.length}</div></div>
+      <div class="kpi"><div class="label">Breaking Catches</div><div class="val">${totalBreaking}</div></div>
       <div class="kpi"><div class="label">Last Updated</div><div class="val" style="font-size:1rem;">${escapeHtml(generatedAt.slice(0, 16).replace("T", " "))} UTC</div></div>
     </section>
 
@@ -151,8 +182,9 @@ export function buildSite(options = {}) {
       <a class="cta-btn" href="https://github.com/marketbrief247-pixel/openapi-watch/issues/new?title=Custom+API+Alert+Request" rel="noopener noreferrer">Request Custom Monitor</a>
     </section>
 
-    <div class="search-wrap">
-      <input id="filterInput" class="search-input" type="search" placeholder="Filter APIs or diffs (e.g. stripe, github, cloudflare, slack, payments)..." aria-label="Filter APIs or diffs">
+    <div class="filter-bar">
+      <input id="filterInput" class="search-input" type="search" placeholder="Filter APIs, endpoints, or categories (e.g. cloudflare, stripe, revoke_user, payments)..." aria-label="Filter APIs or diffs">
+      <label class="toggle-label"><input id="breakingOnly" type="checkbox"> Breaking diffs only</label>
     </div>
 
     <h2>Latest Detected API Diffs</h2>
@@ -169,15 +201,32 @@ export function buildSite(options = {}) {
   <script>
     (function () {
       var input = document.getElementById("filterInput");
-      if (!input) return;
-      input.addEventListener("input", function () {
-        var q = input.value.trim().toLowerCase();
+      var breakingToggle = document.getElementById("breakingOnly");
+      var copyBtn = document.getElementById("copyRssBtn");
+      function applyFilters() {
+        var q = input ? input.value.trim().toLowerCase() : "";
+        var onlyBreak = Boolean(breakingToggle && breakingToggle.checked);
         var items = document.querySelectorAll(".filter-item");
         for (var i = 0; i < items.length; i++) {
           var hay = items[i].getAttribute("data-search") || "";
-          items[i].classList.toggle("hidden", q !== "" && hay.indexOf(q) === -1);
+          var matchText = q === "" || hay.indexOf(q) !== -1;
+          var isDiff = items[i].classList.contains("diff-card");
+          var bCount = Number(items[i].getAttribute("data-breaking") || "0");
+          var matchBreak = !onlyBreak || !isDiff || bCount > 0;
+          items[i].classList.toggle("hidden", !(matchText && matchBreak));
         }
-      });
+      }
+      if (input) input.addEventListener("input", applyFilters);
+      if (breakingToggle) breakingToggle.addEventListener("change", applyFilters);
+      if (copyBtn && navigator.clipboard) {
+        copyBtn.addEventListener("click", function () {
+          var rssUrl = new URL("./rss.xml", window.location.href).href;
+          navigator.clipboard.writeText(rssUrl).then(function () {
+            copyBtn.textContent = "Copied!";
+            setTimeout(function () { copyBtn.textContent = "Copy RSS URL"; }, 1800);
+          });
+        });
+      }
     })();
   </script>
 </body>
@@ -237,6 +286,7 @@ ${rssItems}
     docsDir,
     targetCount: targets.length,
     totalEndpoints,
+    totalBreaking,
     diffCount: diffs.length,
     files: ["index.html", "rss.xml", "feed.json"]
   };

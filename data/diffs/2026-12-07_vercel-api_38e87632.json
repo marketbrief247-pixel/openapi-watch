@@ -1,0 +1,64 @@
+{
+  "targetId": "vercel-api",
+  "targetName": "Vercel REST API",
+  "category": "Cloud & Hosting",
+  "docsUrl": "https://vercel.com/docs/rest-api",
+  "detectedAt": "2026-12-07T21:00:03.426Z",
+  "prevVersion": "0.0.1",
+  "nextVersion": "0.0.1",
+  "breakingCount": 0,
+  "nonBreakingCount": 4,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/kms/issuers response:201.rotationPolicy",
+      "detail": "Optional/new response property 'rotationPolicy' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/kms/issuers/{issuerId}/keys/{keyId}/revoke response:200.rotationPolicy",
+      "detail": "Optional/new response property 'rotationPolicy' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v1/kms/issuers/{issuerId} response:200.rotationPolicy",
+      "detail": "Optional/new response property 'rotationPolicy' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/kms/issuers/{issuerId} response:200.rotationPolicy",
+      "detail": "Optional/new response property 'rotationPolicy' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/kms/issuers response:201.rotationPolicy",
+      "detail": "Optional/new response property 'rotationPolicy' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/kms/issuers/{issuerId}/keys/{keyId}/revoke response:200.rotationPolicy",
+      "detail": "Optional/new response property 'rotationPolicy' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v1/kms/issuers/{issuerId} response:200.rotationPolicy",
+      "detail": "Optional/new response property 'rotationPolicy' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/kms/issuers/{issuerId} response:200.rotationPolicy",
+      "detail": "Optional/new response property 'rotationPolicy' added."
+    }
+  ]
+}

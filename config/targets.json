@@ -14,11 +14,25 @@
       "category": "Payments"
     },
     {
+      "id": "square-api",
+      "name": "Square Connect API",
+      "spec_url": "https://raw.githubusercontent.com/square/connect-api-specification/master/api.json",
+      "docs_url": "https://developer.squareup.com/reference/square",
+      "category": "Payments"
+    },
+    {
       "id": "github-rest",
       "name": "GitHub REST API",
       "spec_url": "https://raw.githubusercontent.com/github/rest-api-description/main/descriptions/api.github.com/api.github.com.json",
       "docs_url": "https://docs.github.com/en/rest",
       "category": "Developer Tools"
+    },
+    {
+      "id": "circleci-api",
+      "name": "CircleCI API v2",
+      "spec_url": "https://circleci.com/api/v2/openapi.json",
+      "docs_url": "https://circleci.com/docs/api/v2/index.html",
+      "category": "CI/CD"
     },
     {
       "id": "cloudflare-api",
@@ -35,6 +49,41 @@
       "category": "Cloud & Hosting"
     },
     {
+      "id": "supabase-api",
+      "name": "Supabase Management API",
+      "spec_url": "https://api.supabase.com/api/v1-json",
+      "docs_url": "https://supabase.com/docs/reference/api/introduction",
+      "category": "Database"
+    },
+    {
+      "id": "kubernetes-api",
+      "name": "Kubernetes API",
+      "spec_url": "https://raw.githubusercontent.com/kubernetes/kubernetes/master/api/openapi-spec/swagger.json",
+      "docs_url": "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.30/",
+      "category": "Infrastructure"
+    },
+    {
+      "id": "sentry-api",
+      "name": "Sentry API",
+      "spec_url": "https://raw.githubusercontent.com/getsentry/sentry-api-schema/main/openapi-derefed.json",
+      "docs_url": "https://docs.sentry.io/api/",
+      "category": "Observability"
+    },
+    {
+      "id": "grafana-api",
+      "name": "Grafana HTTP API",
+      "spec_url": "https://raw.githubusercontent.com/grafana/grafana/main/public/openapi3.json",
+      "docs_url": "https://grafana.com/docs/grafana/latest/developers/http_api/",
+      "category": "Observability"
+    },
+    {
+      "id": "pagerduty-api",
+      "name": "PagerDuty REST API v2",
+      "spec_url": "https://raw.githubusercontent.com/PagerDuty/api-schema/main/reference/REST/openapiv3.json",
+      "docs_url": "https://developer.pagerduty.com/api-reference/",
+      "category": "Incident Ops"
+    },
+    {
       "id": "discord-api",
       "name": "Discord HTTP API",
       "spec_url": "https://raw.githubusercontent.com/discord/discord-api-spec/main/specs/openapi.json",
@@ -47,6 +96,41 @@
       "spec_url": "https://raw.githubusercontent.com/slackapi/slack-api-specs/master/web-api/slack_web_openapi_v2.json",
       "docs_url": "https://api.slack.com/methods",
       "category": "Messaging"
+    },
+    {
+      "id": "twilio-api-v2010",
+      "name": "Twilio REST API (v2010)",
+      "spec_url": "https://raw.githubusercontent.com/twilio/twilio-oai/main/spec/json/twilio_api_v2010.json",
+      "docs_url": "https://www.twilio.com/docs/usage/api",
+      "category": "Communications"
+    },
+    {
+      "id": "twilio-messaging",
+      "name": "Twilio Messaging API v1",
+      "spec_url": "https://raw.githubusercontent.com/twilio/twilio-oai/main/spec/json/twilio_messaging_v1.json",
+      "docs_url": "https://www.twilio.com/docs/messaging/api",
+      "category": "Communications"
+    },
+    {
+      "id": "twilio-verify",
+      "name": "Twilio Verify API v2",
+      "spec_url": "https://raw.githubusercontent.com/twilio/twilio-oai/main/spec/json/twilio_verify_v2.json",
+      "docs_url": "https://www.twilio.com/docs/verify/api",
+      "category": "Communications"
+    },
+    {
+      "id": "twilio-conversations",
+      "name": "Twilio Conversations API v1",
+      "spec_url": "https://raw.githubusercontent.com/twilio/twilio-oai/main/spec/json/twilio_conversations_v1.json",
+      "docs_url": "https://www.twilio.com/docs/conversations/api",
+      "category": "Communications"
+    },
+    {
+      "id": "mailchimp-api",
+      "name": "Mailchimp Marketing API",
+      "spec_url": "https://api.mailchimp.com/schema/3.0/Swagger.json",
+      "docs_url": "https://mailchimp.com/developer/marketing/api/",
+      "category": "Marketing"
     },
     {
       "id": "jira-api",
@@ -63,32 +147,11 @@
       "category": "Docs & Wiki"
     },
     {
-      "id": "twilio-api-v2010",
-      "name": "Twilio REST API (v2010)",
-      "spec_url": "https://raw.githubusercontent.com/twilio/twilio-oai/main/spec/json/twilio_api_v2010.json",
-      "docs_url": "https://www.twilio.com/docs/usage/api",
-      "category": "Communications"
-    },
-    {
-      "id": "pagerduty-api",
-      "name": "PagerDuty REST API v2",
-      "spec_url": "https://raw.githubusercontent.com/PagerDuty/api-schema/main/reference/REST/openapiv3.json",
-      "docs_url": "https://developer.pagerduty.com/api-reference/",
-      "category": "Incident Ops"
-    },
-    {
       "id": "box-api",
       "name": "Box Platform API",
       "spec_url": "https://raw.githubusercontent.com/box/box-openapi/main/openapi.json",
       "docs_url": "https://developer.box.com/reference/",
       "category": "Storage & Content"
-    },
-    {
-      "id": "kubernetes-api",
-      "name": "Kubernetes API",
-      "spec_url": "https://raw.githubusercontent.com/kubernetes/kubernetes/master/api/openapi-spec/swagger.json",
-      "docs_url": "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.30/",
-      "category": "Infrastructure"
     },
     {
       "id": "openai-api",

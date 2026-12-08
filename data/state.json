@@ -1,7 +1,7 @@
 {
   "targets": {
     "stripe-api": {
-      "lastCheckedAt": "2026-12-07T09:39:45.802Z",
+      "lastCheckedAt": "2026-12-08T02:31:30.993Z",
       "lastStatus": 304,
       "sha256": "7cff4cc46d0654101a36a3302f7544640f5f73e4f3cad6f264f0e23c19fa1776",
       "etag": "W/\"66ba08254f450bce0bd8d29a246d321c5884608896a23c223994bc75bc4a0a92\"",
@@ -11,7 +11,7 @@
       "format": "json"
     },
     "openai-api": {
-      "lastCheckedAt": "2026-12-07T09:39:45.802Z",
+      "lastCheckedAt": "2026-12-08T02:31:30.993Z",
       "lastStatus": 200,
       "sha256": "8c58a651176a4e154b2e59c21aea12d1ac84fd4a5d10af82b39e83f3febed12e",
       "etag": null,
@@ -21,7 +21,7 @@
       "format": "yaml"
     },
     "github-rest": {
-      "lastCheckedAt": "2026-12-07T09:39:45.802Z",
+      "lastCheckedAt": "2026-12-08T02:31:30.993Z",
       "lastStatus": 304,
       "sha256": "b3bed8edc0032a53f48c0ee90aa4f99a5895bf1b2123193f17e7554aadf0d6ec",
       "etag": "W/\"72430044000265dcf822f4672dd94265be620d50154e403310e0bf89047345bb\"",
@@ -31,7 +31,7 @@
       "format": "json"
     },
     "discord-api": {
-      "lastCheckedAt": "2026-12-07T09:39:45.802Z",
+      "lastCheckedAt": "2026-12-08T02:31:30.993Z",
       "lastStatus": 304,
       "sha256": "33be28e715283003426be4666c0b558a53ce2e9a54f13217666304a2865048ba",
       "etag": "W/\"3dd217b4a22029740ca7519f51d5d69383f227765b9ed2debed3695a0b4229ee\"",
@@ -41,7 +41,7 @@
       "format": "json"
     },
     "kubernetes-api": {
-      "lastCheckedAt": "2026-12-07T09:39:45.802Z",
+      "lastCheckedAt": "2026-12-08T02:31:30.993Z",
       "lastStatus": 304,
       "sha256": "a5ffd0509edb2be823776fd0432bd480de8d0783038331a8087435c8ac1de66f",
       "etag": "W/\"f2dac9c20fdc338a66a948cd27fba8f235e6728f6a0df0d0f77182c49c10552f\"",
@@ -51,28 +51,28 @@
       "format": "json"
     },
     "cloudflare-api": {
-      "lastCheckedAt": "2026-12-07T09:39:45.802Z",
+      "lastCheckedAt": "2026-12-08T02:31:30.993Z",
       "lastStatus": 200,
-      "sha256": "bffc0a49f05416bd9f15c571028bdcb3d9722ee3f5a8f1e05bd04d0eae014a8d",
-      "etag": "W/\"32e4e8175a35594a43d0b58955eeee05ed70d41b1552a6bc41967614046581ee\"",
+      "sha256": "a3f68a650726ac87f7e877438b5723d39d7c0b0cf481593ac40be785a771def2",
+      "etag": "W/\"74f3ef55f1f0e09d61da1847b227540ed4e54fcf5bbd4f92cb182f8f1a6e7ac9\"",
       "lastModified": null,
       "specVersion": "4.0.0",
-      "endpointCount": 3982,
+      "endpointCount": 3997,
       "format": "json"
     },
     "vercel-api": {
-      "lastCheckedAt": "2026-12-07T09:39:45.802Z",
+      "lastCheckedAt": "2026-12-08T02:31:30.993Z",
       "lastStatus": 200,
-      "sha256": "1cdf235a468c70ee3ea2e292930b386ccc3d4a6e16edf98e30ab5508b3bad01d",
-      "etag": "W/\"7b902df7626e514a80847ba8c293a7a2\"",
-      "lastModified": "Mon, 07 Dec 2026 09:39:07 GMT",
+      "sha256": "36206ce6f29f528adc6e98fe7c4c5a93378963503990198f539e2aee6a12067d",
+      "etag": "W/\"12f3fcad302f8c65e053f27c12ebf000\"",
+      "lastModified": "Tue, 08 Dec 2026 02:31:36 GMT",
       "specVersion": "0.0.1",
       "endpointCount": 495,
       "format": "json"
     },
     "slack-web-api": {
-      "lastCheckedAt": "2026-12-07T09:39:45.802Z",
-      "lastStatus": 200,
+      "lastCheckedAt": "2026-12-08T02:31:30.993Z",
+      "lastStatus": 304,
       "sha256": "742a5c977180a829df8767cf57bc417d99b3713583aee83741efb9c08ca731e7",
       "etag": "W/\"15eb7083a94f24d254d9abbf6c14686adbc990428e343dd04cee5b5831086680\"",
       "lastModified": null,
@@ -81,7 +81,7 @@
       "format": "json"
     },
     "jira-api": {
-      "lastCheckedAt": "2026-12-07T09:39:45.802Z",
+      "lastCheckedAt": "2026-12-08T02:31:30.993Z",
       "lastStatus": 200,
       "sha256": "3f5b8b78eca07ac682597fa0d76d00877f1856322ee834b2aa181f7fbe0ea307",
       "etag": null,
@@ -91,7 +91,7 @@
       "format": "json"
     },
     "confluence-api": {
-      "lastCheckedAt": "2026-12-07T09:39:45.802Z",
+      "lastCheckedAt": "2026-12-08T02:31:30.993Z",
       "lastStatus": 200,
       "sha256": "40535e2a2c01547d53d824d68299098c9073e5bf7ed98a71634706759becfa31",
       "etag": null,
@@ -101,8 +101,8 @@
       "format": "json"
     },
     "twilio-api-v2010": {
-      "lastCheckedAt": "2026-12-07T09:39:45.802Z",
-      "lastStatus": 200,
+      "lastCheckedAt": "2026-12-08T02:31:30.993Z",
+      "lastStatus": 304,
       "sha256": "8f8e40c6f0e3c9bda98cacb0610316ac2f86ceb5ef4cb68486bb2f6c99e37f3b",
       "etag": "W/\"5233e0297a69cba15af1d487224b8b0951497feb052799d6c7d14ce54a19bd2a\"",
       "lastModified": null,
@@ -111,8 +111,8 @@
       "format": "json"
     },
     "pagerduty-api": {
-      "lastCheckedAt": "2026-12-07T09:39:45.802Z",
-      "lastStatus": 200,
+      "lastCheckedAt": "2026-12-08T02:31:30.993Z",
+      "lastStatus": 304,
       "sha256": "cca2908798ba4ab993304d404406977ff9f021816bd1fcaef0a0d7a2c66c3a7e",
       "etag": "W/\"7c0209718e1449a044442132cdf3dbaeabcd1c0ef3766ced5d382539b1749ec6\"",
       "lastModified": null,
@@ -121,15 +121,105 @@
       "format": "json"
     },
     "box-api": {
-      "lastCheckedAt": "2026-12-07T09:39:45.802Z",
-      "lastStatus": 200,
+      "lastCheckedAt": "2026-12-08T02:31:30.993Z",
+      "lastStatus": 304,
       "sha256": "2051af8a69f90800dd047c062e5e5881ee9a8f87695b27be9d2a7ca627d73d26",
       "etag": "W/\"fec1f876d8a1fe6d8d38644253ace9d44ed8f9237f3cc730b311e28f9d752b80\"",
       "lastModified": null,
       "specVersion": "2024.0",
       "endpointCount": 297,
       "format": "json"
+    },
+    "square-api": {
+      "lastCheckedAt": "2026-12-08T02:31:30.993Z",
+      "lastStatus": 200,
+      "sha256": "76e7cc8ba3fd94c162a3339531aafe798d5556ac34ae03e8253df815b49305f1",
+      "etag": "W/\"cfce73a3e466795d50cc7f4c31c0fb13c9013559fe8cfa7f4d14a3cc321154e6\"",
+      "lastModified": null,
+      "specVersion": "2.0",
+      "endpointCount": 332,
+      "format": "json"
+    },
+    "circleci-api": {
+      "lastCheckedAt": "2026-12-08T02:31:30.993Z",
+      "lastStatus": 200,
+      "sha256": "2a0e90982f6c46fb83b400eeb12a5f379cd69a5f052302bf13605f5555678ced",
+      "etag": null,
+      "lastModified": null,
+      "specVersion": "v2",
+      "endpointCount": 112,
+      "format": "json"
+    },
+    "supabase-api": {
+      "lastCheckedAt": "2026-12-08T02:31:30.993Z",
+      "lastStatus": 200,
+      "sha256": "a0451cbebfbc404d492707b1dd5ec4bf46f86cffba9820d94d47148dff279063",
+      "etag": "W/\"5a4ce-WvsMuy9JjfqRfrQpDe3zNNeqydY\"",
+      "lastModified": null,
+      "specVersion": "1.0.0",
+      "endpointCount": 174,
+      "format": "json"
+    },
+    "sentry-api": {
+      "lastCheckedAt": "2026-12-08T02:31:30.993Z",
+      "lastStatus": 200,
+      "sha256": "bd867f48620577e4e95447d87e2cb8e14aeeeb860f5ffc40d5b45adfee6e1115",
+      "etag": "W/\"a8548c1590fdf626f97b4aa129a9b9c87ce9faba49877bd9cb2875e4aee7272b\"",
+      "lastModified": null,
+      "specVersion": "v0",
+      "endpointCount": 295,
+      "format": "json"
+    },
+    "grafana-api": {
+      "lastCheckedAt": "2026-12-08T02:31:30.993Z",
+      "lastStatus": 200,
+      "sha256": "7f745e7d208fa8f8d3c6a3cc96476d5cb642f88919d4860113b2ffdabfffb1ac",
+      "etag": "W/\"c777ed83900fa3937f74dd52b5474c70f287d0cde38d0d80dadcf49a858a8eda\"",
+      "lastModified": null,
+      "specVersion": "0.0.1",
+      "endpointCount": 318,
+      "format": "json"
+    },
+    "twilio-messaging": {
+      "lastCheckedAt": "2026-12-08T02:31:30.993Z",
+      "lastStatus": 200,
+      "sha256": "43ecdb5ef26911df9b3dbb079f2c3ac2274b038b212780588ef4758eab5fa6d9",
+      "etag": "W/\"801620d2ed2994cf7ec2678db2e2b5bb74958ca163a2f082321ead9fd09ed930\"",
+      "lastModified": null,
+      "specVersion": "1.0.0",
+      "endpointCount": 58,
+      "format": "json"
+    },
+    "twilio-verify": {
+      "lastCheckedAt": "2026-12-08T02:31:30.993Z",
+      "lastStatus": 200,
+      "sha256": "2ebc548f1f1da79adcb08bd577e122be64c0bc087a0edf4c0417214b0c564977",
+      "etag": "W/\"f1561d778d5d04469c6df6be892b6a20b778e5ecc8cfca47471d037131f3774b\"",
+      "lastModified": null,
+      "specVersion": "1.0.0",
+      "endpointCount": 57,
+      "format": "json"
+    },
+    "twilio-conversations": {
+      "lastCheckedAt": "2026-12-08T02:31:30.993Z",
+      "lastStatus": 200,
+      "sha256": "6a37056c7727c1c1ce4d892de95963ccbdc479b5d2c44e867c44fe42d8e0355b",
+      "etag": "W/\"9bf3f80c816eab6194a53b10e695e246077684e2104b2d8f1b504f52f11eedfc\"",
+      "lastModified": null,
+      "specVersion": "1.0.0",
+      "endpointCount": 103,
+      "format": "json"
+    },
+    "mailchimp-api": {
+      "lastCheckedAt": "2026-12-08T02:31:30.993Z",
+      "lastStatus": 200,
+      "sha256": "cc58508835a75caf23109689cd6cb0a7b2058f7f78f27d799120bfa15632f2fe",
+      "etag": null,
+      "lastModified": null,
+      "specVersion": "3.0.91",
+      "endpointCount": 0,
+      "format": "json"
     }
   },
-  "lastRunAt": "2026-12-07T09:39:45.802Z"
+  "lastRunAt": "2026-12-08T02:31:30.993Z"
 }

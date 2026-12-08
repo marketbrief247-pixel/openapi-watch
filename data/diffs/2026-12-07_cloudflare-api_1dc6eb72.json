@@ -1,0 +1,233 @@
+{
+  "targetId": "cloudflare-api",
+  "targetName": "Cloudflare API",
+  "category": "Infrastructure",
+  "docsUrl": "https://developers.cloudflare.com/api/",
+  "detectedAt": "2026-12-07T21:00:03.426Z",
+  "prevVersion": "4.0.0",
+  "nextVersion": "4.0.0",
+  "breakingCount": 2,
+  "nonBreakingCount": 16,
+  "breaking": [
+    {
+      "severity": "BREAKING",
+      "kind": "PARAMETER_REMOVED",
+      "location": "POST /accounts/{account_id}/access/organizations/revoke_user (query:devices)",
+      "detail": "Parameter 'devices' (query) was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "PARAMETER_REMOVED",
+      "location": "POST /{account_or_zone}/{account_or_zone_id}/access/organizations/revoke_user (query:devices)",
+      "detail": "Parameter 'devices' (query) was removed."
+    }
+  ],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/ai/v1/chat/completions",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/ai/v1/chat/completions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/ai/v1/embeddings",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/ai/v1/embeddings' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/ai/v1/messages",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/ai/v1/messages' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/ai/v1/responses",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/ai/v1/responses' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "POST /accounts/{account_id}/r2/temp-access-credentials (header:cf-r2-jurisdiction)",
+      "detail": "Optional parameter 'cf-r2-jurisdiction' (header) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/resource-library/applications/{id}/tags",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/resource-library/applications/{id}/tags' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /radar/cves",
+      "detail": "New endpoint operation 'GET /radar/cves' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /radar/cves/capecs/{capec_id}",
+      "detail": "New endpoint operation 'GET /radar/cves/capecs/{capec_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /radar/cves/cwes/{cwe_id}",
+      "detail": "New endpoint operation 'GET /radar/cves/cwes/{cwe_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /radar/cves/summary/{dimension}",
+      "detail": "New endpoint operation 'GET /radar/cves/summary/{dimension}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /radar/cves/timeseries",
+      "detail": "New endpoint operation 'GET /radar/cves/timeseries' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /radar/cves/timeseries_groups/{dimension}",
+      "detail": "New endpoint operation 'GET /radar/cves/timeseries_groups/{dimension}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /radar/cves/{cve_id}",
+      "detail": "New endpoint operation 'GET /radar/cves/{cve_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /radar/cves/{cve_id}/epss",
+      "detail": "New endpoint operation 'GET /radar/cves/{cve_id}/epss' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /radar/zero_wire/briefings",
+      "detail": "New endpoint operation 'GET /radar/zero_wire/briefings' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /radar/zero_wire/briefings/{slug}",
+      "detail": "New endpoint operation 'GET /radar/zero_wire/briefings/{slug}' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "BREAKING",
+      "kind": "PARAMETER_REMOVED",
+      "location": "POST /accounts/{account_id}/access/organizations/revoke_user (query:devices)",
+      "detail": "Parameter 'devices' (query) was removed."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/ai/v1/chat/completions",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/ai/v1/chat/completions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/ai/v1/embeddings",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/ai/v1/embeddings' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/ai/v1/messages",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/ai/v1/messages' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/ai/v1/responses",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/ai/v1/responses' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "POST /accounts/{account_id}/r2/temp-access-credentials (header:cf-r2-jurisdiction)",
+      "detail": "Optional parameter 'cf-r2-jurisdiction' (header) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/resource-library/applications/{id}/tags",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/resource-library/applications/{id}/tags' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /radar/cves",
+      "detail": "New endpoint operation 'GET /radar/cves' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /radar/cves/capecs/{capec_id}",
+      "detail": "New endpoint operation 'GET /radar/cves/capecs/{capec_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /radar/cves/cwes/{cwe_id}",
+      "detail": "New endpoint operation 'GET /radar/cves/cwes/{cwe_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /radar/cves/summary/{dimension}",
+      "detail": "New endpoint operation 'GET /radar/cves/summary/{dimension}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /radar/cves/timeseries",
+      "detail": "New endpoint operation 'GET /radar/cves/timeseries' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /radar/cves/timeseries_groups/{dimension}",
+      "detail": "New endpoint operation 'GET /radar/cves/timeseries_groups/{dimension}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /radar/cves/{cve_id}",
+      "detail": "New endpoint operation 'GET /radar/cves/{cve_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /radar/cves/{cve_id}/epss",
+      "detail": "New endpoint operation 'GET /radar/cves/{cve_id}/epss' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /radar/zero_wire/briefings",
+      "detail": "New endpoint operation 'GET /radar/zero_wire/briefings' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /radar/zero_wire/briefings/{slug}",
+      "detail": "New endpoint operation 'GET /radar/zero_wire/briefings/{slug}' added."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "PARAMETER_REMOVED",
+      "location": "POST /{account_or_zone}/{account_or_zone_id}/access/organizations/revoke_user (query:devices)",
+      "detail": "Parameter 'devices' (query) was removed."
+    }
+  ]
+}

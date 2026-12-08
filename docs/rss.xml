@@ -3,8 +3,21 @@
   <channel>
     <title>OpenAPI Watch — Silent Breaking-Change Digest</title>
     <link>https://marketbrief247-pixel.github.io/openapi-watch</link>
-    <description>Daily automated OpenAPI &amp; Swagger diff monitor tracking 13 major developer and SaaS APIs (9,825 endpoints) for silent breaking changes.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 09:39:47 GMT</lastBuildDate>
-
+    <description>Daily automated OpenAPI &amp; Swagger diff monitor tracking 22 major developer and SaaS APIs (11,289 endpoints) for silent breaking changes.</description>
+    <lastBuildDate>Tue, 08 Dec 2026 02:31:40 GMT</lastBuildDate>
+    <item>
+      <title>Vercel REST API: 0 breaking, 4 non-breaking change(s)</title>
+      <link>https://vercel.com/docs/rest-api</link>
+      <guid isPermaLink="false">vercel-api-2026-12-07T21:00:03.426Z</guid>
+      <pubDate>Mon, 07 Dec 2026 21:00:03 GMT</pubDate>
+      <description>[NON_BREAKING] POST /v1/kms/issuers response:201.rotationPolicy: Optional/new response property &#39;rotationPolicy&#39; added. | [NON_BREAKING] POST /v1/kms/issuers/{issuerId}/keys/{keyId}/revoke response:200.rotationPolicy: Optional/new response property &#39;rotationPolicy&#39; added. | [NON_BREAKING] GET /v1/kms/issuers/{issuerId} response:200.rotationPolicy: Optional/new response property &#39;rotationPolicy&#39; added. | [NON_BREAKING] PATCH /v1/kms/issuers/{issuerId} response:200.rotationPolicy: Optional/new response property &#39;rotationPolicy&#39; added.</description>
+    </item>
+    <item>
+      <title>Cloudflare API: 2 breaking, 16 non-breaking change(s)</title>
+      <link>https://developers.cloudflare.com/api/</link>
+      <guid isPermaLink="false">cloudflare-api-2026-12-07T21:00:03.426Z</guid>
+      <pubDate>Mon, 07 Dec 2026 21:00:03 GMT</pubDate>
+      <description>[BREAKING] POST /accounts/{account_id}/access/organizations/revoke_user (query:devices): Parameter &#39;devices&#39; (query) was removed. | [BREAKING] POST /{account_or_zone}/{account_or_zone_id}/access/organizations/revoke_user (query:devices): Parameter &#39;devices&#39; (query) was removed. | [NON_BREAKING] POST /accounts/{account_id}/ai/v1/chat/completions: New endpoint operation &#39;POST /accounts/{account_id}/ai/v1/chat/completions&#39; added. | [NON_BREAKING] POST /accounts/{account_id}/ai/v1/embeddings: New endpoint operation &#39;POST /accounts/{account_id}/ai/v1/embeddings&#39; added. | [NON_BREAKING] POST /accounts/{account_id}/ai/v1/messages: New endpoint operation &#39;POST /accounts/{account_id}/ai/v1/messages&#39; added.</description>
+    </item>
   </channel>
 </rss>
