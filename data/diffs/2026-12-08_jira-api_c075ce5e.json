@@ -1,0 +1,28 @@
+{
+  "targetId": "jira-api",
+  "targetName": "Jira Cloud Platform API",
+  "category": "Project Management",
+  "docsUrl": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/",
+  "detectedAt": "2026-12-08T21:00:03.489Z",
+  "prevVersion": "1001.0.0-SNAPSHOT-46831ff5698f6e11eac9cb4841e4f2b84df2f950",
+  "nextVersion": "1001.0.0-SNAPSHOT-4559e3c2efd15c7d59864d4e2927a798d37809dc",
+  "breakingCount": 1,
+  "nonBreakingCount": 0,
+  "breaking": [
+    {
+      "severity": "BREAKING",
+      "kind": "PARAMETER_REMOVED",
+      "location": "GET /rest/api/3/workflow/rule/config (query:draft)",
+      "detail": "Parameter 'draft' (query) was removed."
+    }
+  ],
+  "nonBreaking": [],
+  "changes": [
+    {
+      "severity": "BREAKING",
+      "kind": "PARAMETER_REMOVED",
+      "location": "GET /rest/api/3/workflow/rule/config (query:draft)",
+      "detail": "Parameter 'draft' (query) was removed."
+    }
+  ]
+}

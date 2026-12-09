@@ -1,0 +1,124 @@
+{
+  "targetId": "vercel-api",
+  "targetName": "Vercel REST API",
+  "category": "Cloud & Hosting",
+  "docsUrl": "https://vercel.com/docs/rest-api",
+  "detectedAt": "2026-12-08T21:00:03.489Z",
+  "prevVersion": "0.0.1",
+  "nextVersion": "0.0.1",
+  "breakingCount": 0,
+  "nonBreakingCount": 9,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/perimeters",
+      "detail": "New endpoint operation 'POST /v1/perimeters' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/perimeters",
+      "detail": "New endpoint operation 'GET /v1/perimeters' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/perimeters/{perimeterId}/rollback",
+      "detail": "New endpoint operation 'POST /v1/perimeters/{perimeterId}/rollback' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/perimeters/{perimeterId}/rename",
+      "detail": "New endpoint operation 'POST /v1/perimeters/{perimeterId}/rename' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/perimeters/{perimeterId}",
+      "detail": "New endpoint operation 'GET /v1/perimeters/{perimeterId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /v1/perimeters/{perimeterId}",
+      "detail": "New endpoint operation 'PUT /v1/perimeters/{perimeterId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /v1/perimeters/{perimeterId}",
+      "detail": "New endpoint operation 'DELETE /v1/perimeters/{perimeterId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/perimeters/{perimeterId}/versions",
+      "detail": "New endpoint operation 'GET /v1/perimeters/{perimeterId}/versions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/perimeters/{perimeterId}/versions/{number}",
+      "detail": "New endpoint operation 'GET /v1/perimeters/{perimeterId}/versions/{number}' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/perimeters",
+      "detail": "New endpoint operation 'POST /v1/perimeters' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/perimeters",
+      "detail": "New endpoint operation 'GET /v1/perimeters' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/perimeters/{perimeterId}/rollback",
+      "detail": "New endpoint operation 'POST /v1/perimeters/{perimeterId}/rollback' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/perimeters/{perimeterId}/rename",
+      "detail": "New endpoint operation 'POST /v1/perimeters/{perimeterId}/rename' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/perimeters/{perimeterId}",
+      "detail": "New endpoint operation 'GET /v1/perimeters/{perimeterId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /v1/perimeters/{perimeterId}",
+      "detail": "New endpoint operation 'PUT /v1/perimeters/{perimeterId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /v1/perimeters/{perimeterId}",
+      "detail": "New endpoint operation 'DELETE /v1/perimeters/{perimeterId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/perimeters/{perimeterId}/versions",
+      "detail": "New endpoint operation 'GET /v1/perimeters/{perimeterId}/versions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/perimeters/{perimeterId}/versions/{number}",
+      "detail": "New endpoint operation 'GET /v1/perimeters/{perimeterId}/versions/{number}' added."
+    }
+  ]
+}

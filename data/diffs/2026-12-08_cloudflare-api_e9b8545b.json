@@ -1,0 +1,101 @@
+{
+  "targetId": "cloudflare-api",
+  "targetName": "Cloudflare API",
+  "category": "Infrastructure",
+  "docsUrl": "https://developers.cloudflare.com/api/",
+  "detectedAt": "2026-12-08T21:00:03.489Z",
+  "prevVersion": "4.0.0",
+  "nextVersion": "4.0.0",
+  "breakingCount": 6,
+  "nonBreakingCount": 1,
+  "breaking": [
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PATCH /accounts/{account_id}/queues/{queue_id} requestBody.settings.delivery_delay",
+      "detail": "Property 'delivery_delay' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PATCH /accounts/{account_id}/queues/{queue_id} requestBody.settings.delivery_paused",
+      "detail": "Property 'delivery_paused' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PATCH /accounts/{account_id}/queues/{queue_id} requestBody.settings.message_retention_period",
+      "detail": "Property 'message_retention_period' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PUT /accounts/{account_id}/queues/{queue_id} requestBody.settings.delivery_delay",
+      "detail": "Property 'delivery_delay' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PUT /accounts/{account_id}/queues/{queue_id} requestBody.settings.delivery_paused",
+      "detail": "Property 'delivery_paused' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PUT /accounts/{account_id}/queues/{queue_id} requestBody.settings.message_retention_period",
+      "detail": "Property 'message_retention_period' was removed from request schema."
+    }
+  ],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/queues requestBody.settings.delivery_paused",
+      "detail": "Optional/new request property 'delivery_paused' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/queues requestBody.settings.delivery_paused",
+      "detail": "Optional/new request property 'delivery_paused' added."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PATCH /accounts/{account_id}/queues/{queue_id} requestBody.settings.delivery_delay",
+      "detail": "Property 'delivery_delay' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PATCH /accounts/{account_id}/queues/{queue_id} requestBody.settings.delivery_paused",
+      "detail": "Property 'delivery_paused' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PATCH /accounts/{account_id}/queues/{queue_id} requestBody.settings.message_retention_period",
+      "detail": "Property 'message_retention_period' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PUT /accounts/{account_id}/queues/{queue_id} requestBody.settings.delivery_delay",
+      "detail": "Property 'delivery_delay' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PUT /accounts/{account_id}/queues/{queue_id} requestBody.settings.delivery_paused",
+      "detail": "Property 'delivery_paused' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PUT /accounts/{account_id}/queues/{queue_id} requestBody.settings.message_retention_period",
+      "detail": "Property 'message_retention_period' was removed from request schema."
+    }
+  ]
+}

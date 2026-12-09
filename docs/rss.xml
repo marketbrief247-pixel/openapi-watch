@@ -3,8 +3,36 @@
   <channel>
     <title>OpenAPI Watch — Silent Breaking-Change Digest</title>
     <link>https://marketbrief247-pixel.github.io/openapi-watch</link>
-    <description>Daily automated OpenAPI &amp; Swagger diff monitor tracking 22 major developer and SaaS APIs (11,289 endpoints) for silent breaking changes.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 02:31:40 GMT</lastBuildDate>
+    <description>Daily automated OpenAPI &amp; Swagger diff monitor tracking 22 major developer and SaaS APIs (11,304 endpoints) for silent breaking changes.</description>
+    <lastBuildDate>Tue, 08 Dec 2026 21:00:20 GMT</lastBuildDate>
+    <item>
+      <title>Vercel REST API: 0 breaking, 9 non-breaking change(s)</title>
+      <link>https://vercel.com/docs/rest-api</link>
+      <guid isPermaLink="false">vercel-api-2026-12-08T21:00:03.489Z</guid>
+      <pubDate>Tue, 08 Dec 2026 21:00:03 GMT</pubDate>
+      <description>[NON_BREAKING] POST /v1/perimeters: New endpoint operation &#39;POST /v1/perimeters&#39; added. | [NON_BREAKING] GET /v1/perimeters: New endpoint operation &#39;GET /v1/perimeters&#39; added. | [NON_BREAKING] POST /v1/perimeters/{perimeterId}/rollback: New endpoint operation &#39;POST /v1/perimeters/{perimeterId}/rollback&#39; added. | [NON_BREAKING] POST /v1/perimeters/{perimeterId}/rename: New endpoint operation &#39;POST /v1/perimeters/{perimeterId}/rename&#39; added. | [NON_BREAKING] GET /v1/perimeters/{perimeterId}: New endpoint operation &#39;GET /v1/perimeters/{perimeterId}&#39; added.</description>
+    </item>
+    <item>
+      <title>Jira Cloud Platform API: 1 breaking, 0 non-breaking change(s)</title>
+      <link>https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/</link>
+      <guid isPermaLink="false">jira-api-2026-12-08T21:00:03.489Z</guid>
+      <pubDate>Tue, 08 Dec 2026 21:00:03 GMT</pubDate>
+      <description>[BREAKING] GET /rest/api/3/workflow/rule/config (query:draft): Parameter &#39;draft&#39; (query) was removed.</description>
+    </item>
+    <item>
+      <title>Confluence Cloud API v2: 0 breaking, 6 non-breaking change(s)</title>
+      <link>https://developer.atlassian.com/cloud/confluence/rest/v2/intro/</link>
+      <guid isPermaLink="false">confluence-api-2026-12-08T21:00:03.489Z</guid>
+      <pubDate>Tue, 08 Dec 2026 21:00:03 GMT</pubDate>
+      <description>[NON_BREAKING] GET /slides/{id}/restriction-state: New endpoint operation &#39;GET /slides/{id}/restriction-state&#39; added. | [NON_BREAKING] PUT /slides/{id}/restriction-state: New endpoint operation &#39;PUT /slides/{id}/restriction-state&#39; added. | [NON_BREAKING] GET /slides/{id}/permissions: New endpoint operation &#39;GET /slides/{id}/permissions&#39; added. | [NON_BREAKING] POST /slides/{id}/permissions: New endpoint operation &#39;POST /slides/{id}/permissions&#39; added. | [NON_BREAKING] PUT /slides/{id}/permissions: New endpoint operation &#39;PUT /slides/{id}/permissions&#39; added.</description>
+    </item>
+    <item>
+      <title>Cloudflare API: 6 breaking, 1 non-breaking change(s)</title>
+      <link>https://developers.cloudflare.com/api/</link>
+      <guid isPermaLink="false">cloudflare-api-2026-12-08T21:00:03.489Z</guid>
+      <pubDate>Tue, 08 Dec 2026 21:00:03 GMT</pubDate>
+      <description>[BREAKING] PATCH /accounts/{account_id}/queues/{queue_id} requestBody.settings.delivery_delay: Property &#39;delivery_delay&#39; was removed from request schema. | [BREAKING] PATCH /accounts/{account_id}/queues/{queue_id} requestBody.settings.delivery_paused: Property &#39;delivery_paused&#39; was removed from request schema. | [BREAKING] PATCH /accounts/{account_id}/queues/{queue_id} requestBody.settings.message_retention_period: Property &#39;message_retention_period&#39; was removed from request schema. | [BREAKING] PUT /accounts/{account_id}/queues/{queue_id} requestBody.settings.delivery_delay: Property &#39;delivery_delay&#39; was removed from request schema. | [BREAKING] PUT /accounts/{account_id}/queues/{queue_id} requestBody.settings.delivery_paused: Property &#39;delivery_paused&#39; was removed from request schema.</description>
+    </item>
     <item>
       <title>Vercel REST API: 0 breaking, 4 non-breaking change(s)</title>
       <link>https://vercel.com/docs/rest-api</link>

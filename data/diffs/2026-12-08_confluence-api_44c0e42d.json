@@ -1,0 +1,88 @@
+{
+  "targetId": "confluence-api",
+  "targetName": "Confluence Cloud API v2",
+  "category": "Docs & Wiki",
+  "docsUrl": "https://developer.atlassian.com/cloud/confluence/rest/v2/intro/",
+  "detectedAt": "2026-12-08T21:00:03.489Z",
+  "prevVersion": "2.0.0",
+  "nextVersion": "2.0.0",
+  "breakingCount": 0,
+  "nonBreakingCount": 6,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /slides/{id}/restriction-state",
+      "detail": "New endpoint operation 'GET /slides/{id}/restriction-state' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /slides/{id}/restriction-state",
+      "detail": "New endpoint operation 'PUT /slides/{id}/restriction-state' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /slides/{id}/permissions",
+      "detail": "New endpoint operation 'GET /slides/{id}/permissions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /slides/{id}/permissions",
+      "detail": "New endpoint operation 'POST /slides/{id}/permissions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /slides/{id}/permissions",
+      "detail": "New endpoint operation 'PUT /slides/{id}/permissions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /slides/{id}/permissions",
+      "detail": "New endpoint operation 'DELETE /slides/{id}/permissions' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /slides/{id}/restriction-state",
+      "detail": "New endpoint operation 'GET /slides/{id}/restriction-state' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /slides/{id}/restriction-state",
+      "detail": "New endpoint operation 'PUT /slides/{id}/restriction-state' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /slides/{id}/permissions",
+      "detail": "New endpoint operation 'GET /slides/{id}/permissions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /slides/{id}/permissions",
+      "detail": "New endpoint operation 'POST /slides/{id}/permissions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /slides/{id}/permissions",
+      "detail": "New endpoint operation 'PUT /slides/{id}/permissions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /slides/{id}/permissions",
+      "detail": "New endpoint operation 'DELETE /slides/{id}/permissions' added."
+    }
+  ]
+}
