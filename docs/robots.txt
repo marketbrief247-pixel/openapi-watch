@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://marketbrief247-pixel.github.io/openapi-watch/sitemap.xml

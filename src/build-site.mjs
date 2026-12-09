@@ -274,11 +274,38 @@ ${rssItems}
     }))
   };
 
+  const baseUrl = siteUrl.replace(/\/+$/, "");
+  const robotsTxt = `User-agent: *\nAllow: /\nSitemap: ${baseUrl}/sitemap.xml\n`;
+  const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>${escapeHtml(baseUrl)}/</loc>
+    <lastmod>${generatedAt}</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>${escapeHtml(baseUrl)}/rss.xml</loc>
+    <lastmod>${generatedAt}</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>${escapeHtml(baseUrl)}/feed.json</loc>
+    <lastmod>${generatedAt}</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>
+`;
+
   const jsonText = JSON.stringify(jsonFeed, null, 2) + "\n";
   for (const outDir of [siteDir, docsDir]) {
     fs.writeFileSync(path.join(outDir, "index.html"), html, "utf8");
     fs.writeFileSync(path.join(outDir, "rss.xml"), rss, "utf8");
     fs.writeFileSync(path.join(outDir, "feed.json"), jsonText, "utf8");
+    fs.writeFileSync(path.join(outDir, "robots.txt"), robotsTxt, "utf8");
+    fs.writeFileSync(path.join(outDir, "sitemap.xml"), sitemapXml, "utf8");
   }
 
   return {
@@ -288,7 +315,7 @@ ${rssItems}
     totalEndpoints,
     totalBreaking,
     diffCount: diffs.length,
-    files: ["index.html", "rss.xml", "feed.json"]
+    files: ["index.html", "rss.xml", "feed.json", "robots.txt", "sitemap.xml"]
   };
 }
 
