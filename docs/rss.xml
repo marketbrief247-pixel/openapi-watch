@@ -3,8 +3,29 @@
   <channel>
     <title>OpenAPI Watch — Silent Breaking-Change Digest</title>
     <link>https://marketbrief247-pixel.github.io/openapi-watch</link>
-    <description>Daily automated OpenAPI &amp; Swagger diff monitor tracking 22 major developer and SaaS APIs (11,304 endpoints) for silent breaking changes.</description>
-    <lastBuildDate>Wed, 09 Dec 2026 02:05:08 GMT</lastBuildDate>
+    <description>Daily automated OpenAPI &amp; Swagger diff monitor tracking 22 major developer and SaaS APIs (11,310 endpoints) for silent breaking changes.</description>
+    <lastBuildDate>Wed, 09 Dec 2026 21:00:17 GMT</lastBuildDate>
+    <item>
+      <title>Vercel REST API: 0 breaking, 3 non-breaking change(s)</title>
+      <link>https://vercel.com/docs/rest-api</link>
+      <guid isPermaLink="false">vercel-api-2026-12-09T21:00:03.610Z</guid>
+      <pubDate>Wed, 09 Dec 2026 21:00:03 GMT</pubDate>
+      <description>[NON_BREAKING] GET /v1/organizations/{organizationId}/teams (query:includeAuthenticationStatus): Optional parameter &#39;includeAuthenticationStatus&#39; (query) added. | [NON_BREAKING] POST /v1/storage/stores/integration/direct response:200.store.capabilities.availableCredentialTypes: Optional/new response property &#39;availableCredentialTypes&#39; added. | [NON_BREAKING] GET /v7/deployments (query:ids): Optional parameter &#39;ids&#39; (query) added.</description>
+    </item>
+    <item>
+      <title>GitHub REST API: 0 breaking, 8 non-breaking change(s)</title>
+      <link>https://docs.github.com/en/rest</link>
+      <guid isPermaLink="false">github-rest-2026-12-09T21:00:03.610Z</guid>
+      <pubDate>Wed, 09 Dec 2026 21:00:03 GMT</pubDate>
+      <description>[NON_BREAKING] GET /orgs/{org}/secret-scanning/custom-patterns (query:dry_run_status): Optional parameter &#39;dry_run_status&#39; (query) added. | [NON_BREAKING] POST /orgs/{org}/secret-scanning/custom-patterns/dry-runs: New endpoint operation &#39;POST /orgs/{org}/secret-scanning/custom-patterns/dry-runs&#39; added. | [NON_BREAKING] GET /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}: New endpoint operation &#39;GET /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}&#39; added. | [NON_BREAKING] DELETE /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}: New endpoint operation &#39;DELETE /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}&#39; added. | [NON_BREAKING] GET /repos/{owner}/{repo}/secret-scanning/custom-patterns (query:dry_run_status): Optional parameter &#39;dry_run_status&#39; (query) added.</description>
+    </item>
+    <item>
+      <title>Cloudflare API: 2 breaking, 25 non-breaking change(s)</title>
+      <link>https://developers.cloudflare.com/api/</link>
+      <guid isPermaLink="false">cloudflare-api-2026-12-09T21:00:03.610Z</guid>
+      <pubDate>Wed, 09 Dec 2026 21:00:03 GMT</pubDate>
+      <description>[BREAKING] PATCH /accounts/{account_id}/workers/dispatch/namespaces/{dispatch_namespace}/scripts/{script_name}/settings requestBody.settings.observability.agents: Property &#39;agents&#39; was removed from request schema. | [BREAKING] PATCH /accounts/{account_id}/workers/scripts/{script_name}/settings requestBody.settings.observability.agents: Property &#39;agents&#39; was removed from request schema. | [NON_BREAKING] POST /accounts/{account_id}/ai-gateway/gateways response:200.result.secret_name_format: Optional/new response property &#39;secret_name_format&#39; added. | [NON_BREAKING] DELETE /accounts/{account_id}/ai-gateway/gateways/{id} response:200.result.secret_name_format: Optional/new response property &#39;secret_name_format&#39; added. | [NON_BREAKING] GET /accounts/{account_id}/ai-gateway/gateways/{id} response:200.result.secret_name_format: Optional/new response property &#39;secret_name_format&#39; added.</description>
+    </item>
     <item>
       <title>Vercel REST API: 0 breaking, 9 non-breaking change(s)</title>
       <link>https://vercel.com/docs/rest-api</link>

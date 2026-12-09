@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>OpenAPI Watch — Silent API Breaking-Change Digest</title>
-  <meta name="description" content="Daily automated OpenAPI &amp; Swagger diff monitor tracking 22 major developer and SaaS APIs (11,304 endpoints) for silent breaking changes.">
+  <meta name="description" content="Daily automated OpenAPI &amp; Swagger diff monitor tracking 22 major developer and SaaS APIs (11,310 endpoints) for silent breaking changes.">
   <meta property="og:title" content="OpenAPI Watch — Silent API Breaking-Change Digest">
-  <meta property="og:description" content="Daily automated OpenAPI &amp; Swagger diff monitor tracking 22 major developer and SaaS APIs (11,304 endpoints) for silent breaking changes.">
+  <meta property="og:description" content="Daily automated OpenAPI &amp; Swagger diff monitor tracking 22 major developer and SaaS APIs (11,310 endpoints) for silent breaking changes.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://marketbrief247-pixel.github.io/openapi-watch">
   <link rel="alternate" type="application/rss+xml" title="OpenAPI Watch RSS" href="./rss.xml">
@@ -60,9 +60,9 @@
 
     <section class="kpi-grid" aria-label="Monitoring summary">
       <div class="kpi"><div class="label">Monitored APIs</div><div class="val">22</div></div>
-      <div class="kpi"><div class="label">Endpoints Tracked</div><div class="val">11,304</div></div>
-      <div class="kpi"><div class="label">Breaking Catches</div><div class="val">9</div></div>
-      <div class="kpi"><div class="label">Last Updated</div><div class="val" style="font-size:1rem;">2026-12-09 02:05 UTC</div></div>
+      <div class="kpi"><div class="label">Endpoints Tracked</div><div class="val">11,310</div></div>
+      <div class="kpi"><div class="label">Breaking Catches</div><div class="val">11</div></div>
+      <div class="kpi"><div class="label">Last Updated</div><div class="val" style="font-size:1rem;">2026-12-09 21:00 UTC</div></div>
     </section>
 
     <section class="cta">
@@ -79,9 +79,70 @@
     </div>
 
     <h2>Latest Detected API Diffs</h2>
-    <article id="diff-vercel-api-0" class="card filter-item diff-card" data-breaking="0" data-search="vercel rest api cloud &amp; hosting post /v1/perimeters get /v1/perimeters post /v1/perimeters/{perimeterid}/rollback post /v1/perimeters/{perimeterid}/rename get /v1/perimeters/{perimeterid} put /v1/perimeters/{perimeterid} delete /v1/perimeters/{perimeterid} get /v1/perimeters/{perimeterid}/versions get /v1/perimeters/{perimeterid}/versions/{number}">
+    <article id="diff-vercel-api-0" class="card filter-item diff-card" data-breaking="0" data-search="vercel rest api cloud &amp; hosting get /v1/organizations/{organizationid}/teams (query:includeauthenticationstatus) post /v1/storage/stores/integration/direct response:200.store.capabilities.availablecredentialtypes get /v7/deployments (query:ids)">
   <header>
     <h3><a class="anchor-link" href="#diff-vercel-api-0">Vercel REST API</a></h3>
+    <time>2026-12-09T21:00:03.610Z</time>
+  </header>
+  <p class="counts">Spec version: <code>0.0.1 → 0.0.1</code> · Breaking: <strong>0</strong> · Non-breaking: <strong>3</strong></p>
+  <ul><li><span class="badge badge-info">NON_BREAKING</span> <code>GET /v1/organizations/{organizationId}/teams (query:includeAuthenticationStatus)</code> — Optional parameter &#39;includeAuthenticationStatus&#39; (query) added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>POST /v1/storage/stores/integration/direct response:200.store.capabilities.availableCredentialTypes</code> — Optional/new response property &#39;availableCredentialTypes&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>GET /v7/deployments (query:ids)</code> — Optional parameter &#39;ids&#39; (query) added.</li></ul>
+  
+</article>
+<article id="diff-github-rest-1" class="card filter-item diff-card" data-breaking="0" data-search="github rest api developer tools get /orgs/{org}/secret-scanning/custom-patterns (query:dry_run_status) post /orgs/{org}/secret-scanning/custom-patterns/dry-runs get /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id} delete /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id} get /repos/{owner}/{repo}/secret-scanning/custom-patterns (query:dry_run_status) post /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs get /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id} delete /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}">
+  <header>
+    <h3><a class="anchor-link" href="#diff-github-rest-1">GitHub REST API</a></h3>
+    <time>2026-12-09T21:00:03.610Z</time>
+  </header>
+  <p class="counts">Spec version: <code>1.1.4 → 1.1.4</code> · Breaking: <strong>0</strong> · Non-breaking: <strong>8</strong></p>
+  <ul><li><span class="badge badge-info">NON_BREAKING</span> <code>GET /orgs/{org}/secret-scanning/custom-patterns (query:dry_run_status)</code> — Optional parameter &#39;dry_run_status&#39; (query) added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>POST /orgs/{org}/secret-scanning/custom-patterns/dry-runs</code> — New endpoint operation &#39;POST /orgs/{org}/secret-scanning/custom-patterns/dry-runs&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>GET /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}</code> — New endpoint operation &#39;GET /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>DELETE /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}</code> — New endpoint operation &#39;DELETE /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>GET /repos/{owner}/{repo}/secret-scanning/custom-patterns (query:dry_run_status)</code> — Optional parameter &#39;dry_run_status&#39; (query) added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>POST /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs</code> — New endpoint operation &#39;POST /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>GET /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}</code> — New endpoint operation &#39;GET /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>DELETE /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}</code> — New endpoint operation &#39;DELETE /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}&#39; added.</li></ul>
+  
+</article>
+<article id="diff-cloudflare-api-2" class="card filter-item diff-card" data-breaking="2" data-search="cloudflare api infrastructure patch /accounts/{account_id}/workers/dispatch/namespaces/{dispatch_namespace}/scripts/{script_name}/settings requestbody.settings.observability.agents patch /accounts/{account_id}/workers/scripts/{script_name}/settings requestbody.settings.observability.agents post /accounts/{account_id}/ai-gateway/gateways response:200.result.secret_name_format delete /accounts/{account_id}/ai-gateway/gateways/{id} response:200.result.secret_name_format get /accounts/{account_id}/ai-gateway/gateways/{id} response:200.result.secret_name_format put /accounts/{account_id}/ai-gateway/gateways/{id} response:200.result.secret_name_format post /accounts/{account_id}/ai-search/instances requestbody.search_for_agents post /accounts/{account_id}/ai-search/instances response:201.result.search_for_agents delete /accounts/{account_id}/ai-search/instances/{id} response:200.result.search_for_agents get /accounts/{account_id}/ai-search/instances/{id} response:200.result.search_for_agents put /accounts/{account_id}/ai-search/instances/{id} requestbody.search_for_agents put /accounts/{account_id}/ai-search/instances/{id} response:200.result.search_for_agents post /accounts/{account_id}/ai-search/namespaces/{namespace}/instances requestbody.search_for_agents post /accounts/{account_id}/ai-search/namespaces/{namespace}/instances response:201.result.search_for_agents delete /accounts/{account_id}/ai-search/namespaces/{namespace}/instances/{id} response:200.result.search_for_agents get /accounts/{account_id}/ai-search/namespaces/{namespace}/instances/{id} response:200.result.search_for_agents put /accounts/{account_id}/ai-search/namespaces/{namespace}/instances/{id} requestbody.search_for_agents put /accounts/{account_id}/ai-search/namespaces/{namespace}/instances/{id} response:200.result.search_for_agents post /accounts/{account_id}/cloudforce-one/events/queries/create requestbody.display_json post /accounts/{account_id}/cloudforce-one/events/queries/create response:200.display_json get /accounts/{account_id}/cloudforce-one/events/queries/{query_id} response:200.display_json patch /accounts/{account_id}/cloudforce-one/events/queries/{query_id} requestbody.display_json patch /accounts/{account_id}/cloudforce-one/events/queries/{query_id} response:200.display_json post /accounts/{account_id}/cloudforce-one/events/queries/{query_id} requestbody.display_json post /accounts/{account_id}/cloudforce-one/events/queries/{query_id} response:200.display_json put /accounts/{account_id}/warp_connector/{tunnel_id}/configurations requestbody.nat_mode get /organizations/{organization_id}/accounts (query:include_descendants)">
+  <header>
+    <h3><a class="anchor-link" href="#diff-cloudflare-api-2">Cloudflare API</a> <span class="badge badge-silent">SILENT BREAKING (no version bump: 4.0.0)</span></h3>
+    <time>2026-12-09T21:00:03.610Z</time>
+  </header>
+  <p class="counts">Spec version: <code>4.0.0 → 4.0.0</code> · Breaking: <strong>2</strong> · Non-breaking: <strong>25</strong></p>
+  <ul><li><span class="badge badge-break">BREAKING</span> <code>PATCH /accounts/{account_id}/workers/dispatch/namespaces/{dispatch_namespace}/scripts/{script_name}/settings requestBody.settings.observability.agents</code> — Property &#39;agents&#39; was removed from request schema.</li>
+<li><span class="badge badge-break">BREAKING</span> <code>PATCH /accounts/{account_id}/workers/scripts/{script_name}/settings requestBody.settings.observability.agents</code> — Property &#39;agents&#39; was removed from request schema.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>POST /accounts/{account_id}/ai-gateway/gateways response:200.result.secret_name_format</code> — Optional/new response property &#39;secret_name_format&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>DELETE /accounts/{account_id}/ai-gateway/gateways/{id} response:200.result.secret_name_format</code> — Optional/new response property &#39;secret_name_format&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>GET /accounts/{account_id}/ai-gateway/gateways/{id} response:200.result.secret_name_format</code> — Optional/new response property &#39;secret_name_format&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>PUT /accounts/{account_id}/ai-gateway/gateways/{id} response:200.result.secret_name_format</code> — Optional/new response property &#39;secret_name_format&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>POST /accounts/{account_id}/ai-search/instances requestBody.search_for_agents</code> — Optional/new request property &#39;search_for_agents&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>POST /accounts/{account_id}/ai-search/instances response:201.result.search_for_agents</code> — Optional/new response property &#39;search_for_agents&#39; added.</li></ul>
+  <details class="more-changes"><summary>Show 19 more change(s)</summary><ul><li><span class="badge badge-info">NON_BREAKING</span> <code>DELETE /accounts/{account_id}/ai-search/instances/{id} response:200.result.search_for_agents</code> — Optional/new response property &#39;search_for_agents&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>GET /accounts/{account_id}/ai-search/instances/{id} response:200.result.search_for_agents</code> — Optional/new response property &#39;search_for_agents&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>PUT /accounts/{account_id}/ai-search/instances/{id} requestBody.search_for_agents</code> — Optional/new request property &#39;search_for_agents&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>PUT /accounts/{account_id}/ai-search/instances/{id} response:200.result.search_for_agents</code> — Optional/new response property &#39;search_for_agents&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>POST /accounts/{account_id}/ai-search/namespaces/{namespace}/instances requestBody.search_for_agents</code> — Optional/new request property &#39;search_for_agents&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>POST /accounts/{account_id}/ai-search/namespaces/{namespace}/instances response:201.result.search_for_agents</code> — Optional/new response property &#39;search_for_agents&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>DELETE /accounts/{account_id}/ai-search/namespaces/{namespace}/instances/{id} response:200.result.search_for_agents</code> — Optional/new response property &#39;search_for_agents&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>GET /accounts/{account_id}/ai-search/namespaces/{namespace}/instances/{id} response:200.result.search_for_agents</code> — Optional/new response property &#39;search_for_agents&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>PUT /accounts/{account_id}/ai-search/namespaces/{namespace}/instances/{id} requestBody.search_for_agents</code> — Optional/new request property &#39;search_for_agents&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>PUT /accounts/{account_id}/ai-search/namespaces/{namespace}/instances/{id} response:200.result.search_for_agents</code> — Optional/new response property &#39;search_for_agents&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>POST /accounts/{account_id}/cloudforce-one/events/queries/create requestBody.display_json</code> — Optional/new request property &#39;display_json&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>POST /accounts/{account_id}/cloudforce-one/events/queries/create response:200.display_json</code> — Optional/new response property &#39;display_json&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>GET /accounts/{account_id}/cloudforce-one/events/queries/{query_id} response:200.display_json</code> — Optional/new response property &#39;display_json&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>PATCH /accounts/{account_id}/cloudforce-one/events/queries/{query_id} requestBody.display_json</code> — Optional/new request property &#39;display_json&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>PATCH /accounts/{account_id}/cloudforce-one/events/queries/{query_id} response:200.display_json</code> — Optional/new response property &#39;display_json&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>POST /accounts/{account_id}/cloudforce-one/events/queries/{query_id} requestBody.display_json</code> — Optional/new request property &#39;display_json&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>POST /accounts/{account_id}/cloudforce-one/events/queries/{query_id} response:200.display_json</code> — Optional/new response property &#39;display_json&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>PUT /accounts/{account_id}/warp_connector/{tunnel_id}/configurations requestBody.nat_mode</code> — Optional/new request property &#39;nat_mode&#39; added.</li>
+<li><span class="badge badge-info">NON_BREAKING</span> <code>GET /organizations/{organization_id}/accounts (query:include_descendants)</code> — Optional parameter &#39;include_descendants&#39; (query) added.</li></ul></details>
+</article>
+<article id="diff-vercel-api-3" class="card filter-item diff-card" data-breaking="0" data-search="vercel rest api cloud &amp; hosting post /v1/perimeters get /v1/perimeters post /v1/perimeters/{perimeterid}/rollback post /v1/perimeters/{perimeterid}/rename get /v1/perimeters/{perimeterid} put /v1/perimeters/{perimeterid} delete /v1/perimeters/{perimeterid} get /v1/perimeters/{perimeterid}/versions get /v1/perimeters/{perimeterid}/versions/{number}">
+  <header>
+    <h3><a class="anchor-link" href="#diff-vercel-api-3">Vercel REST API</a></h3>
     <time>2026-12-08T21:00:03.489Z</time>
   </header>
   <p class="counts">Spec version: <code>0.0.1 → 0.0.1</code> · Breaking: <strong>0</strong> · Non-breaking: <strong>9</strong></p>
@@ -95,18 +156,18 @@
 <li><span class="badge badge-info">NON_BREAKING</span> <code>GET /v1/perimeters/{perimeterId}/versions</code> — New endpoint operation &#39;GET /v1/perimeters/{perimeterId}/versions&#39; added.</li></ul>
   <details class="more-changes"><summary>Show 1 more change(s)</summary><ul><li><span class="badge badge-info">NON_BREAKING</span> <code>GET /v1/perimeters/{perimeterId}/versions/{number}</code> — New endpoint operation &#39;GET /v1/perimeters/{perimeterId}/versions/{number}&#39; added.</li></ul></details>
 </article>
-<article id="diff-jira-api-1" class="card filter-item diff-card" data-breaking="1" data-search="jira cloud platform api project management get /rest/api/3/workflow/rule/config (query:draft)">
+<article id="diff-jira-api-4" class="card filter-item diff-card" data-breaking="1" data-search="jira cloud platform api project management get /rest/api/3/workflow/rule/config (query:draft)">
   <header>
-    <h3><a class="anchor-link" href="#diff-jira-api-1">Jira Cloud Platform API</a></h3>
+    <h3><a class="anchor-link" href="#diff-jira-api-4">Jira Cloud Platform API</a></h3>
     <time>2026-12-08T21:00:03.489Z</time>
   </header>
   <p class="counts">Spec version: <code>1001.0.0-SNAPSHOT-46831ff5698f6e11eac9cb4841e4f2b84df2f950 → 1001.0.0-SNAPSHOT-4559e3c2efd15c7d59864d4e2927a798d37809dc</code> · Breaking: <strong>1</strong> · Non-breaking: <strong>0</strong></p>
   <ul><li><span class="badge badge-break">BREAKING</span> <code>GET /rest/api/3/workflow/rule/config (query:draft)</code> — Parameter &#39;draft&#39; (query) was removed.</li></ul>
   
 </article>
-<article id="diff-confluence-api-2" class="card filter-item diff-card" data-breaking="0" data-search="confluence cloud api v2 docs &amp; wiki get /slides/{id}/restriction-state put /slides/{id}/restriction-state get /slides/{id}/permissions post /slides/{id}/permissions put /slides/{id}/permissions delete /slides/{id}/permissions">
+<article id="diff-confluence-api-5" class="card filter-item diff-card" data-breaking="0" data-search="confluence cloud api v2 docs &amp; wiki get /slides/{id}/restriction-state put /slides/{id}/restriction-state get /slides/{id}/permissions post /slides/{id}/permissions put /slides/{id}/permissions delete /slides/{id}/permissions">
   <header>
-    <h3><a class="anchor-link" href="#diff-confluence-api-2">Confluence Cloud API v2</a></h3>
+    <h3><a class="anchor-link" href="#diff-confluence-api-5">Confluence Cloud API v2</a></h3>
     <time>2026-12-08T21:00:03.489Z</time>
   </header>
   <p class="counts">Spec version: <code>2.0.0 → 2.0.0</code> · Breaking: <strong>0</strong> · Non-breaking: <strong>6</strong></p>
@@ -118,9 +179,9 @@
 <li><span class="badge badge-info">NON_BREAKING</span> <code>DELETE /slides/{id}/permissions</code> — New endpoint operation &#39;DELETE /slides/{id}/permissions&#39; added.</li></ul>
   
 </article>
-<article id="diff-cloudflare-api-3" class="card filter-item diff-card" data-breaking="6" data-search="cloudflare api infrastructure patch /accounts/{account_id}/queues/{queue_id} requestbody.settings.delivery_delay patch /accounts/{account_id}/queues/{queue_id} requestbody.settings.delivery_paused patch /accounts/{account_id}/queues/{queue_id} requestbody.settings.message_retention_period put /accounts/{account_id}/queues/{queue_id} requestbody.settings.delivery_delay put /accounts/{account_id}/queues/{queue_id} requestbody.settings.delivery_paused put /accounts/{account_id}/queues/{queue_id} requestbody.settings.message_retention_period post /accounts/{account_id}/queues requestbody.settings.delivery_paused">
+<article id="diff-cloudflare-api-6" class="card filter-item diff-card" data-breaking="6" data-search="cloudflare api infrastructure patch /accounts/{account_id}/queues/{queue_id} requestbody.settings.delivery_delay patch /accounts/{account_id}/queues/{queue_id} requestbody.settings.delivery_paused patch /accounts/{account_id}/queues/{queue_id} requestbody.settings.message_retention_period put /accounts/{account_id}/queues/{queue_id} requestbody.settings.delivery_delay put /accounts/{account_id}/queues/{queue_id} requestbody.settings.delivery_paused put /accounts/{account_id}/queues/{queue_id} requestbody.settings.message_retention_period post /accounts/{account_id}/queues requestbody.settings.delivery_paused">
   <header>
-    <h3><a class="anchor-link" href="#diff-cloudflare-api-3">Cloudflare API</a> <span class="badge badge-silent">SILENT BREAKING (no version bump: 4.0.0)</span></h3>
+    <h3><a class="anchor-link" href="#diff-cloudflare-api-6">Cloudflare API</a> <span class="badge badge-silent">SILENT BREAKING (no version bump: 4.0.0)</span></h3>
     <time>2026-12-08T21:00:03.489Z</time>
   </header>
   <p class="counts">Spec version: <code>4.0.0 → 4.0.0</code> · Breaking: <strong>6</strong> · Non-breaking: <strong>1</strong></p>
@@ -133,9 +194,9 @@
 <li><span class="badge badge-info">NON_BREAKING</span> <code>POST /accounts/{account_id}/queues requestBody.settings.delivery_paused</code> — Optional/new request property &#39;delivery_paused&#39; added.</li></ul>
   
 </article>
-<article id="diff-vercel-api-4" class="card filter-item diff-card" data-breaking="0" data-search="vercel rest api cloud &amp; hosting post /v1/kms/issuers response:201.rotationpolicy post /v1/kms/issuers/{issuerid}/keys/{keyid}/revoke response:200.rotationpolicy get /v1/kms/issuers/{issuerid} response:200.rotationpolicy patch /v1/kms/issuers/{issuerid} response:200.rotationpolicy">
+<article id="diff-vercel-api-7" class="card filter-item diff-card" data-breaking="0" data-search="vercel rest api cloud &amp; hosting post /v1/kms/issuers response:201.rotationpolicy post /v1/kms/issuers/{issuerid}/keys/{keyid}/revoke response:200.rotationpolicy get /v1/kms/issuers/{issuerid} response:200.rotationpolicy patch /v1/kms/issuers/{issuerid} response:200.rotationpolicy">
   <header>
-    <h3><a class="anchor-link" href="#diff-vercel-api-4">Vercel REST API</a></h3>
+    <h3><a class="anchor-link" href="#diff-vercel-api-7">Vercel REST API</a></h3>
     <time>2026-12-07T21:00:03.426Z</time>
   </header>
   <p class="counts">Spec version: <code>0.0.1 → 0.0.1</code> · Breaking: <strong>0</strong> · Non-breaking: <strong>4</strong></p>
@@ -145,9 +206,9 @@
 <li><span class="badge badge-info">NON_BREAKING</span> <code>PATCH /v1/kms/issuers/{issuerId} response:200.rotationPolicy</code> — Optional/new response property &#39;rotationPolicy&#39; added.</li></ul>
   
 </article>
-<article id="diff-cloudflare-api-5" class="card filter-item diff-card" data-breaking="2" data-search="cloudflare api infrastructure post /accounts/{account_id}/access/organizations/revoke_user (query:devices) post /{account_or_zone}/{account_or_zone_id}/access/organizations/revoke_user (query:devices) post /accounts/{account_id}/ai/v1/chat/completions post /accounts/{account_id}/ai/v1/embeddings post /accounts/{account_id}/ai/v1/messages post /accounts/{account_id}/ai/v1/responses post /accounts/{account_id}/r2/temp-access-credentials (header:cf-r2-jurisdiction) put /accounts/{account_id}/resource-library/applications/{id}/tags get /radar/cves get /radar/cves/capecs/{capec_id} get /radar/cves/cwes/{cwe_id} get /radar/cves/summary/{dimension} get /radar/cves/timeseries get /radar/cves/timeseries_groups/{dimension} get /radar/cves/{cve_id} get /radar/cves/{cve_id}/epss get /radar/zero_wire/briefings get /radar/zero_wire/briefings/{slug}">
+<article id="diff-cloudflare-api-8" class="card filter-item diff-card" data-breaking="2" data-search="cloudflare api infrastructure post /accounts/{account_id}/access/organizations/revoke_user (query:devices) post /{account_or_zone}/{account_or_zone_id}/access/organizations/revoke_user (query:devices) post /accounts/{account_id}/ai/v1/chat/completions post /accounts/{account_id}/ai/v1/embeddings post /accounts/{account_id}/ai/v1/messages post /accounts/{account_id}/ai/v1/responses post /accounts/{account_id}/r2/temp-access-credentials (header:cf-r2-jurisdiction) put /accounts/{account_id}/resource-library/applications/{id}/tags get /radar/cves get /radar/cves/capecs/{capec_id} get /radar/cves/cwes/{cwe_id} get /radar/cves/summary/{dimension} get /radar/cves/timeseries get /radar/cves/timeseries_groups/{dimension} get /radar/cves/{cve_id} get /radar/cves/{cve_id}/epss get /radar/zero_wire/briefings get /radar/zero_wire/briefings/{slug}">
   <header>
-    <h3><a class="anchor-link" href="#diff-cloudflare-api-5">Cloudflare API</a> <span class="badge badge-silent">SILENT BREAKING (no version bump: 4.0.0)</span></h3>
+    <h3><a class="anchor-link" href="#diff-cloudflare-api-8">Cloudflare API</a> <span class="badge badge-silent">SILENT BREAKING (no version bump: 4.0.0)</span></h3>
     <time>2026-12-07T21:00:03.426Z</time>
   </header>
   <p class="counts">Spec version: <code>4.0.0 → 4.0.0</code> · Breaking: <strong>2</strong> · Non-breaking: <strong>16</strong></p>
@@ -175,28 +236,28 @@
     <div class="table-wrap">
       <table>
         <thead><tr><th>API</th><th>Category</th><th>Spec Version</th><th>Endpoints</th><th>Last Checked</th><th>Docs</th></tr></thead>
-        <tbody><tr class="filter-item" data-search="stripe rest api payments stripe-api"><td><strong>Stripe REST API</strong></td><td>Payments</td><td><code>2026-09-30.endive</code></td><td>612</td><td>2026-12-08 21:00 UTC</td><td><a href="https://docs.stripe.com/api" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="square connect api payments square-api"><td><strong>Square Connect API</strong></td><td>Payments</td><td><code>2.0</code></td><td>332</td><td>2026-12-08 21:00 UTC</td><td><a href="https://developer.squareup.com/reference/square" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="github rest api developer tools github-rest"><td><strong>GitHub REST API</strong></td><td>Developer Tools</td><td><code>1.1.4</code></td><td>1,288</td><td>2026-12-08 21:00 UTC</td><td><a href="https://docs.github.com/en/rest" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="circleci api v2 ci/cd circleci-api"><td><strong>CircleCI API v2</strong></td><td>CI/CD</td><td><code>v2</code></td><td>112</td><td>2026-12-08 21:00 UTC</td><td><a href="https://circleci.com/docs/api/v2/index.html" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="cloudflare api infrastructure cloudflare-api"><td><strong>Cloudflare API</strong></td><td>Infrastructure</td><td><code>4.0.0</code></td><td>3,997</td><td>2026-12-08 21:00 UTC</td><td><a href="https://developers.cloudflare.com/api/" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="vercel rest api cloud &amp; hosting vercel-api"><td><strong>Vercel REST API</strong></td><td>Cloud &amp; Hosting</td><td><code>0.0.1</code></td><td>504</td><td>2026-12-08 21:00 UTC</td><td><a href="https://vercel.com/docs/rest-api" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="supabase management api database supabase-api"><td><strong>Supabase Management API</strong></td><td>Database</td><td><code>1.0.0</code></td><td>174</td><td>2026-12-08 21:00 UTC</td><td><a href="https://supabase.com/docs/reference/api/introduction" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="kubernetes api infrastructure kubernetes-api"><td><strong>Kubernetes API</strong></td><td>Infrastructure</td><td><code>unversioned</code></td><td>1,175</td><td>2026-12-08 21:00 UTC</td><td><a href="https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.30/" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="sentry api observability sentry-api"><td><strong>Sentry API</strong></td><td>Observability</td><td><code>v0</code></td><td>295</td><td>2026-12-08 21:00 UTC</td><td><a href="https://docs.sentry.io/api/" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="grafana http api observability grafana-api"><td><strong>Grafana HTTP API</strong></td><td>Observability</td><td><code>0.0.1</code></td><td>318</td><td>2026-12-08 21:00 UTC</td><td><a href="https://grafana.com/docs/grafana/latest/developers/http_api/" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="pagerduty rest api v2 incident ops pagerduty-api"><td><strong>PagerDuty REST API v2</strong></td><td>Incident Ops</td><td><code>2.0.0</code></td><td>473</td><td>2026-12-08 21:00 UTC</td><td><a href="https://developer.pagerduty.com/api-reference/" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="discord http api messaging discord-api"><td><strong>Discord HTTP API</strong></td><td>Messaging</td><td><code>10</code></td><td>250</td><td>2026-12-08 21:00 UTC</td><td><a href="https://discord.com/developers/docs/intro" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="slack web api messaging slack-web-api"><td><strong>Slack Web API</strong></td><td>Messaging</td><td><code>1.7.0</code></td><td>174</td><td>2026-12-08 21:00 UTC</td><td><a href="https://api.slack.com/methods" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="twilio rest api (v2010) communications twilio-api-v2010"><td><strong>Twilio REST API (v2010)</strong></td><td>Communications</td><td><code>1.0.0</code></td><td>197</td><td>2026-12-08 21:00 UTC</td><td><a href="https://www.twilio.com/docs/usage/api" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="twilio messaging api v1 communications twilio-messaging"><td><strong>Twilio Messaging API v1</strong></td><td>Communications</td><td><code>1.0.0</code></td><td>58</td><td>2026-12-08 21:00 UTC</td><td><a href="https://www.twilio.com/docs/messaging/api" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="twilio verify api v2 communications twilio-verify"><td><strong>Twilio Verify API v2</strong></td><td>Communications</td><td><code>1.0.0</code></td><td>57</td><td>2026-12-08 21:00 UTC</td><td><a href="https://www.twilio.com/docs/verify/api" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="twilio conversations api v1 communications twilio-conversations"><td><strong>Twilio Conversations API v1</strong></td><td>Communications</td><td><code>1.0.0</code></td><td>103</td><td>2026-12-08 21:00 UTC</td><td><a href="https://www.twilio.com/docs/conversations/api" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="mailchimp marketing api marketing mailchimp-api"><td><strong>Mailchimp Marketing API</strong></td><td>Marketing</td><td><code>3.0.91</code></td><td>0</td><td>2026-12-08 21:00 UTC</td><td><a href="https://mailchimp.com/developer/marketing/api/" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="jira cloud platform api project management jira-api"><td><strong>Jira Cloud Platform API</strong></td><td>Project Management</td><td><code>1001.0.0-SNAPSHOT-4559e3c2efd15c7d59864d4e2927a798d37809dc</code></td><td>630</td><td>2026-12-08 21:00 UTC</td><td><a href="https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="confluence cloud api v2 docs &amp; wiki confluence-api"><td><strong>Confluence Cloud API v2</strong></td><td>Docs &amp; Wiki</td><td><code>2.0.0</code></td><td>258</td><td>2026-12-08 21:00 UTC</td><td><a href="https://developer.atlassian.com/cloud/confluence/rest/v2/intro/" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="box platform api storage &amp; content box-api"><td><strong>Box Platform API</strong></td><td>Storage &amp; Content</td><td><code>2024.0</code></td><td>297</td><td>2026-12-08 21:00 UTC</td><td><a href="https://developer.box.com/reference/" rel="noopener noreferrer">Docs</a></td></tr>
-<tr class="filter-item" data-search="openai api (yaml hash monitor) ai openai-api"><td><strong>OpenAI API (YAML hash monitor)</strong></td><td>AI</td><td><code>yaml-raw</code></td><td>hash</td><td>2026-12-08 21:00 UTC</td><td><a href="https://platform.openai.com/docs/api-reference" rel="noopener noreferrer">Docs</a></td></tr></tbody>
+        <tbody><tr class="filter-item" data-search="stripe rest api payments stripe-api"><td><strong>Stripe REST API</strong></td><td>Payments</td><td><code>2026-09-30.endive</code></td><td>612</td><td>2026-12-09 21:00 UTC</td><td><a href="https://docs.stripe.com/api" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="square connect api payments square-api"><td><strong>Square Connect API</strong></td><td>Payments</td><td><code>2.0</code></td><td>332</td><td>2026-12-09 21:00 UTC</td><td><a href="https://developer.squareup.com/reference/square" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="github rest api developer tools github-rest"><td><strong>GitHub REST API</strong></td><td>Developer Tools</td><td><code>1.1.4</code></td><td>1,294</td><td>2026-12-09 21:00 UTC</td><td><a href="https://docs.github.com/en/rest" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="circleci api v2 ci/cd circleci-api"><td><strong>CircleCI API v2</strong></td><td>CI/CD</td><td><code>v2</code></td><td>112</td><td>2026-12-09 21:00 UTC</td><td><a href="https://circleci.com/docs/api/v2/index.html" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="cloudflare api infrastructure cloudflare-api"><td><strong>Cloudflare API</strong></td><td>Infrastructure</td><td><code>4.0.0</code></td><td>3,997</td><td>2026-12-09 21:00 UTC</td><td><a href="https://developers.cloudflare.com/api/" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="vercel rest api cloud &amp; hosting vercel-api"><td><strong>Vercel REST API</strong></td><td>Cloud &amp; Hosting</td><td><code>0.0.1</code></td><td>504</td><td>2026-12-09 21:00 UTC</td><td><a href="https://vercel.com/docs/rest-api" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="supabase management api database supabase-api"><td><strong>Supabase Management API</strong></td><td>Database</td><td><code>1.0.0</code></td><td>174</td><td>2026-12-09 21:00 UTC</td><td><a href="https://supabase.com/docs/reference/api/introduction" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="kubernetes api infrastructure kubernetes-api"><td><strong>Kubernetes API</strong></td><td>Infrastructure</td><td><code>unversioned</code></td><td>1,175</td><td>2026-12-09 21:00 UTC</td><td><a href="https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.30/" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="sentry api observability sentry-api"><td><strong>Sentry API</strong></td><td>Observability</td><td><code>v0</code></td><td>295</td><td>2026-12-09 21:00 UTC</td><td><a href="https://docs.sentry.io/api/" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="grafana http api observability grafana-api"><td><strong>Grafana HTTP API</strong></td><td>Observability</td><td><code>0.0.1</code></td><td>318</td><td>2026-12-09 21:00 UTC</td><td><a href="https://grafana.com/docs/grafana/latest/developers/http_api/" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="pagerduty rest api v2 incident ops pagerduty-api"><td><strong>PagerDuty REST API v2</strong></td><td>Incident Ops</td><td><code>2.0.0</code></td><td>473</td><td>2026-12-09 21:00 UTC</td><td><a href="https://developer.pagerduty.com/api-reference/" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="discord http api messaging discord-api"><td><strong>Discord HTTP API</strong></td><td>Messaging</td><td><code>10</code></td><td>250</td><td>2026-12-09 21:00 UTC</td><td><a href="https://discord.com/developers/docs/intro" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="slack web api messaging slack-web-api"><td><strong>Slack Web API</strong></td><td>Messaging</td><td><code>1.7.0</code></td><td>174</td><td>2026-12-09 21:00 UTC</td><td><a href="https://api.slack.com/methods" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="twilio rest api (v2010) communications twilio-api-v2010"><td><strong>Twilio REST API (v2010)</strong></td><td>Communications</td><td><code>1.0.0</code></td><td>197</td><td>2026-12-09 21:00 UTC</td><td><a href="https://www.twilio.com/docs/usage/api" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="twilio messaging api v1 communications twilio-messaging"><td><strong>Twilio Messaging API v1</strong></td><td>Communications</td><td><code>1.0.0</code></td><td>58</td><td>2026-12-09 21:00 UTC</td><td><a href="https://www.twilio.com/docs/messaging/api" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="twilio verify api v2 communications twilio-verify"><td><strong>Twilio Verify API v2</strong></td><td>Communications</td><td><code>1.0.0</code></td><td>57</td><td>2026-12-09 21:00 UTC</td><td><a href="https://www.twilio.com/docs/verify/api" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="twilio conversations api v1 communications twilio-conversations"><td><strong>Twilio Conversations API v1</strong></td><td>Communications</td><td><code>1.0.0</code></td><td>103</td><td>2026-12-09 21:00 UTC</td><td><a href="https://www.twilio.com/docs/conversations/api" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="mailchimp marketing api marketing mailchimp-api"><td><strong>Mailchimp Marketing API</strong></td><td>Marketing</td><td><code>3.0.91</code></td><td>0</td><td>2026-12-09 21:00 UTC</td><td><a href="https://mailchimp.com/developer/marketing/api/" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="jira cloud platform api project management jira-api"><td><strong>Jira Cloud Platform API</strong></td><td>Project Management</td><td><code>1001.0.0-SNAPSHOT-4559e3c2efd15c7d59864d4e2927a798d37809dc</code></td><td>630</td><td>2026-12-09 21:00 UTC</td><td><a href="https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="confluence cloud api v2 docs &amp; wiki confluence-api"><td><strong>Confluence Cloud API v2</strong></td><td>Docs &amp; Wiki</td><td><code>2.0.0</code></td><td>258</td><td>2026-12-09 21:00 UTC</td><td><a href="https://developer.atlassian.com/cloud/confluence/rest/v2/intro/" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="box platform api storage &amp; content box-api"><td><strong>Box Platform API</strong></td><td>Storage &amp; Content</td><td><code>2024.0</code></td><td>297</td><td>2026-12-09 21:00 UTC</td><td><a href="https://developer.box.com/reference/" rel="noopener noreferrer">Docs</a></td></tr>
+<tr class="filter-item" data-search="openai api (yaml hash monitor) ai openai-api"><td><strong>OpenAI API (YAML hash monitor)</strong></td><td>AI</td><td><code>yaml-raw</code></td><td>hash</td><td>2026-12-09 21:00 UTC</td><td><a href="https://platform.openai.com/docs/api-reference" rel="noopener noreferrer">Docs</a></td></tr></tbody>
       </table>
     </div>
   </main>

@@ -1,0 +1,52 @@
+{
+  "targetId": "vercel-api",
+  "targetName": "Vercel REST API",
+  "category": "Cloud & Hosting",
+  "docsUrl": "https://vercel.com/docs/rest-api",
+  "detectedAt": "2026-12-09T21:00:03.610Z",
+  "prevVersion": "0.0.1",
+  "nextVersion": "0.0.1",
+  "breakingCount": 0,
+  "nonBreakingCount": 3,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /v1/organizations/{organizationId}/teams (query:includeAuthenticationStatus)",
+      "detail": "Optional parameter 'includeAuthenticationStatus' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/storage/stores/integration/direct response:200.store.capabilities.availableCredentialTypes",
+      "detail": "Optional/new response property 'availableCredentialTypes' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /v7/deployments (query:ids)",
+      "detail": "Optional parameter 'ids' (query) added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /v1/organizations/{organizationId}/teams (query:includeAuthenticationStatus)",
+      "detail": "Optional parameter 'includeAuthenticationStatus' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/storage/stores/integration/direct response:200.store.capabilities.availableCredentialTypes",
+      "detail": "Optional/new response property 'availableCredentialTypes' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /v7/deployments (query:ids)",
+      "detail": "Optional parameter 'ids' (query) added."
+    }
+  ]
+}

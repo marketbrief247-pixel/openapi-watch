@@ -1,0 +1,112 @@
+{
+  "targetId": "github-rest",
+  "targetName": "GitHub REST API",
+  "category": "Developer Tools",
+  "docsUrl": "https://docs.github.com/en/rest",
+  "detectedAt": "2026-12-09T21:00:03.610Z",
+  "prevVersion": "1.1.4",
+  "nextVersion": "1.1.4",
+  "breakingCount": 0,
+  "nonBreakingCount": 8,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /orgs/{org}/secret-scanning/custom-patterns (query:dry_run_status)",
+      "detail": "Optional parameter 'dry_run_status' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /orgs/{org}/secret-scanning/custom-patterns/dry-runs",
+      "detail": "New endpoint operation 'POST /orgs/{org}/secret-scanning/custom-patterns/dry-runs' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}",
+      "detail": "New endpoint operation 'GET /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}",
+      "detail": "New endpoint operation 'DELETE /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /repos/{owner}/{repo}/secret-scanning/custom-patterns (query:dry_run_status)",
+      "detail": "Optional parameter 'dry_run_status' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs",
+      "detail": "New endpoint operation 'POST /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}",
+      "detail": "New endpoint operation 'GET /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}",
+      "detail": "New endpoint operation 'DELETE /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /orgs/{org}/secret-scanning/custom-patterns (query:dry_run_status)",
+      "detail": "Optional parameter 'dry_run_status' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /orgs/{org}/secret-scanning/custom-patterns/dry-runs",
+      "detail": "New endpoint operation 'POST /orgs/{org}/secret-scanning/custom-patterns/dry-runs' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}",
+      "detail": "New endpoint operation 'GET /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}",
+      "detail": "New endpoint operation 'DELETE /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /repos/{owner}/{repo}/secret-scanning/custom-patterns (query:dry_run_status)",
+      "detail": "Optional parameter 'dry_run_status' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs",
+      "detail": "New endpoint operation 'POST /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}",
+      "detail": "New endpoint operation 'GET /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}",
+      "detail": "New endpoint operation 'DELETE /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}' added."
+    }
+  ]
+}

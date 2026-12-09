@@ -1,0 +1,341 @@
+{
+  "targetId": "cloudflare-api",
+  "targetName": "Cloudflare API",
+  "category": "Infrastructure",
+  "docsUrl": "https://developers.cloudflare.com/api/",
+  "detectedAt": "2026-12-09T21:00:03.610Z",
+  "prevVersion": "4.0.0",
+  "nextVersion": "4.0.0",
+  "breakingCount": 2,
+  "nonBreakingCount": 25,
+  "breaking": [
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PATCH /accounts/{account_id}/workers/dispatch/namespaces/{dispatch_namespace}/scripts/{script_name}/settings requestBody.settings.observability.agents",
+      "detail": "Property 'agents' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PATCH /accounts/{account_id}/workers/scripts/{script_name}/settings requestBody.settings.observability.agents",
+      "detail": "Property 'agents' was removed from request schema."
+    }
+  ],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways response:200.result.secret_name_format",
+      "detail": "Optional/new response property 'secret_name_format' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /accounts/{account_id}/ai-gateway/gateways/{id} response:200.result.secret_name_format",
+      "detail": "Optional/new response property 'secret_name_format' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/ai-gateway/gateways/{id} response:200.result.secret_name_format",
+      "detail": "Optional/new response property 'secret_name_format' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-gateway/gateways/{id} response:200.result.secret_name_format",
+      "detail": "Optional/new response property 'secret_name_format' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/ai-search/instances requestBody.search_for_agents",
+      "detail": "Optional/new request property 'search_for_agents' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/ai-search/instances response:201.result.search_for_agents",
+      "detail": "Optional/new response property 'search_for_agents' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /accounts/{account_id}/ai-search/instances/{id} response:200.result.search_for_agents",
+      "detail": "Optional/new response property 'search_for_agents' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/ai-search/instances/{id} response:200.result.search_for_agents",
+      "detail": "Optional/new response property 'search_for_agents' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-search/instances/{id} requestBody.search_for_agents",
+      "detail": "Optional/new request property 'search_for_agents' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-search/instances/{id} response:200.result.search_for_agents",
+      "detail": "Optional/new response property 'search_for_agents' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/ai-search/namespaces/{namespace}/instances requestBody.search_for_agents",
+      "detail": "Optional/new request property 'search_for_agents' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/ai-search/namespaces/{namespace}/instances response:201.result.search_for_agents",
+      "detail": "Optional/new response property 'search_for_agents' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /accounts/{account_id}/ai-search/namespaces/{namespace}/instances/{id} response:200.result.search_for_agents",
+      "detail": "Optional/new response property 'search_for_agents' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/ai-search/namespaces/{namespace}/instances/{id} response:200.result.search_for_agents",
+      "detail": "Optional/new response property 'search_for_agents' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-search/namespaces/{namespace}/instances/{id} requestBody.search_for_agents",
+      "detail": "Optional/new request property 'search_for_agents' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-search/namespaces/{namespace}/instances/{id} response:200.result.search_for_agents",
+      "detail": "Optional/new response property 'search_for_agents' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/cloudforce-one/events/queries/create requestBody.display_json",
+      "detail": "Optional/new request property 'display_json' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/cloudforce-one/events/queries/create response:200.display_json",
+      "detail": "Optional/new response property 'display_json' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/cloudforce-one/events/queries/{query_id} response:200.display_json",
+      "detail": "Optional/new response property 'display_json' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PATCH /accounts/{account_id}/cloudforce-one/events/queries/{query_id} requestBody.display_json",
+      "detail": "Optional/new request property 'display_json' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /accounts/{account_id}/cloudforce-one/events/queries/{query_id} response:200.display_json",
+      "detail": "Optional/new response property 'display_json' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/cloudforce-one/events/queries/{query_id} requestBody.display_json",
+      "detail": "Optional/new request property 'display_json' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/cloudforce-one/events/queries/{query_id} response:200.display_json",
+      "detail": "Optional/new response property 'display_json' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/warp_connector/{tunnel_id}/configurations requestBody.nat_mode",
+      "detail": "Optional/new request property 'nat_mode' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /organizations/{organization_id}/accounts (query:include_descendants)",
+      "detail": "Optional parameter 'include_descendants' (query) added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways response:200.result.secret_name_format",
+      "detail": "Optional/new response property 'secret_name_format' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /accounts/{account_id}/ai-gateway/gateways/{id} response:200.result.secret_name_format",
+      "detail": "Optional/new response property 'secret_name_format' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/ai-gateway/gateways/{id} response:200.result.secret_name_format",
+      "detail": "Optional/new response property 'secret_name_format' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-gateway/gateways/{id} response:200.result.secret_name_format",
+      "detail": "Optional/new response property 'secret_name_format' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/ai-search/instances requestBody.search_for_agents",
+      "detail": "Optional/new request property 'search_for_agents' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/ai-search/instances response:201.result.search_for_agents",
+      "detail": "Optional/new response property 'search_for_agents' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /accounts/{account_id}/ai-search/instances/{id} response:200.result.search_for_agents",
+      "detail": "Optional/new response property 'search_for_agents' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/ai-search/instances/{id} response:200.result.search_for_agents",
+      "detail": "Optional/new response property 'search_for_agents' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-search/instances/{id} requestBody.search_for_agents",
+      "detail": "Optional/new request property 'search_for_agents' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-search/instances/{id} response:200.result.search_for_agents",
+      "detail": "Optional/new response property 'search_for_agents' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/ai-search/namespaces/{namespace}/instances requestBody.search_for_agents",
+      "detail": "Optional/new request property 'search_for_agents' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/ai-search/namespaces/{namespace}/instances response:201.result.search_for_agents",
+      "detail": "Optional/new response property 'search_for_agents' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /accounts/{account_id}/ai-search/namespaces/{namespace}/instances/{id} response:200.result.search_for_agents",
+      "detail": "Optional/new response property 'search_for_agents' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/ai-search/namespaces/{namespace}/instances/{id} response:200.result.search_for_agents",
+      "detail": "Optional/new response property 'search_for_agents' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-search/namespaces/{namespace}/instances/{id} requestBody.search_for_agents",
+      "detail": "Optional/new request property 'search_for_agents' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-search/namespaces/{namespace}/instances/{id} response:200.result.search_for_agents",
+      "detail": "Optional/new response property 'search_for_agents' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/cloudforce-one/events/queries/create requestBody.display_json",
+      "detail": "Optional/new request property 'display_json' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/cloudforce-one/events/queries/create response:200.display_json",
+      "detail": "Optional/new response property 'display_json' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/cloudforce-one/events/queries/{query_id} response:200.display_json",
+      "detail": "Optional/new response property 'display_json' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PATCH /accounts/{account_id}/cloudforce-one/events/queries/{query_id} requestBody.display_json",
+      "detail": "Optional/new request property 'display_json' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /accounts/{account_id}/cloudforce-one/events/queries/{query_id} response:200.display_json",
+      "detail": "Optional/new response property 'display_json' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/cloudforce-one/events/queries/{query_id} requestBody.display_json",
+      "detail": "Optional/new request property 'display_json' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/cloudforce-one/events/queries/{query_id} response:200.display_json",
+      "detail": "Optional/new response property 'display_json' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/warp_connector/{tunnel_id}/configurations requestBody.nat_mode",
+      "detail": "Optional/new request property 'nat_mode' added."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PATCH /accounts/{account_id}/workers/dispatch/namespaces/{dispatch_namespace}/scripts/{script_name}/settings requestBody.settings.observability.agents",
+      "detail": "Property 'agents' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PATCH /accounts/{account_id}/workers/scripts/{script_name}/settings requestBody.settings.observability.agents",
+      "detail": "Property 'agents' was removed from request schema."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /organizations/{organization_id}/accounts (query:include_descendants)",
+      "detail": "Optional parameter 'include_descendants' (query) added."
+    }
+  ]
+}
