@@ -3,8 +3,36 @@
   <channel>
     <title>OpenAPI Watch — Silent Breaking-Change Digest</title>
     <link>https://marketbrief247-pixel.github.io/openapi-watch</link>
-    <description>Daily automated OpenAPI &amp; Swagger diff monitor tracking 22 major developer and SaaS APIs (11,310 endpoints) for silent breaking changes.</description>
-    <lastBuildDate>Wed, 09 Dec 2026 21:00:17 GMT</lastBuildDate>
+    <description>Daily automated OpenAPI &amp; Swagger diff monitor tracking 22 major developer and SaaS APIs (11,314 endpoints) for silent breaking changes.</description>
+    <lastBuildDate>Thu, 10 Dec 2026 21:00:17 GMT</lastBuildDate>
+    <item>
+      <title>Vercel REST API: 0 breaking, 53 non-breaking change(s)</title>
+      <link>https://vercel.com/docs/rest-api</link>
+      <guid isPermaLink="false">vercel-api-2026-12-10T21:00:03.540Z</guid>
+      <pubDate>Thu, 10 Dec 2026 21:00:03 GMT</pubDate>
+      <description>[NON_BREAKING] POST /v11/projects response:200.permissions.aiTranscriptsFromSelf: Optional/new response property &#39;aiTranscriptsFromSelf&#39; added. | [NON_BREAKING] POST /v11/projects response:200.permissions.aiTranscriptsFromTeam: Optional/new response property &#39;aiTranscriptsFromTeam&#39; added. | [NON_BREAKING] POST /v11/projects response:200.security.botIdRoutes: Optional/new response property &#39;botIdRoutes&#39; added. | [NON_BREAKING] POST /v11/projects response:200.previewDeploymentsDisabled: Optional/new response property &#39;previewDeploymentsDisabled&#39; added. | [NON_BREAKING] POST /v11/projects response:200.previewDeploymentSuffix: Optional/new response property &#39;previewDeploymentSuffix&#39; added.</description>
+    </item>
+    <item>
+      <title>Jira Cloud Platform API: 1 breaking, 1 non-breaking change(s)</title>
+      <link>https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/</link>
+      <guid isPermaLink="false">jira-api-2026-12-10T21:00:03.540Z</guid>
+      <pubDate>Thu, 10 Dec 2026 21:00:03 GMT</pubDate>
+      <description>[BREAKING] POST /rest/api/3/project requestBody.projectTemplateKey: Enum value(s) removed: com.atlassian.servicedesk:simplified-it-service-management-operations. | [NON_BREAKING] POST /rest/api/3/agents/sessions/search: New endpoint operation &#39;POST /rest/api/3/agents/sessions/search&#39; added.</description>
+    </item>
+    <item>
+      <title>Confluence Cloud API v2: 0 breaking, 2 non-breaking change(s)</title>
+      <link>https://developer.atlassian.com/cloud/confluence/rest/v2/intro/</link>
+      <guid isPermaLink="false">confluence-api-2026-12-10T21:00:03.540Z</guid>
+      <pubDate>Thu, 10 Dec 2026 21:00:03 GMT</pubDate>
+      <description>[NON_BREAKING] POST /databases/{id}/entries: New endpoint operation &#39;POST /databases/{id}/entries&#39; added. | [NON_BREAKING] PATCH /databases/{id}/entries: New endpoint operation &#39;PATCH /databases/{id}/entries&#39; added.</description>
+    </item>
+    <item>
+      <title>Cloudflare API: 7 breaking, 16 non-breaking change(s)</title>
+      <link>https://developers.cloudflare.com/api/</link>
+      <guid isPermaLink="false">cloudflare-api-2026-12-10T21:00:03.540Z</guid>
+      <pubDate>Thu, 10 Dec 2026 21:00:03 GMT</pubDate>
+      <description>[BREAKING] POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs requestBody.alias: Property &#39;alias&#39; was removed from request schema. | [BREAKING] POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs requestBody.default_config: Property &#39;default_config&#39; was removed from request schema. | [BREAKING] POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs requestBody.provider_slug: Property &#39;provider_slug&#39; was removed from request schema. | [BREAKING] POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs requestBody.rate_limit: Property &#39;rate_limit&#39; was removed from request schema. | [BREAKING] POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs requestBody.rate_limit_period: Property &#39;rate_limit_period&#39; was removed from request schema.</description>
+    </item>
     <item>
       <title>Vercel REST API: 0 breaking, 3 non-breaking change(s)</title>
       <link>https://vercel.com/docs/rest-api</link>

@@ -1,0 +1,40 @@
+{
+  "targetId": "confluence-api",
+  "targetName": "Confluence Cloud API v2",
+  "category": "Docs & Wiki",
+  "docsUrl": "https://developer.atlassian.com/cloud/confluence/rest/v2/intro/",
+  "detectedAt": "2026-12-10T21:00:03.540Z",
+  "prevVersion": "2.0.0",
+  "nextVersion": "2.0.0",
+  "breakingCount": 0,
+  "nonBreakingCount": 2,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /databases/{id}/entries",
+      "detail": "New endpoint operation 'POST /databases/{id}/entries' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PATCH /databases/{id}/entries",
+      "detail": "New endpoint operation 'PATCH /databases/{id}/entries' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /databases/{id}/entries",
+      "detail": "New endpoint operation 'POST /databases/{id}/entries' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PATCH /databases/{id}/entries",
+      "detail": "New endpoint operation 'PATCH /databases/{id}/entries' added."
+    }
+  ]
+}

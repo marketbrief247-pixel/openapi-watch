@@ -1,0 +1,293 @@
+{
+  "targetId": "cloudflare-api",
+  "targetName": "Cloudflare API",
+  "category": "Infrastructure",
+  "docsUrl": "https://developers.cloudflare.com/api/",
+  "detectedAt": "2026-12-10T21:00:03.540Z",
+  "prevVersion": "4.0.0",
+  "nextVersion": "4.0.0",
+  "breakingCount": 7,
+  "nonBreakingCount": 16,
+  "breaking": [
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs requestBody.alias",
+      "detail": "Property 'alias' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs requestBody.default_config",
+      "detail": "Property 'default_config' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs requestBody.provider_slug",
+      "detail": "Property 'provider_slug' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs requestBody.rate_limit",
+      "detail": "Property 'rate_limit' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs requestBody.rate_limit_period",
+      "detail": "Property 'rate_limit_period' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs requestBody.secret",
+      "detail": "Property 'secret' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs requestBody.secret_id",
+      "detail": "Property 'secret_id' was removed from request schema."
+    }
+  ],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways requestBody.secret_name_format",
+      "detail": "Optional/new request property 'secret_name_format' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways response:200.result.secret_name_prefix",
+      "detail": "Optional/new response property 'secret_name_prefix' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs response:200.result.aws_role",
+      "detail": "Optional/new response property 'aws_role' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs response:200.result.secret_name",
+      "detail": "Optional/new response property 'secret_name' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} response:200.result.aws_role",
+      "detail": "Optional/new response property 'aws_role' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} response:200.result.secret_name",
+      "detail": "Optional/new response property 'secret_name' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} response:200.result.aws_role",
+      "detail": "Optional/new response property 'aws_role' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} response:200.result.secret_name",
+      "detail": "Optional/new response property 'secret_name' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} response:200.result.aws_role",
+      "detail": "Optional/new response property 'aws_role' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} response:200.result.secret_name",
+      "detail": "Optional/new response property 'secret_name' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /accounts/{account_id}/ai-gateway/gateways/{id} response:200.result.secret_name_prefix",
+      "detail": "Optional/new response property 'secret_name_prefix' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/ai-gateway/gateways/{id} response:200.result.secret_name_prefix",
+      "detail": "Optional/new response property 'secret_name_prefix' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-gateway/gateways/{id} response:200.result.secret_name_prefix",
+      "detail": "Optional/new response property 'secret_name_prefix' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/cloudforce-one/v2/brand-protection/domain/matches response:200.daily_limit",
+      "detail": "Optional/new response property 'daily_limit' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/queues (query:name)",
+      "detail": "Optional parameter 'name' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/wallets/activation",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/wallets/activation' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways requestBody.secret_name_format",
+      "detail": "Optional/new request property 'secret_name_format' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways response:200.result.secret_name_prefix",
+      "detail": "Optional/new response property 'secret_name_prefix' added."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs requestBody.alias",
+      "detail": "Property 'alias' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs requestBody.default_config",
+      "detail": "Property 'default_config' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs requestBody.provider_slug",
+      "detail": "Property 'provider_slug' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs requestBody.rate_limit",
+      "detail": "Property 'rate_limit' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs requestBody.rate_limit_period",
+      "detail": "Property 'rate_limit_period' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs requestBody.secret",
+      "detail": "Property 'secret' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs requestBody.secret_id",
+      "detail": "Property 'secret_id' was removed from request schema."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs response:200.result.aws_role",
+      "detail": "Optional/new response property 'aws_role' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs response:200.result.secret_name",
+      "detail": "Optional/new response property 'secret_name' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} response:200.result.aws_role",
+      "detail": "Optional/new response property 'aws_role' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} response:200.result.secret_name",
+      "detail": "Optional/new response property 'secret_name' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} response:200.result.aws_role",
+      "detail": "Optional/new response property 'aws_role' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} response:200.result.secret_name",
+      "detail": "Optional/new response property 'secret_name' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} response:200.result.aws_role",
+      "detail": "Optional/new response property 'aws_role' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} response:200.result.secret_name",
+      "detail": "Optional/new response property 'secret_name' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /accounts/{account_id}/ai-gateway/gateways/{id} response:200.result.secret_name_prefix",
+      "detail": "Optional/new response property 'secret_name_prefix' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/ai-gateway/gateways/{id} response:200.result.secret_name_prefix",
+      "detail": "Optional/new response property 'secret_name_prefix' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-gateway/gateways/{id} response:200.result.secret_name_prefix",
+      "detail": "Optional/new response property 'secret_name_prefix' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/cloudforce-one/v2/brand-protection/domain/matches response:200.daily_limit",
+      "detail": "Optional/new response property 'daily_limit' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/queues (query:name)",
+      "detail": "Optional parameter 'name' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/wallets/activation",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/wallets/activation' added."
+    }
+  ]
+}

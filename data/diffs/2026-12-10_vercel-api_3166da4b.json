@@ -1,0 +1,652 @@
+{
+  "targetId": "vercel-api",
+  "targetName": "Vercel REST API",
+  "category": "Cloud & Hosting",
+  "docsUrl": "https://vercel.com/docs/rest-api",
+  "detectedAt": "2026-12-10T21:00:03.540Z",
+  "prevVersion": "0.0.1",
+  "nextVersion": "0.0.1",
+  "breakingCount": 0,
+  "nonBreakingCount": 53,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v11/projects response:200.permissions.aiTranscriptsFromSelf",
+      "detail": "Optional/new response property 'aiTranscriptsFromSelf' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v11/projects response:200.permissions.aiTranscriptsFromTeam",
+      "detail": "Optional/new response property 'aiTranscriptsFromTeam' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v11/projects response:200.security.botIdRoutes",
+      "detail": "Optional/new response property 'botIdRoutes' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v11/projects response:200.previewDeploymentsDisabled",
+      "detail": "Optional/new response property 'previewDeploymentsDisabled' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v11/projects response:200.previewDeploymentSuffix",
+      "detail": "Optional/new response property 'previewDeploymentSuffix' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v11/projects response:200.serverlessFunctionRegion",
+      "detail": "Optional/new response property 'serverlessFunctionRegion' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v9/projects/{idOrName} response:200.permissions.aiTranscriptsFromSelf",
+      "detail": "Optional/new response property 'aiTranscriptsFromSelf' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v9/projects/{idOrName} response:200.permissions.aiTranscriptsFromTeam",
+      "detail": "Optional/new response property 'aiTranscriptsFromTeam' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v9/projects/{idOrName} response:200.security.botIdRoutes",
+      "detail": "Optional/new response property 'botIdRoutes' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v9/projects/{idOrName} response:200.previewDeploymentsDisabled",
+      "detail": "Optional/new response property 'previewDeploymentsDisabled' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v9/projects/{idOrName} response:200.previewDeploymentSuffix",
+      "detail": "Optional/new response property 'previewDeploymentSuffix' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v9/projects/{idOrName} response:200.serverlessFunctionRegion",
+      "detail": "Optional/new response property 'serverlessFunctionRegion' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v9/projects/{idOrName} response:200.permissions.aiTranscriptsFromSelf",
+      "detail": "Optional/new response property 'aiTranscriptsFromSelf' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v9/projects/{idOrName} response:200.permissions.aiTranscriptsFromTeam",
+      "detail": "Optional/new response property 'aiTranscriptsFromTeam' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v9/projects/{idOrName} response:200.security.botIdRoutes",
+      "detail": "Optional/new response property 'botIdRoutes' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v9/projects/{idOrName} response:200.previewDeploymentsDisabled",
+      "detail": "Optional/new response property 'previewDeploymentsDisabled' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v9/projects/{idOrName} response:200.previewDeploymentSuffix",
+      "detail": "Optional/new response property 'previewDeploymentSuffix' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v9/projects/{idOrName} response:200.serverlessFunctionRegion",
+      "detail": "Optional/new response property 'serverlessFunctionRegion' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{idOrName}/avatar response:200.permissions.aiTranscriptsFromSelf",
+      "detail": "Optional/new response property 'aiTranscriptsFromSelf' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{idOrName}/avatar response:200.permissions.aiTranscriptsFromTeam",
+      "detail": "Optional/new response property 'aiTranscriptsFromTeam' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{idOrName}/avatar response:200.security.botIdRoutes",
+      "detail": "Optional/new response property 'botIdRoutes' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{idOrName}/avatar response:200.previewDeploymentsDisabled",
+      "detail": "Optional/new response property 'previewDeploymentsDisabled' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{idOrName}/avatar response:200.previewDeploymentSuffix",
+      "detail": "Optional/new response property 'previewDeploymentSuffix' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{idOrName}/avatar response:200.serverlessFunctionRegion",
+      "detail": "Optional/new response property 'serverlessFunctionRegion' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /v1/projects/{idOrName}/avatar response:200.permissions.aiTranscriptsFromSelf",
+      "detail": "Optional/new response property 'aiTranscriptsFromSelf' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /v1/projects/{idOrName}/avatar response:200.permissions.aiTranscriptsFromTeam",
+      "detail": "Optional/new response property 'aiTranscriptsFromTeam' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /v1/projects/{idOrName}/avatar response:200.security.botIdRoutes",
+      "detail": "Optional/new response property 'botIdRoutes' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /v1/projects/{idOrName}/avatar response:200.previewDeploymentsDisabled",
+      "detail": "Optional/new response property 'previewDeploymentsDisabled' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /v1/projects/{idOrName}/avatar response:200.previewDeploymentSuffix",
+      "detail": "Optional/new response property 'previewDeploymentSuffix' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /v1/projects/{idOrName}/avatar response:200.serverlessFunctionRegion",
+      "detail": "Optional/new response property 'serverlessFunctionRegion' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /projects/{idOrName}/transfer-request requestBody.appId",
+      "detail": "Optional/new request property 'appId' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /projects/{idOrName}/transfer-request requestBody.clientId",
+      "detail": "Optional/new request property 'clientId' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{projectId}/microfrontends response:200.permissions.aiTranscriptsFromSelf",
+      "detail": "Optional/new response property 'aiTranscriptsFromSelf' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{projectId}/microfrontends response:200.permissions.aiTranscriptsFromTeam",
+      "detail": "Optional/new response property 'aiTranscriptsFromTeam' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{projectId}/microfrontends response:200.security.botIdRoutes",
+      "detail": "Optional/new response property 'botIdRoutes' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{projectId}/microfrontends response:200.previewDeploymentsDisabled",
+      "detail": "Optional/new response property 'previewDeploymentsDisabled' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{projectId}/microfrontends response:200.previewDeploymentSuffix",
+      "detail": "Optional/new response property 'previewDeploymentSuffix' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{projectId}/microfrontends response:200.serverlessFunctionRegion",
+      "detail": "Optional/new response property 'serverlessFunctionRegion' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /v2/sandboxes requestBody.credentials",
+      "detail": "Optional/new request property 'credentials' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v2/sandboxes response:200.sandbox.credentials",
+      "detail": "Optional/new response property 'credentials' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v2/sandboxes/{name} response:200.sandbox.credentials",
+      "detail": "Optional/new response property 'credentials' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /v2/sandboxes/{name} response:200.sandbox.credentials",
+      "detail": "Optional/new response property 'credentials' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v2/sandboxes/{name}/fork response:200.sandbox.credentials",
+      "detail": "Optional/new response property 'credentials' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /v3/sandboxes requestBody.credentials",
+      "detail": "Optional/new request property 'credentials' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v3/sandboxes response:200.sandbox.credentials",
+      "detail": "Optional/new response property 'credentials' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v3/sandboxes/{name}/fork response:200.sandbox.credentials",
+      "detail": "Optional/new response property 'credentials' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /v4/sandboxes requestBody.credentials",
+      "detail": "Optional/new request property 'credentials' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v4/sandboxes response:200.sandbox.credentials",
+      "detail": "Optional/new response property 'credentials' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v1/security/firewall/config response:200.active.botIdRoutes",
+      "detail": "Optional/new response property 'botIdRoutes' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v1/security/firewall/config response:200.draft.botIdRoutes",
+      "detail": "Optional/new response property 'botIdRoutes' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /v1/security/firewall/config response:200.active.botIdRoutes",
+      "detail": "Optional/new response property 'botIdRoutes' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v1/security/firewall/config/{configVersion} response:200.botIdRoutes",
+      "detail": "Optional/new response property 'botIdRoutes' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/security/firewall/config/{configVersion}/activate response:200.botIdRoutes",
+      "detail": "Optional/new response property 'botIdRoutes' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v11/projects response:200.permissions.aiTranscriptsFromSelf",
+      "detail": "Optional/new response property 'aiTranscriptsFromSelf' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v11/projects response:200.permissions.aiTranscriptsFromTeam",
+      "detail": "Optional/new response property 'aiTranscriptsFromTeam' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v11/projects response:200.security.botIdRoutes",
+      "detail": "Optional/new response property 'botIdRoutes' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v11/projects response:200.previewDeploymentsDisabled",
+      "detail": "Optional/new response property 'previewDeploymentsDisabled' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v11/projects response:200.previewDeploymentSuffix",
+      "detail": "Optional/new response property 'previewDeploymentSuffix' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v11/projects response:200.serverlessFunctionRegion",
+      "detail": "Optional/new response property 'serverlessFunctionRegion' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v9/projects/{idOrName} response:200.permissions.aiTranscriptsFromSelf",
+      "detail": "Optional/new response property 'aiTranscriptsFromSelf' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v9/projects/{idOrName} response:200.permissions.aiTranscriptsFromTeam",
+      "detail": "Optional/new response property 'aiTranscriptsFromTeam' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v9/projects/{idOrName} response:200.security.botIdRoutes",
+      "detail": "Optional/new response property 'botIdRoutes' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v9/projects/{idOrName} response:200.previewDeploymentsDisabled",
+      "detail": "Optional/new response property 'previewDeploymentsDisabled' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v9/projects/{idOrName} response:200.previewDeploymentSuffix",
+      "detail": "Optional/new response property 'previewDeploymentSuffix' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v9/projects/{idOrName} response:200.serverlessFunctionRegion",
+      "detail": "Optional/new response property 'serverlessFunctionRegion' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v9/projects/{idOrName} response:200.permissions.aiTranscriptsFromSelf",
+      "detail": "Optional/new response property 'aiTranscriptsFromSelf' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v9/projects/{idOrName} response:200.permissions.aiTranscriptsFromTeam",
+      "detail": "Optional/new response property 'aiTranscriptsFromTeam' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v9/projects/{idOrName} response:200.security.botIdRoutes",
+      "detail": "Optional/new response property 'botIdRoutes' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v9/projects/{idOrName} response:200.previewDeploymentsDisabled",
+      "detail": "Optional/new response property 'previewDeploymentsDisabled' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v9/projects/{idOrName} response:200.previewDeploymentSuffix",
+      "detail": "Optional/new response property 'previewDeploymentSuffix' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v9/projects/{idOrName} response:200.serverlessFunctionRegion",
+      "detail": "Optional/new response property 'serverlessFunctionRegion' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{idOrName}/avatar response:200.permissions.aiTranscriptsFromSelf",
+      "detail": "Optional/new response property 'aiTranscriptsFromSelf' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{idOrName}/avatar response:200.permissions.aiTranscriptsFromTeam",
+      "detail": "Optional/new response property 'aiTranscriptsFromTeam' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{idOrName}/avatar response:200.security.botIdRoutes",
+      "detail": "Optional/new response property 'botIdRoutes' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{idOrName}/avatar response:200.previewDeploymentsDisabled",
+      "detail": "Optional/new response property 'previewDeploymentsDisabled' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{idOrName}/avatar response:200.previewDeploymentSuffix",
+      "detail": "Optional/new response property 'previewDeploymentSuffix' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{idOrName}/avatar response:200.serverlessFunctionRegion",
+      "detail": "Optional/new response property 'serverlessFunctionRegion' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /v1/projects/{idOrName}/avatar response:200.permissions.aiTranscriptsFromSelf",
+      "detail": "Optional/new response property 'aiTranscriptsFromSelf' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /v1/projects/{idOrName}/avatar response:200.permissions.aiTranscriptsFromTeam",
+      "detail": "Optional/new response property 'aiTranscriptsFromTeam' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /v1/projects/{idOrName}/avatar response:200.security.botIdRoutes",
+      "detail": "Optional/new response property 'botIdRoutes' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /v1/projects/{idOrName}/avatar response:200.previewDeploymentsDisabled",
+      "detail": "Optional/new response property 'previewDeploymentsDisabled' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /v1/projects/{idOrName}/avatar response:200.previewDeploymentSuffix",
+      "detail": "Optional/new response property 'previewDeploymentSuffix' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /v1/projects/{idOrName}/avatar response:200.serverlessFunctionRegion",
+      "detail": "Optional/new response property 'serverlessFunctionRegion' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /projects/{idOrName}/transfer-request requestBody.appId",
+      "detail": "Optional/new request property 'appId' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /projects/{idOrName}/transfer-request requestBody.clientId",
+      "detail": "Optional/new request property 'clientId' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{projectId}/microfrontends response:200.permissions.aiTranscriptsFromSelf",
+      "detail": "Optional/new response property 'aiTranscriptsFromSelf' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{projectId}/microfrontends response:200.permissions.aiTranscriptsFromTeam",
+      "detail": "Optional/new response property 'aiTranscriptsFromTeam' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{projectId}/microfrontends response:200.security.botIdRoutes",
+      "detail": "Optional/new response property 'botIdRoutes' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{projectId}/microfrontends response:200.previewDeploymentsDisabled",
+      "detail": "Optional/new response property 'previewDeploymentsDisabled' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{projectId}/microfrontends response:200.previewDeploymentSuffix",
+      "detail": "Optional/new response property 'previewDeploymentSuffix' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{projectId}/microfrontends response:200.serverlessFunctionRegion",
+      "detail": "Optional/new response property 'serverlessFunctionRegion' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /v2/sandboxes requestBody.credentials",
+      "detail": "Optional/new request property 'credentials' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v2/sandboxes response:200.sandbox.credentials",
+      "detail": "Optional/new response property 'credentials' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v2/sandboxes/{name} response:200.sandbox.credentials",
+      "detail": "Optional/new response property 'credentials' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /v2/sandboxes/{name} response:200.sandbox.credentials",
+      "detail": "Optional/new response property 'credentials' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v2/sandboxes/{name}/fork response:200.sandbox.credentials",
+      "detail": "Optional/new response property 'credentials' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /v3/sandboxes requestBody.credentials",
+      "detail": "Optional/new request property 'credentials' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v3/sandboxes response:200.sandbox.credentials",
+      "detail": "Optional/new response property 'credentials' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v3/sandboxes/{name}/fork response:200.sandbox.credentials",
+      "detail": "Optional/new response property 'credentials' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /v4/sandboxes requestBody.credentials",
+      "detail": "Optional/new request property 'credentials' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v4/sandboxes response:200.sandbox.credentials",
+      "detail": "Optional/new response property 'credentials' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v1/security/firewall/config response:200.active.botIdRoutes",
+      "detail": "Optional/new response property 'botIdRoutes' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v1/security/firewall/config response:200.draft.botIdRoutes",
+      "detail": "Optional/new response property 'botIdRoutes' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /v1/security/firewall/config response:200.active.botIdRoutes",
+      "detail": "Optional/new response property 'botIdRoutes' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v1/security/firewall/config/{configVersion} response:200.botIdRoutes",
+      "detail": "Optional/new response property 'botIdRoutes' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/security/firewall/config/{configVersion}/activate response:200.botIdRoutes",
+      "detail": "Optional/new response property 'botIdRoutes' added."
+    }
+  ]
+}

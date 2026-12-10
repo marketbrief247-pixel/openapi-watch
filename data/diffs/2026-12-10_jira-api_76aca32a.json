@@ -1,0 +1,41 @@
+{
+  "targetId": "jira-api",
+  "targetName": "Jira Cloud Platform API",
+  "category": "Project Management",
+  "docsUrl": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/",
+  "detectedAt": "2026-12-10T21:00:03.540Z",
+  "prevVersion": "1001.0.0-SNAPSHOT-4559e3c2efd15c7d59864d4e2927a798d37809dc",
+  "nextVersion": "1001.0.0-SNAPSHOT-851d4e59a0fc30bcc1981527cc7e310d79ba5c65",
+  "breakingCount": 1,
+  "nonBreakingCount": 1,
+  "breaking": [
+    {
+      "severity": "BREAKING",
+      "kind": "ENUM_NARROWED",
+      "location": "POST /rest/api/3/project requestBody.projectTemplateKey",
+      "detail": "Enum value(s) removed: com.atlassian.servicedesk:simplified-it-service-management-operations."
+    }
+  ],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /rest/api/3/agents/sessions/search",
+      "detail": "New endpoint operation 'POST /rest/api/3/agents/sessions/search' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /rest/api/3/agents/sessions/search",
+      "detail": "New endpoint operation 'POST /rest/api/3/agents/sessions/search' added."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "ENUM_NARROWED",
+      "location": "POST /rest/api/3/project requestBody.projectTemplateKey",
+      "detail": "Enum value(s) removed: com.atlassian.servicedesk:simplified-it-service-management-operations."
+    }
+  ]
+}
