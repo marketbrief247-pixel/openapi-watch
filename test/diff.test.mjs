@@ -5,6 +5,7 @@ import os from "node:os";
 import path from "node:path";
 import { diffOpenApiSpecs } from "../src/diff.mjs";
 import { buildSite } from "../src/build-site.mjs";
+import { enrichDiffsWithAi, loadUsageLedger } from "../src/enrich-ai.mjs";
 
 describe("OpenAPI Diff & Static Site Generator", () => {
   it("detects breaking changes vs non-breaking additions accurately", () => {
@@ -153,6 +154,136 @@ describe("OpenAPI Diff & Static Site Generator", () => {
       const html = fs.readFileSync(path.join(tmp, "site", "index.html"), "utf8");
       assert.match(html, /Demo API/);
       assert.match(html, /DELETE \/v1\/old/);
+    } finally {
+      fs.rmSync(tmp, { recursive: true, force: true });
+    }
+  });
+
+  it("skips AI enrichment cleanly when OPENAI_API_KEY is unset", async () => {
+    const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "openapi-watch-ai-skip-"));
+    try {
+      const out = await enrichDiffsWithAi({ rootDir: tmp, apiKey: "" });
+      assert.equal(out.ok, true);
+      assert.equal(out.skipped, "OPENAI_API_KEY_NOT_SET");
+      assert.equal(out.enrichedCount, 0);
+    } finally {
+      fs.rmSync(tmp, { recursive: true, force: true });
+    }
+  });
+
+  it("enriches breaking diffs with OpenAI, enforces monthly cap, and renders AI briefs into HTML/RSS/JSON", async () => {
+    const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "openapi-watch-ai-"));
+    try {
+      fs.mkdirSync(path.join(tmp, "config"), { recursive: true });
+      fs.mkdirSync(path.join(tmp, "data", "diffs"), { recursive: true });
+      const usagePath = path.join(tmp, "openai-usage.json");
+
+      fs.writeFileSync(
+        path.join(tmp, "config", "targets.json"),
+        JSON.stringify({ targets: [{ id: "demo", name: "Demo API", category: "Test", docs_url: "https://example.com" }] }),
+        "utf8"
+      );
+      const diffPath = path.join(tmp, "data", "diffs", "2026-12-11_demo_11223344.json");
+      fs.writeFileSync(
+        diffPath,
+        JSON.stringify({
+          targetId: "demo",
+          targetName: "Demo API",
+          docsUrl: "https://example.com",
+          detectedAt: "2026-12-11T00:00:00Z",
+          prevVersion: "1.0.0",
+          nextVersion: "1.0.0",
+          breakingCount: 1,
+          nonBreakingCount: 0,
+          breaking: [{ severity: "BREAKING", kind: "PARAMETER_REMOVED", location: "GET /v1/items query.legacy", detail: "Removed" }],
+          nonBreaking: []
+        }),
+        "utf8"
+      );
+
+      let callCount = 0;
+      const mockFetch = async () => {
+        callCount += 1;
+        return {
+          ok: true,
+          async json() {
+            return {
+              choices: [
+                {
+                  message: {
+                    content: JSON.stringify({
+                      riskLevel: "HIGH",
+                      summaryEn: "The legacy query parameter was dropped without a version bump.",
+                      summaryJa: "バージョン変更なしで legacy クエリパラメータが削除されました。",
+                      impactedUseCases: ["Item search clients"],
+                      migrationSteps: ["Remove legacy query param", "Use filter instead"],
+                      codeExample: "fetch('/v1/items?filter=active')"
+                    })
+                  }
+                }
+              ],
+              usage: { prompt_tokens: 500, completion_tokens: 200 }
+            };
+          }
+        };
+      };
+
+      const res1 = await enrichDiffsWithAi({
+        rootDir: tmp,
+        usagePath,
+        apiKey: "test-key",
+        monthlyBudgetUsd: 50,
+        fetchImpl: mockFetch
+      });
+      assert.equal(res1.enrichedCount, 1);
+      assert.equal(callCount, 1);
+
+      const savedDiff = JSON.parse(fs.readFileSync(diffPath, "utf8"));
+      assert.equal(savedDiff.aiAnalysis.riskLevel, "HIGH");
+      assert.match(savedDiff.aiAnalysis.summaryEn, /legacy query parameter/);
+
+      const ledger = loadUsageLedger(usagePath);
+      const monthKey = new Date().toISOString().slice(0, 7);
+      assert.equal(ledger.months[monthKey].requests, 1);
+      assert.ok(ledger.months[monthKey].estimatedUsd > 0);
+
+      // Verify monthly budget cap blocks further calls once reached
+      const secondDiffPath = path.join(tmp, "data", "diffs", "2026-12-11_demo_55667788.json");
+      fs.writeFileSync(
+        secondDiffPath,
+        JSON.stringify({
+          targetId: "demo",
+          targetName: "Demo API",
+          detectedAt: "2026-12-11T01:00:00Z",
+          breakingCount: 1,
+          nonBreakingCount: 0,
+          breaking: [{ severity: "BREAKING", kind: "OPERATION_REMOVED", location: "DELETE /v1/old", detail: "Removed" }],
+          nonBreaking: []
+        }),
+        "utf8"
+      );
+      const res2 = await enrichDiffsWithAi({
+        rootDir: tmp,
+        usagePath,
+        apiKey: "test-key",
+        monthlyBudgetUsd: 0.0001,
+        fetchImpl: mockFetch
+      });
+      assert.equal(res2.budgetReached, true);
+      assert.equal(callCount, 1);
+
+      buildSite({ rootDir: tmp });
+      const html = fs.readFileSync(path.join(tmp, "site", "index.html"), "utf8");
+      const rss = fs.readFileSync(path.join(tmp, "site", "rss.xml"), "utf8");
+      const feed = JSON.parse(fs.readFileSync(path.join(tmp, "site", "feed.json"), "utf8"));
+      assert.match(html, /AI RISK: HIGH/);
+      assert.match(html, /legacy query parameter/);
+      assert.match(html, /バージョン変更なしで/);
+      assert.match(html, /fetch\(&#39;\/v1\/items\?filter=active&#39;\)/);
+      assert.match(rss, /AI Brief \(HIGH\):/);
+      assert.equal(feed.items.length, 2);
+      assert.equal(feed.items[0].summary, "1 breaking change(s) detected.");
+      assert.match(feed.items[1].summary, /AI Brief \(HIGH\):/);
     } finally {
       fs.rmSync(tmp, { recursive: true, force: true });
     }

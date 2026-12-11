@@ -43,6 +43,17 @@
     .badge-info { background: rgba(58,210,159,0.18); color: #6be5bb; }
     .more-changes { margin-top: 0.65rem; }
     .more-changes summary { cursor: pointer; color: var(--accent); font-size: 0.9rem; }
+    .ai-brief { background: rgba(78,161,255,0.08); border: 1px solid rgba(78,161,255,0.28); border-radius: 8px; padding: 0.75rem 0.9rem; margin: 0.65rem 0 0.85rem; }
+    .ai-brief-head { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: baseline; }
+    .ai-summary { font-size: 0.94rem; color: var(--text); }
+    .badge-risk-high { background: rgba(255,92,122,0.24); color: #ff8ca1; border: 1px solid rgba(255,92,122,0.45); }
+    .badge-risk-medium { background: rgba(245,158,11,0.22); color: #fbbf24; border: 1px solid rgba(245,158,11,0.45); }
+    .badge-risk-low { background: rgba(58,210,159,0.2); color: #6be5bb; border: 1px solid rgba(58,210,159,0.4); }
+    .ai-steps { margin: 0.5rem 0 0.25rem 1.2rem; padding: 0; font-size: 0.9rem; color: #d5def2; }
+    .ai-details { margin-top: 0.45rem; }
+    .ai-details summary { cursor: pointer; color: var(--accent); font-size: 0.86rem; }
+    .ai-ja { margin: 0.45rem 0; font-size: 0.88rem; color: var(--muted); }
+    pre { background: #090e1b; border: 1px solid var(--border); border-radius: 6px; padding: 0.65rem 0.8rem; overflow-x: auto; margin: 0.4rem 0 0; }
     code { font-size: 0.84em; color: #c7d5f2; }
     .hidden { display: none !important; }
   </style>
@@ -62,7 +73,7 @@
       <div class="kpi"><div class="label">Monitored APIs</div><div class="val">22</div></div>
       <div class="kpi"><div class="label">Endpoints Tracked</div><div class="val">11,314</div></div>
       <div class="kpi"><div class="label">Breaking Catches</div><div class="val">19</div></div>
-      <div class="kpi"><div class="label">Last Updated</div><div class="val" style="font-size:1rem;">2026-12-10 21:00 UTC</div></div>
+      <div class="kpi"><div class="label">Last Updated</div><div class="val" style="font-size:1rem;">2026-12-11 05:39 UTC</div></div>
     </section>
 
     <section class="cta">
@@ -85,6 +96,7 @@
     <time>2026-12-10T21:00:03.540Z</time>
   </header>
   <p class="counts">Spec version: <code>0.0.1 → 0.0.1</code> · Breaking: <strong>0</strong> · Non-breaking: <strong>53</strong></p>
+  
   <ul><li><span class="badge badge-info">NON_BREAKING</span> <code>POST /v11/projects response:200.permissions.aiTranscriptsFromSelf</code> — Optional/new response property &#39;aiTranscriptsFromSelf&#39; added.</li>
 <li><span class="badge badge-info">NON_BREAKING</span> <code>POST /v11/projects response:200.permissions.aiTranscriptsFromTeam</code> — Optional/new response property &#39;aiTranscriptsFromTeam&#39; added.</li>
 <li><span class="badge badge-info">NON_BREAKING</span> <code>POST /v11/projects response:200.security.botIdRoutes</code> — Optional/new response property &#39;botIdRoutes&#39; added.</li>
@@ -145,6 +157,7 @@
     <time>2026-12-10T21:00:03.540Z</time>
   </header>
   <p class="counts">Spec version: <code>1001.0.0-SNAPSHOT-4559e3c2efd15c7d59864d4e2927a798d37809dc → 1001.0.0-SNAPSHOT-851d4e59a0fc30bcc1981527cc7e310d79ba5c65</code> · Breaking: <strong>1</strong> · Non-breaking: <strong>1</strong></p>
+  
   <ul><li><span class="badge badge-break">BREAKING</span> <code>POST /rest/api/3/project requestBody.projectTemplateKey</code> — Enum value(s) removed: com.atlassian.servicedesk:simplified-it-service-management-operations.</li>
 <li><span class="badge badge-info">NON_BREAKING</span> <code>POST /rest/api/3/agents/sessions/search</code> — New endpoint operation &#39;POST /rest/api/3/agents/sessions/search&#39; added.</li></ul>
   
@@ -155,6 +168,7 @@
     <time>2026-12-10T21:00:03.540Z</time>
   </header>
   <p class="counts">Spec version: <code>2.0.0 → 2.0.0</code> · Breaking: <strong>0</strong> · Non-breaking: <strong>2</strong></p>
+  
   <ul><li><span class="badge badge-info">NON_BREAKING</span> <code>POST /databases/{id}/entries</code> — New endpoint operation &#39;POST /databases/{id}/entries&#39; added.</li>
 <li><span class="badge badge-info">NON_BREAKING</span> <code>PATCH /databases/{id}/entries</code> — New endpoint operation &#39;PATCH /databases/{id}/entries&#39; added.</li></ul>
   
@@ -165,6 +179,7 @@
     <time>2026-12-10T21:00:03.540Z</time>
   </header>
   <p class="counts">Spec version: <code>4.0.0 → 4.0.0</code> · Breaking: <strong>7</strong> · Non-breaking: <strong>16</strong></p>
+  
   <ul><li><span class="badge badge-break">BREAKING</span> <code>POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs requestBody.alias</code> — Property &#39;alias&#39; was removed from request schema.</li>
 <li><span class="badge badge-break">BREAKING</span> <code>POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs requestBody.default_config</code> — Property &#39;default_config&#39; was removed from request schema.</li>
 <li><span class="badge badge-break">BREAKING</span> <code>POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs requestBody.provider_slug</code> — Property &#39;provider_slug&#39; was removed from request schema.</li>
@@ -195,6 +210,7 @@
     <time>2026-12-09T21:00:03.610Z</time>
   </header>
   <p class="counts">Spec version: <code>0.0.1 → 0.0.1</code> · Breaking: <strong>0</strong> · Non-breaking: <strong>3</strong></p>
+  
   <ul><li><span class="badge badge-info">NON_BREAKING</span> <code>GET /v1/organizations/{organizationId}/teams (query:includeAuthenticationStatus)</code> — Optional parameter &#39;includeAuthenticationStatus&#39; (query) added.</li>
 <li><span class="badge badge-info">NON_BREAKING</span> <code>POST /v1/storage/stores/integration/direct response:200.store.capabilities.availableCredentialTypes</code> — Optional/new response property &#39;availableCredentialTypes&#39; added.</li>
 <li><span class="badge badge-info">NON_BREAKING</span> <code>GET /v7/deployments (query:ids)</code> — Optional parameter &#39;ids&#39; (query) added.</li></ul>
@@ -206,6 +222,7 @@
     <time>2026-12-09T21:00:03.610Z</time>
   </header>
   <p class="counts">Spec version: <code>1.1.4 → 1.1.4</code> · Breaking: <strong>0</strong> · Non-breaking: <strong>8</strong></p>
+  
   <ul><li><span class="badge badge-info">NON_BREAKING</span> <code>GET /orgs/{org}/secret-scanning/custom-patterns (query:dry_run_status)</code> — Optional parameter &#39;dry_run_status&#39; (query) added.</li>
 <li><span class="badge badge-info">NON_BREAKING</span> <code>POST /orgs/{org}/secret-scanning/custom-patterns/dry-runs</code> — New endpoint operation &#39;POST /orgs/{org}/secret-scanning/custom-patterns/dry-runs&#39; added.</li>
 <li><span class="badge badge-info">NON_BREAKING</span> <code>GET /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}</code> — New endpoint operation &#39;GET /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}&#39; added.</li>
@@ -222,6 +239,7 @@
     <time>2026-12-09T21:00:03.610Z</time>
   </header>
   <p class="counts">Spec version: <code>4.0.0 → 4.0.0</code> · Breaking: <strong>2</strong> · Non-breaking: <strong>25</strong></p>
+  
   <ul><li><span class="badge badge-break">BREAKING</span> <code>PATCH /accounts/{account_id}/workers/dispatch/namespaces/{dispatch_namespace}/scripts/{script_name}/settings requestBody.settings.observability.agents</code> — Property &#39;agents&#39; was removed from request schema.</li>
 <li><span class="badge badge-break">BREAKING</span> <code>PATCH /accounts/{account_id}/workers/scripts/{script_name}/settings requestBody.settings.observability.agents</code> — Property &#39;agents&#39; was removed from request schema.</li>
 <li><span class="badge badge-info">NON_BREAKING</span> <code>POST /accounts/{account_id}/ai-gateway/gateways response:200.result.secret_name_format</code> — Optional/new response property &#39;secret_name_format&#39; added.</li>
@@ -256,6 +274,7 @@
     <time>2026-12-08T21:00:03.489Z</time>
   </header>
   <p class="counts">Spec version: <code>0.0.1 → 0.0.1</code> · Breaking: <strong>0</strong> · Non-breaking: <strong>9</strong></p>
+  
   <ul><li><span class="badge badge-info">NON_BREAKING</span> <code>POST /v1/perimeters</code> — New endpoint operation &#39;POST /v1/perimeters&#39; added.</li>
 <li><span class="badge badge-info">NON_BREAKING</span> <code>GET /v1/perimeters</code> — New endpoint operation &#39;GET /v1/perimeters&#39; added.</li>
 <li><span class="badge badge-info">NON_BREAKING</span> <code>POST /v1/perimeters/{perimeterId}/rollback</code> — New endpoint operation &#39;POST /v1/perimeters/{perimeterId}/rollback&#39; added.</li>
@@ -272,6 +291,7 @@
     <time>2026-12-08T21:00:03.489Z</time>
   </header>
   <p class="counts">Spec version: <code>1001.0.0-SNAPSHOT-46831ff5698f6e11eac9cb4841e4f2b84df2f950 → 1001.0.0-SNAPSHOT-4559e3c2efd15c7d59864d4e2927a798d37809dc</code> · Breaking: <strong>1</strong> · Non-breaking: <strong>0</strong></p>
+  
   <ul><li><span class="badge badge-break">BREAKING</span> <code>GET /rest/api/3/workflow/rule/config (query:draft)</code> — Parameter &#39;draft&#39; (query) was removed.</li></ul>
   
 </article>
@@ -281,6 +301,7 @@
     <time>2026-12-08T21:00:03.489Z</time>
   </header>
   <p class="counts">Spec version: <code>2.0.0 → 2.0.0</code> · Breaking: <strong>0</strong> · Non-breaking: <strong>6</strong></p>
+  
   <ul><li><span class="badge badge-info">NON_BREAKING</span> <code>GET /slides/{id}/restriction-state</code> — New endpoint operation &#39;GET /slides/{id}/restriction-state&#39; added.</li>
 <li><span class="badge badge-info">NON_BREAKING</span> <code>PUT /slides/{id}/restriction-state</code> — New endpoint operation &#39;PUT /slides/{id}/restriction-state&#39; added.</li>
 <li><span class="badge badge-info">NON_BREAKING</span> <code>GET /slides/{id}/permissions</code> — New endpoint operation &#39;GET /slides/{id}/permissions&#39; added.</li>
@@ -295,6 +316,7 @@
     <time>2026-12-08T21:00:03.489Z</time>
   </header>
   <p class="counts">Spec version: <code>4.0.0 → 4.0.0</code> · Breaking: <strong>6</strong> · Non-breaking: <strong>1</strong></p>
+  
   <ul><li><span class="badge badge-break">BREAKING</span> <code>PATCH /accounts/{account_id}/queues/{queue_id} requestBody.settings.delivery_delay</code> — Property &#39;delivery_delay&#39; was removed from request schema.</li>
 <li><span class="badge badge-break">BREAKING</span> <code>PATCH /accounts/{account_id}/queues/{queue_id} requestBody.settings.delivery_paused</code> — Property &#39;delivery_paused&#39; was removed from request schema.</li>
 <li><span class="badge badge-break">BREAKING</span> <code>PATCH /accounts/{account_id}/queues/{queue_id} requestBody.settings.message_retention_period</code> — Property &#39;message_retention_period&#39; was removed from request schema.</li>
@@ -310,6 +332,7 @@
     <time>2026-12-07T21:00:03.426Z</time>
   </header>
   <p class="counts">Spec version: <code>0.0.1 → 0.0.1</code> · Breaking: <strong>0</strong> · Non-breaking: <strong>4</strong></p>
+  
   <ul><li><span class="badge badge-info">NON_BREAKING</span> <code>POST /v1/kms/issuers response:201.rotationPolicy</code> — Optional/new response property &#39;rotationPolicy&#39; added.</li>
 <li><span class="badge badge-info">NON_BREAKING</span> <code>POST /v1/kms/issuers/{issuerId}/keys/{keyId}/revoke response:200.rotationPolicy</code> — Optional/new response property &#39;rotationPolicy&#39; added.</li>
 <li><span class="badge badge-info">NON_BREAKING</span> <code>GET /v1/kms/issuers/{issuerId} response:200.rotationPolicy</code> — Optional/new response property &#39;rotationPolicy&#39; added.</li>
@@ -322,6 +345,7 @@
     <time>2026-12-07T21:00:03.426Z</time>
   </header>
   <p class="counts">Spec version: <code>4.0.0 → 4.0.0</code> · Breaking: <strong>2</strong> · Non-breaking: <strong>16</strong></p>
+  
   <ul><li><span class="badge badge-break">BREAKING</span> <code>POST /accounts/{account_id}/access/organizations/revoke_user (query:devices)</code> — Parameter &#39;devices&#39; (query) was removed.</li>
 <li><span class="badge badge-break">BREAKING</span> <code>POST /{account_or_zone}/{account_or_zone_id}/access/organizations/revoke_user (query:devices)</code> — Parameter &#39;devices&#39; (query) was removed.</li>
 <li><span class="badge badge-info">NON_BREAKING</span> <code>POST /accounts/{account_id}/ai/v1/chat/completions</code> — New endpoint operation &#39;POST /accounts/{account_id}/ai/v1/chat/completions&#39; added.</li>

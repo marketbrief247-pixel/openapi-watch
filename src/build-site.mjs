@@ -93,12 +93,38 @@ export function buildSite(options = {}) {
               `${d.targetName || d.targetId} ${d.category || ""} ${ordered.map((c) => c.location).join(" ")}`.toLowerCase()
             );
 
+            let aiBriefHtml = "";
+            if (d.aiAnalysis && (d.aiAnalysis.summaryEn || d.aiAnalysis.summaryJa)) {
+              const risk = String(d.aiAnalysis.riskLevel || "MEDIUM").toUpperCase();
+              const riskClass =
+                risk === "HIGH" ? "badge-risk-high" : risk === "LOW" ? "badge-risk-low" : "badge-risk-medium";
+              const stepsList = Array.isArray(d.aiAnalysis.migrationSteps) && d.aiAnalysis.migrationSteps.length > 0
+                ? `<ol class="ai-steps">${d.aiAnalysis.migrationSteps.map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ol>`
+                : "";
+              const jaSummaryHtml = d.aiAnalysis.summaryJa
+                ? `<p class="ai-ja">${escapeHtml(d.aiAnalysis.summaryJa)}</p>`
+                : "";
+              const codeHtml = d.aiAnalysis.codeExample
+                ? `<pre><code>${escapeHtml(d.aiAnalysis.codeExample)}</code></pre>`
+                : "";
+              const detailsHtml =
+                jaSummaryHtml || codeHtml
+                  ? `<details class="ai-details"><summary>Migration snippet &amp; Japanese summary</summary>${jaSummaryHtml}${codeHtml}</details>`
+                  : "";
+              aiBriefHtml = `<div class="ai-brief">
+  <div class="ai-brief-head"><span class="badge ${riskClass}">AI RISK: ${escapeHtml(risk)}</span> <span class="ai-summary">${escapeHtml(d.aiAnalysis.summaryEn || "")}</span></div>
+  ${stepsList}
+  ${detailsHtml}
+</div>`;
+            }
+
             return `<article id="${anchorId}" class="card filter-item diff-card" data-breaking="${d.breakingCount || 0}" data-search="${searchText}">
   <header>
     <h3><a class="anchor-link" href="#${anchorId}">${escapeHtml(d.targetName || d.targetId)}</a>${silentBadge}</h3>
     <time>${escapeHtml(d.detectedAt)}</time>
   </header>
   <p class="counts">Spec version: <code>${escapeHtml(d.prevVersion || "?")} → ${escapeHtml(d.nextVersion || "?")}</code> · Breaking: <strong>${d.breakingCount}</strong> · Non-breaking: <strong>${d.nonBreakingCount}</strong></p>
+  ${aiBriefHtml}
   <ul>${itemsHtml}</ul>
   ${restHtml}
 </article>`;
@@ -152,6 +178,17 @@ export function buildSite(options = {}) {
     .badge-info { background: rgba(58,210,159,0.18); color: #6be5bb; }
     .more-changes { margin-top: 0.65rem; }
     .more-changes summary { cursor: pointer; color: var(--accent); font-size: 0.9rem; }
+    .ai-brief { background: rgba(78,161,255,0.08); border: 1px solid rgba(78,161,255,0.28); border-radius: 8px; padding: 0.75rem 0.9rem; margin: 0.65rem 0 0.85rem; }
+    .ai-brief-head { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: baseline; }
+    .ai-summary { font-size: 0.94rem; color: var(--text); }
+    .badge-risk-high { background: rgba(255,92,122,0.24); color: #ff8ca1; border: 1px solid rgba(255,92,122,0.45); }
+    .badge-risk-medium { background: rgba(245,158,11,0.22); color: #fbbf24; border: 1px solid rgba(245,158,11,0.45); }
+    .badge-risk-low { background: rgba(58,210,159,0.2); color: #6be5bb; border: 1px solid rgba(58,210,159,0.4); }
+    .ai-steps { margin: 0.5rem 0 0.25rem 1.2rem; padding: 0; font-size: 0.9rem; color: #d5def2; }
+    .ai-details { margin-top: 0.45rem; }
+    .ai-details summary { cursor: pointer; color: var(--accent); font-size: 0.86rem; }
+    .ai-ja { margin: 0.45rem 0; font-size: 0.88rem; color: var(--muted); }
+    pre { background: #090e1b; border: 1px solid var(--border); border-radius: 6px; padding: 0.65rem 0.8rem; overflow-x: auto; margin: 0.4rem 0 0; }
     code { font-size: 0.84em; color: #c7d5f2; }
     .hidden { display: none !important; }
   </style>
@@ -236,7 +273,11 @@ export function buildSite(options = {}) {
   const rssItems = diffs
     .map((d) => {
       const title = `${d.targetName || d.targetId}: ${d.breakingCount} breaking, ${d.nonBreakingCount} non-breaking change(s)`;
-      const desc = (d.breaking || []).concat(d.nonBreaking || []).slice(0, 5).map((c) => `[${c.severity}] ${c.location}: ${c.detail}`).join(" | ");
+      const changesDesc = (d.breaking || []).concat(d.nonBreaking || []).slice(0, 5).map((c) => `[${c.severity}] ${c.location}: ${c.detail}`).join(" | ");
+      const aiPrefix = d.aiAnalysis?.summaryEn
+        ? `AI Brief (${d.aiAnalysis.riskLevel || "MEDIUM"}): ${d.aiAnalysis.summaryEn} — `
+        : "";
+      const desc = `${aiPrefix}${changesDesc}`;
       return `    <item>
       <title>${escapeHtml(title)}</title>
       <link>${escapeHtml(d.docsUrl || siteUrl)}</link>
@@ -270,7 +311,9 @@ ${rssItems}
       title: `${d.targetName || d.targetId}: ${d.breakingCount} breaking, ${d.nonBreakingCount} non-breaking`,
       url: d.docsUrl || siteUrl,
       date_published: d.detectedAt,
-      summary: `${d.breakingCount} breaking change(s) detected.`
+      summary: d.aiAnalysis?.summaryEn
+        ? `AI Brief (${d.aiAnalysis.riskLevel || "MEDIUM"}): ${d.aiAnalysis.summaryEn} — ${d.breakingCount} breaking change(s) detected.`
+        : `${d.breakingCount} breaking change(s) detected.`
     }))
   };
 
