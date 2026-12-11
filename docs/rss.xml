@@ -4,7 +4,7 @@
     <title>OpenAPI Watch — Silent Breaking-Change Digest</title>
     <link>https://marketbrief247-pixel.github.io/openapi-watch</link>
     <description>Daily automated OpenAPI &amp; Swagger diff monitor tracking 22 major developer and SaaS APIs (11,332 endpoints) for silent breaking changes.</description>
-    <lastBuildDate>Fri, 11 Dec 2026 21:00:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 23:02:09 GMT</lastBuildDate>
     <item>
       <title>Vercel REST API: 0 breaking, 1 non-breaking change(s)</title>
       <link>https://vercel.com/docs/rest-api</link>
@@ -25,13 +25,6 @@
       <guid isPermaLink="false">github-rest-2026-12-11T21:00:03.081Z</guid>
       <pubDate>Fri, 11 Dec 2026 21:00:03 GMT</pubDate>
       <description>[NON_BREAKING] GET /agents/repos/{owner}/{repo}/automations/configuration: New endpoint operation &#39;GET /agents/repos/{owner}/{repo}/automations/configuration&#39; added. | [NON_BREAKING] POST /repos/{owner}/{repo}/transfer requestBody.custom_properties: Optional/new request property &#39;custom_properties&#39; added.</description>
-    </item>
-    <item>
-      <title>Discord HTTP API: 1034 breaking, 0 non-breaking change(s)</title>
-      <link>https://discord.com/developers/docs/intro</link>
-      <guid isPermaLink="false">discord-api-2026-12-11T21:00:03.081Z</guid>
-      <pubDate>Fri, 11 Dec 2026 21:00:03 GMT</pubDate>
-      <description>AI Brief (MEDIUM): The diff reports 1,034 breaking changes, but every shown entry lists identical before-and-after types, so the sample does not establish a breaking change. Verify the full schema diff before changing client code. — [BREAKING] GET /applications/@me response:200.icon: Type changed from &#39;string,null&#39; to &#39;string,null&#39;. | [BREAKING] GET /applications/@me response:200.bot.avatar: Type changed from &#39;string,null&#39; to &#39;string,null&#39;. | [BREAKING] GET /applications/@me response:200.bot.banner: Type changed from &#39;string,null&#39; to &#39;string,null&#39;. | [BREAKING] GET /applications/@me response:200.bot.accent_color: Type changed from &#39;integer,null&#39; to &#39;integer,null&#39;. | [BREAKING] GET /applications/@me response:200.bot.global_name: Type changed from &#39;string,null&#39; to &#39;string,null&#39;.</description>
     </item>
     <item>
       <title>Cloudflare API: 1 breaking, 20 non-breaking change(s)</title>

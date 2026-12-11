@@ -120,6 +120,49 @@ describe("OpenAPI Diff & Static Site Generator", () => {
     assert.ok(nonBreakingKinds.has("RESPONSE_PROPERTY_ADDED"), "should flag added response field as non-breaking");
   });
 
+  it("compares OpenAPI 3.1 type arrays by value and order-insensitively", () => {
+    const makeSpec = (avatarType, flagsType) => ({
+      openapi: "3.1.0",
+      info: { version: "10" },
+      paths: {
+        "/applications/@me": {
+          get: {
+            responses: {
+              "200": {
+                content: {
+                  "application/json": {
+                    schema: {
+                      type: "object",
+                      properties: {
+                        avatar: { type: avatarType },
+                        flags: { type: flagsType }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    });
+
+    const unchanged = diffOpenApiSpecs(
+      makeSpec(["string", "null"], ["integer", "null"]),
+      makeSpec(["null", "string"], ["integer", "null"])
+    );
+    assert.equal(unchanged.breakingCount, 0);
+    assert.equal(unchanged.nonBreakingCount, 0);
+
+    const changed = diffOpenApiSpecs(
+      makeSpec(["string", "null"], "integer"),
+      makeSpec("string", "integer")
+    );
+    assert.equal(changed.breakingCount, 1);
+    assert.equal(changed.breaking[0].kind, "SCHEMA_TYPE_CHANGED");
+    assert.equal(changed.breaking[0].detail, "Type changed from 'null,string' to 'string'.");
+  });
+
   it("builds static HTML, RSS, and JSON Feed from diffs", () => {
     const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "openapi-watch-test-"));
     try {

@@ -86,17 +86,26 @@ function extractSuccessResponseSchema(op, spec) {
   return result;
 }
 
+function normalizeSchemaType(type) {
+  if (Array.isArray(type)) {
+    return [...new Set(type.map((t) => String(t)))].sort().join(",");
+  }
+  return type ? String(type) : "";
+}
+
 function diffSchemaObject(prevSchema, nextSchema, prevRoot, nextRoot, location, changes, mode) {
   const a = resolveSchema(prevSchema, prevRoot);
   const b = resolveSchema(nextSchema, nextRoot);
   if (!a || !b || typeof a !== "object" || typeof b !== "object") return;
 
-  if (a.type && b.type && a.type !== b.type) {
+  const prevType = normalizeSchemaType(a.type);
+  const nextType = normalizeSchemaType(b.type);
+  if (prevType && nextType && prevType !== nextType) {
     changes.push({
       severity: "BREAKING",
       kind: "SCHEMA_TYPE_CHANGED",
       location,
-      detail: `Type changed from '${a.type}' to '${b.type}'.`
+      detail: `Type changed from '${prevType}' to '${nextType}'.`
     });
     return;
   }
