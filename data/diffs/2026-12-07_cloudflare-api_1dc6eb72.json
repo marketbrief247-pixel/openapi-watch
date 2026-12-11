@@ -229,5 +229,22 @@
       "location": "POST /{account_or_zone}/{account_or_zone_id}/access/organizations/revoke_user (query:devices)",
       "detail": "Parameter 'devices' (query) was removed."
     }
-  ]
+  ],
+  "aiAnalysis": {
+    "model": "gpt-6.2-sol",
+    "analyzedAt": "2026-12-11T05:58:06.318Z",
+    "riskLevel": "MEDIUM",
+    "summaryEn": "Both Access user revocation routes removed the `devices` query parameter without a version bump. Callers that rely on device-specific behavior should verify the scope of revocation before omitting it.",
+    "summaryJa": "バージョン番号が据え置かれたまま、Access のユーザー失効用エンドポイント2つからクエリパラメーター `devices` が削除されました。デバイス単位の制御に依存している場合は、このパラメーターを省く前に失効の対象範囲を確認してください。",
+    "impactedUseCases": [
+      "Account- and zone-scoped Access user revocation",
+      "Revocation automation that passes `devices`"
+    ],
+    "migrationSteps": [
+      "Find calls to either `revoke_user` route that send `devices`, including calls through SDK wrappers.",
+      "Verify the documented revocation scope without `devices`; if device-specific behavior is required, confirm a supported alternative before migrating.",
+      "Once the scope is confirmed, remove `devices` from the query and regression-test the affected calls."
+    ],
+    "codeExample": "const path = `/accounts/${accountId}/access/organizations/revoke_user`;\nconst options = { method: 'POST', headers, body: JSON.stringify(payload) };\n// Before\nawait fetch(`${baseUrl}${path}?devices=${encodeURIComponent(devices)}`, options);\n// After: only once the revocation scope is verified\nawait fetch(`${baseUrl}${path}`, options);"
+  }
 }

@@ -289,5 +289,23 @@
       "location": "POST /accounts/{account_id}/wallets/activation",
       "detail": "New endpoint operation 'POST /accounts/{account_id}/wallets/activation' added."
     }
-  ]
+  ],
+  "aiAnalysis": {
+    "model": "gpt-6.2-sol",
+    "analyzedAt": "2026-12-11T05:57:43.445Z",
+    "riskLevel": "HIGH",
+    "summaryEn": "Despite the unchanged version, the request schema for creating AI Gateway provider configurations removed seven fields, affecting clients that send provider, rate-limit, or credential settings. The diff does not establish replacement request fields or whether the server still accepts legacy payloads.",
+    "summaryJa": "バージョン番号は変わっていませんが、AI Gateway のプロバイダー設定を作成するリクエストスキーマから7項目が削除され、プロバイダーの指定、レート制限、認証情報を送信するクライアントに影響します。この差分だけでは、代替のリクエスト項目や、サーバーが従来のペイロードを引き続き受け付けるかどうかは確認できません。",
+    "impactedUseCases": [
+      "Provider provisioning with aliases and defaults",
+      "Per-provider rate-limit setup",
+      "Credential setup using secret values or IDs"
+    ],
+    "migrationSteps": [
+      "Find provider-config creation calls and generated SDK types that rely on the seven removed fields.",
+      "Confirm the current request schema and supported setup workflow in Cloudflare's documentation. Do not assume the new response fields aws_role and secret_name are accepted as inputs.",
+      "Update request builders and regenerate affected SDKs if applicable. Test provider creation, authentication, and rate-limit behavior before rollout."
+    ],
+    "codeExample": "// Before: send the legacy request body.\nawait post(providerConfigsUrl, legacyBody);\n// After: build and validate against the current request schema.\nconst body = buildProviderConfigRequest(desiredConfig);\nassertMatchesCurrentSchema(body);\nawait post(providerConfigsUrl, body);"
+  }
 }

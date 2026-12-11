@@ -22,12 +22,22 @@ export function loadUsageLedger(usagePath = DEFAULT_USAGE_PATH) {
   }
 }
 
-export function estimateCostUsd(promptTokens = 0, completionTokens = 0) {
-  const cost = (Number(promptTokens) * 0.4 + Number(completionTokens) * 1.6) / 1_000_000;
+const DEFAULT_MODEL = "gpt-6.2-sol";
+
+const MODEL_PRICING_PER_1M = {
+  "gpt-6.2-sol": { input: 2.0, output: 10.0 },
+  "gpt-6.1-terra": { input: 0.5, output: 2.0 },
+  "gpt-6-luna": { input: 0.2, output: 0.8 },
+  "gpt-6.2-astra": { input: 10.0, output: 40.0 }
+};
+
+export function estimateCostUsd(promptTokens = 0, completionTokens = 0, model = DEFAULT_MODEL) {
+  const rates = MODEL_PRICING_PER_1M[model] || MODEL_PRICING_PER_1M[DEFAULT_MODEL];
+  const cost = (Number(promptTokens) * rates.input + Number(completionTokens) * rates.output) / 1_000_000;
   return Number(cost.toFixed(6));
 }
 
-export function recordUsage(usagePath, usage, date = new Date()) {
+export function recordUsage(usagePath, usage, model = DEFAULT_MODEL, date = new Date()) {
   const ledger = loadUsageLedger(usagePath);
   const key = getMonthKey(date);
   const prev = ledger.months[key] || {
@@ -44,7 +54,7 @@ export function recordUsage(usagePath, usage, date = new Date()) {
     requests: prev.requests + 1,
     promptTokens: prev.promptTokens + promptTokens,
     completionTokens: prev.completionTokens + completionTokens,
-    estimatedUsd: Number((prev.estimatedUsd + estimateCostUsd(promptTokens, completionTokens)).toFixed(6)),
+    estimatedUsd: Number((prev.estimatedUsd + estimateCostUsd(promptTokens, completionTokens, model)).toFixed(6)),
     updatedAt: date.toISOString()
   };
 
@@ -100,7 +110,8 @@ export async function enrichDiffsWithAi(options = {}) {
   const diffsDir = path.join(rootDir, "data", "diffs");
   const usagePath = options.usagePath || DEFAULT_USAGE_PATH;
   const apiKey = options.apiKey !== undefined ? options.apiKey : process.env.OPENAI_API_KEY;
-  const model = options.model || process.env.OPENAI_MODEL || "gpt-4.1-mini";
+  const model = options.model || process.env.OPENAI_MODEL || DEFAULT_MODEL;
+  const force = Boolean(options.force);
   const monthlyBudgetUsd = Number(
     options.monthlyBudgetUsd !== undefined ? options.monthlyBudgetUsd : process.env.OPENAI_MONTHLY_BUDGET_USD || 50
   );
@@ -130,7 +141,7 @@ export async function enrichDiffsWithAi(options = {}) {
 
     const fullPath = path.join(diffsDir, file);
     const diff = JSON.parse(fs.readFileSync(fullPath, "utf8"));
-    if ((diff.breakingCount || 0) <= 0 || diff.aiAnalysis) {
+    if ((diff.breakingCount || 0) <= 0 || (diff.aiAnalysis && !force)) {
       continue;
     }
 
@@ -141,32 +152,36 @@ export async function enrichDiffsWithAi(options = {}) {
       break;
     }
 
+    const reqBody = {
+      model,
+      max_completion_tokens: 1500,
+      response_format: { type: "json_object" },
+      messages: [
+        {
+          role: "system",
+          content:
+            "You analyze OpenAPI breaking changes for API consumers. Return strict JSON with keys: " +
+            "riskLevel ('HIGH'|'MEDIUM'|'LOW'), summaryEn (1-2 concise sentences), summaryJa (1-2 concise Japanese sentences), " +
+            "impactedUseCases (array of <=3 short strings), migrationSteps (array of <=3 actionable steps), " +
+            "codeExample (plain text <=12 lines showing before/after TS/JS or curl adjustment)."
+        },
+        {
+          role: "user",
+          content: buildDiffPromptPayload(diff)
+        }
+      ]
+    };
+    if (!/^gpt-[56]/i.test(model)) {
+      reqBody.temperature = 0.2;
+    }
+
     const res = await fetchImpl("https://api.openai.com/v1/chat/completions", {
       method: "POST",
       headers: {
         Authorization: `Bearer ${String(apiKey).trim()}`,
         "Content-Type": "application/json"
       },
-      body: JSON.stringify({
-        model,
-        temperature: 0.2,
-        max_tokens: 700,
-        response_format: { type: "json_object" },
-        messages: [
-          {
-            role: "system",
-            content:
-              "You analyze OpenAPI breaking changes for API consumers. Return strict JSON with keys: " +
-              "riskLevel ('HIGH'|'MEDIUM'|'LOW'), summaryEn (1-2 concise sentences), summaryJa (1-2 concise Japanese sentences), " +
-              "impactedUseCases (array of <=3 short strings), migrationSteps (array of <=3 actionable steps), " +
-              "codeExample (plain text <=12 lines showing before/after TS/JS or curl adjustment)."
-          },
-          {
-            role: "user",
-            content: buildDiffPromptPayload(diff)
-          }
-        ]
-      })
+      body: JSON.stringify(reqBody)
     });
 
     if (!res.ok) {
@@ -184,7 +199,7 @@ export async function enrichDiffsWithAi(options = {}) {
     diff.aiAnalysis = normalizeAnalysis(parsed, model, new Date().toISOString());
     fs.writeFileSync(fullPath, JSON.stringify(diff, null, 2) + "\n", "utf8");
 
-    recordUsage(usagePath, payload.usage);
+    recordUsage(usagePath, payload.usage, model);
     enrichedCount += 1;
     updatedFiles.push(file);
   }
@@ -242,7 +257,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
       process.exit(1);
     });
   } else {
-    enrichDiffsWithAi().then(
+    const force = process.argv.includes("--force");
+    enrichDiffsWithAi({ force }).then(
       (out) => console.log(JSON.stringify(out, null, 2)),
       (err) => {
         console.error(err.message);

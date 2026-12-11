@@ -202,8 +202,10 @@ describe("OpenAPI Diff & Static Site Generator", () => {
       );
 
       let callCount = 0;
-      const mockFetch = async () => {
+      let capturedRequestBody = null;
+      const mockFetch = async (_url, init) => {
         callCount += 1;
+        capturedRequestBody = JSON.parse(init.body);
         return {
           ok: true,
           async json() {
@@ -237,15 +239,19 @@ describe("OpenAPI Diff & Static Site Generator", () => {
       });
       assert.equal(res1.enrichedCount, 1);
       assert.equal(callCount, 1);
+      assert.equal(capturedRequestBody.model, "gpt-6.2-sol");
+      assert.equal(capturedRequestBody.max_completion_tokens, 1500);
+      assert.equal(capturedRequestBody.temperature, undefined);
 
       const savedDiff = JSON.parse(fs.readFileSync(diffPath, "utf8"));
       assert.equal(savedDiff.aiAnalysis.riskLevel, "HIGH");
+      assert.equal(savedDiff.aiAnalysis.model, "gpt-6.2-sol");
       assert.match(savedDiff.aiAnalysis.summaryEn, /legacy query parameter/);
 
       const ledger = loadUsageLedger(usagePath);
       const monthKey = new Date().toISOString().slice(0, 7);
       assert.equal(ledger.months[monthKey].requests, 1);
-      assert.ok(ledger.months[monthKey].estimatedUsd > 0);
+      assert.equal(ledger.months[monthKey].estimatedUsd, 0.003);
 
       // Verify monthly budget cap blocks further calls once reached
       const secondDiffPath = path.join(tmp, "data", "diffs", "2026-12-11_demo_55667788.json");

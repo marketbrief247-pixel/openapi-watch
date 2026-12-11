@@ -337,5 +337,23 @@
       "location": "GET /organizations/{organization_id}/accounts (query:include_descendants)",
       "detail": "Optional parameter 'include_descendants' (query) added."
     }
-  ]
+  ],
+  "aiAnalysis": {
+    "model": "gpt-6.2-sol",
+    "analyzedAt": "2026-12-11T05:57:49.962Z",
+    "riskLevel": "MEDIUM",
+    "summaryEn": "Both Workers settings PATCH endpoints—standard scripts and dispatch namespace scripts—removed `settings.observability.agents` from the request schema without a version bump. Clients that send this field may encounter validation failures or have the field ignored.",
+    "summaryJa": "通常の Workers スクリプトとディスパッチ名前空間内のスクリプトの設定を更新する PATCH API で、バージョン番号が変わらないままリクエストスキーマから `settings.observability.agents` が削除されました。この項目を送信するクライアントでは、検証エラーが発生するか、項目が無視される可能性があります。",
+    "impactedUseCases": [
+      "Updating standard Worker observability settings",
+      "Updating dispatch namespace Worker observability settings",
+      "Validating PATCH payloads against updated SDK types or schemas"
+    ],
+    "migrationSteps": [
+      "Remove `settings.observability.agents` from both PATCH payload builders while preserving other settings.",
+      "Refresh generated types and test both PATCH flows to confirm that remaining settings still apply.",
+      "If you rely on agent observability, verify a supported replacement before rollout; AI Search's `search_for_agents` is unrelated."
+    ],
+    "codeExample": "// Before (either Workers settings PATCH endpoint)\nawait patchSettings({ settings: { observability: { enabled: true, agents: agentConfig } } });\n// After: keep supported settings and omit agents\nawait patchSettings({ settings: { observability: { enabled: true } } });"
+  }
 }

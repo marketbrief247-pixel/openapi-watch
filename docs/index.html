@@ -73,7 +73,7 @@
       <div class="kpi"><div class="label">Monitored APIs</div><div class="val">22</div></div>
       <div class="kpi"><div class="label">Endpoints Tracked</div><div class="val">11,314</div></div>
       <div class="kpi"><div class="label">Breaking Catches</div><div class="val">19</div></div>
-      <div class="kpi"><div class="label">Last Updated</div><div class="val" style="font-size:1rem;">2026-12-11 05:39 UTC</div></div>
+      <div class="kpi"><div class="label">Last Updated</div><div class="val" style="font-size:1rem;">2026-12-11 05:58 UTC</div></div>
     </section>
 
     <section class="cta">
@@ -157,7 +157,15 @@
     <time>2026-12-10T21:00:03.540Z</time>
   </header>
   <p class="counts">Spec version: <code>1001.0.0-SNAPSHOT-4559e3c2efd15c7d59864d4e2927a798d37809dc → 1001.0.0-SNAPSHOT-851d4e59a0fc30bcc1981527cc7e310d79ba5c65</code> · Breaking: <strong>1</strong> · Non-breaking: <strong>1</strong></p>
-  
+  <div class="ai-brief">
+  <div class="ai-brief-head"><span class="badge badge-risk-medium">AI RISK: MEDIUM</span> <span class="ai-summary">The project creation API no longer lists the Jira Service Management Operations template as an allowed value. Clients that send this key may fail to create projects; clients using other supported keys are unaffected by this change.</span></div>
+  <ol class="ai-steps"><li>Find hard-coded references to the removed key and remove it from template selectors.</li><li>Choose a supported template compatible with your project type and verify that it meets your workflow requirements.</li><li>Update the request payload and test project creation on a non-production Jira site.</li></ol>
+  <details class="ai-details"><summary>Migration snippet &amp; Japanese summary</summary><p class="ai-ja">プロジェクト作成 API の許可値から Jira Service Management の Operations テンプレートが削除されました。このキーを送信するクライアントでは作成に失敗する可能性がありますが、他のサポート対象キーには影響しません。</p><pre><code>// Before: POST /rest/api/3/project request body
+const before = { ...project, projectTemplateKey:
+  &#39;com.atlassian.servicedesk:simplified-it-service-management-operations&#39; };
+// After: use a supported key verified for this site and project type
+const after = { ...project, projectTemplateKey: verifiedTemplateKey };</code></pre></details>
+</div>
   <ul><li><span class="badge badge-break">BREAKING</span> <code>POST /rest/api/3/project requestBody.projectTemplateKey</code> — Enum value(s) removed: com.atlassian.servicedesk:simplified-it-service-management-operations.</li>
 <li><span class="badge badge-info">NON_BREAKING</span> <code>POST /rest/api/3/agents/sessions/search</code> — New endpoint operation &#39;POST /rest/api/3/agents/sessions/search&#39; added.</li></ul>
   
@@ -179,7 +187,16 @@
     <time>2026-12-10T21:00:03.540Z</time>
   </header>
   <p class="counts">Spec version: <code>4.0.0 → 4.0.0</code> · Breaking: <strong>7</strong> · Non-breaking: <strong>16</strong></p>
-  
+  <div class="ai-brief">
+  <div class="ai-brief-head"><span class="badge badge-risk-high">AI RISK: HIGH</span> <span class="ai-summary">Despite the unchanged version, the request schema for creating AI Gateway provider configurations removed seven fields, affecting clients that send provider, rate-limit, or credential settings. The diff does not establish replacement request fields or whether the server still accepts legacy payloads.</span></div>
+  <ol class="ai-steps"><li>Find provider-config creation calls and generated SDK types that rely on the seven removed fields.</li><li>Confirm the current request schema and supported setup workflow in Cloudflare&#39;s documentation. Do not assume the new response fields aws_role and secret_name are accepted as inputs.</li><li>Update request builders and regenerate affected SDKs if applicable. Test provider creation, authentication, and rate-limit behavior before rollout.</li></ol>
+  <details class="ai-details"><summary>Migration snippet &amp; Japanese summary</summary><p class="ai-ja">バージョン番号は変わっていませんが、AI Gateway のプロバイダー設定を作成するリクエストスキーマから7項目が削除され、プロバイダーの指定、レート制限、認証情報を送信するクライアントに影響します。この差分だけでは、代替のリクエスト項目や、サーバーが従来のペイロードを引き続き受け付けるかどうかは確認できません。</p><pre><code>// Before: send the legacy request body.
+await post(providerConfigsUrl, legacyBody);
+// After: build and validate against the current request schema.
+const body = buildProviderConfigRequest(desiredConfig);
+assertMatchesCurrentSchema(body);
+await post(providerConfigsUrl, body);</code></pre></details>
+</div>
   <ul><li><span class="badge badge-break">BREAKING</span> <code>POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs requestBody.alias</code> — Property &#39;alias&#39; was removed from request schema.</li>
 <li><span class="badge badge-break">BREAKING</span> <code>POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs requestBody.default_config</code> — Property &#39;default_config&#39; was removed from request schema.</li>
 <li><span class="badge badge-break">BREAKING</span> <code>POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs requestBody.provider_slug</code> — Property &#39;provider_slug&#39; was removed from request schema.</li>
@@ -239,7 +256,14 @@
     <time>2026-12-09T21:00:03.610Z</time>
   </header>
   <p class="counts">Spec version: <code>4.0.0 → 4.0.0</code> · Breaking: <strong>2</strong> · Non-breaking: <strong>25</strong></p>
-  
+  <div class="ai-brief">
+  <div class="ai-brief-head"><span class="badge badge-risk-medium">AI RISK: MEDIUM</span> <span class="ai-summary">Both Workers settings PATCH endpoints—standard scripts and dispatch namespace scripts—removed `settings.observability.agents` from the request schema without a version bump. Clients that send this field may encounter validation failures or have the field ignored.</span></div>
+  <ol class="ai-steps"><li>Remove `settings.observability.agents` from both PATCH payload builders while preserving other settings.</li><li>Refresh generated types and test both PATCH flows to confirm that remaining settings still apply.</li><li>If you rely on agent observability, verify a supported replacement before rollout; AI Search&#39;s `search_for_agents` is unrelated.</li></ol>
+  <details class="ai-details"><summary>Migration snippet &amp; Japanese summary</summary><p class="ai-ja">通常の Workers スクリプトとディスパッチ名前空間内のスクリプトの設定を更新する PATCH API で、バージョン番号が変わらないままリクエストスキーマから `settings.observability.agents` が削除されました。この項目を送信するクライアントでは、検証エラーが発生するか、項目が無視される可能性があります。</p><pre><code>// Before (either Workers settings PATCH endpoint)
+await patchSettings({ settings: { observability: { enabled: true, agents: agentConfig } } });
+// After: keep supported settings and omit agents
+await patchSettings({ settings: { observability: { enabled: true } } });</code></pre></details>
+</div>
   <ul><li><span class="badge badge-break">BREAKING</span> <code>PATCH /accounts/{account_id}/workers/dispatch/namespaces/{dispatch_namespace}/scripts/{script_name}/settings requestBody.settings.observability.agents</code> — Property &#39;agents&#39; was removed from request schema.</li>
 <li><span class="badge badge-break">BREAKING</span> <code>PATCH /accounts/{account_id}/workers/scripts/{script_name}/settings requestBody.settings.observability.agents</code> — Property &#39;agents&#39; was removed from request schema.</li>
 <li><span class="badge badge-info">NON_BREAKING</span> <code>POST /accounts/{account_id}/ai-gateway/gateways response:200.result.secret_name_format</code> — Optional/new response property &#39;secret_name_format&#39; added.</li>
@@ -291,7 +315,14 @@
     <time>2026-12-08T21:00:03.489Z</time>
   </header>
   <p class="counts">Spec version: <code>1001.0.0-SNAPSHOT-46831ff5698f6e11eac9cb4841e4f2b84df2f950 → 1001.0.0-SNAPSHOT-4559e3c2efd15c7d59864d4e2927a798d37809dc</code> · Breaking: <strong>1</strong> · Non-breaking: <strong>0</strong></p>
-  
+  <div class="ai-brief">
+  <div class="ai-brief-head"><span class="badge badge-risk-medium">AI RISK: MEDIUM</span> <span class="ai-summary">GET /rest/api/3/workflow/rule/config no longer documents the draft query parameter. Clients that use it to select draft or published workflow rule configurations can no longer rely on that selection.</span></div>
+  <ol class="ai-steps"><li>Remove draft from requests and regenerate any clients built from the OpenAPI spec.</li><li>Test which rule configurations are returned without draft using a workflow whose draft and published rules differ.</li><li>If explicit draft selection is required, verify whether Jira offers a supported alternative before migrating that use case.</li></ol>
+  <details class="ai-details"><summary>Migration snippet &amp; Japanese summary</summary><p class="ai-ja">GET /rest/api/3/workflow/rule/config の仕様から draft クエリパラメーターが削除されました。下書き版と公開版のルール設定を切り替えていたクライアントは、このパラメーターによる選択に依存できなくなります。</p><pre><code># Before
+curl &quot;$JIRA_BASE_URL/rest/api/3/workflow/rule/config?draft=true&quot;
+# After: verify which configuration is returned
+curl &quot;$JIRA_BASE_URL/rest/api/3/workflow/rule/config&quot;</code></pre></details>
+</div>
   <ul><li><span class="badge badge-break">BREAKING</span> <code>GET /rest/api/3/workflow/rule/config (query:draft)</code> — Parameter &#39;draft&#39; (query) was removed.</li></ul>
   
 </article>
@@ -316,7 +347,18 @@
     <time>2026-12-08T21:00:03.489Z</time>
   </header>
   <p class="counts">Spec version: <code>4.0.0 → 4.0.0</code> · Breaking: <strong>6</strong> · Non-breaking: <strong>1</strong></p>
-  
+  <div class="ai-brief">
+  <div class="ai-brief-head"><span class="badge badge-risk-high">AI RISK: HIGH</span> <span class="ai-summary">Queue update requests (PATCH and PUT) no longer declare delivery_delay, delivery_paused, or message_retention_period in the request schema, despite the unchanged API version. Queue creation (POST) now accepts optional delivery_paused, but this does not replace the ability to pause an existing queue.</span></div>
+  <ol class="ai-steps"><li>Remove the three fields from PATCH and PUT payloads, and regenerate any schema-derived clients.</li><li>Use POST settings.delivery_paused if a new queue should start paused.</li><li>Verify supported alternatives before migrating workflows that change these settings on existing queues.</li></ol>
+  <details class="ai-details"><summary>Migration snippet &amp; Japanese summary</summary><p class="ai-ja">API バージョンは変わっていませんが、キュー更新（PATCH・PUT）のリクエストスキーマから delivery_delay、delivery_paused、message_retention_period が削除されました。キュー作成（POST）では delivery_paused を任意で指定できますが、既存キューの一時停止の代替にはなりません。</p><pre><code>// Before: PATCH or PUT body
+const before = { queue_name: &#39;jobs&#39;, settings: {
+  delivery_delay: 30, delivery_paused: true, message_retention_period: 3600,
+} };
+// After: PATCH or PUT body; no delivery or retention changes requested
+const after = { queue_name: &#39;jobs&#39; };
+// POST only: create a queue that starts paused
+const create = { queue_name: &#39;new-jobs&#39;, settings: { delivery_paused: true } };</code></pre></details>
+</div>
   <ul><li><span class="badge badge-break">BREAKING</span> <code>PATCH /accounts/{account_id}/queues/{queue_id} requestBody.settings.delivery_delay</code> — Property &#39;delivery_delay&#39; was removed from request schema.</li>
 <li><span class="badge badge-break">BREAKING</span> <code>PATCH /accounts/{account_id}/queues/{queue_id} requestBody.settings.delivery_paused</code> — Property &#39;delivery_paused&#39; was removed from request schema.</li>
 <li><span class="badge badge-break">BREAKING</span> <code>PATCH /accounts/{account_id}/queues/{queue_id} requestBody.settings.message_retention_period</code> — Property &#39;message_retention_period&#39; was removed from request schema.</li>
@@ -345,7 +387,16 @@
     <time>2026-12-07T21:00:03.426Z</time>
   </header>
   <p class="counts">Spec version: <code>4.0.0 → 4.0.0</code> · Breaking: <strong>2</strong> · Non-breaking: <strong>16</strong></p>
-  
+  <div class="ai-brief">
+  <div class="ai-brief-head"><span class="badge badge-risk-medium">AI RISK: MEDIUM</span> <span class="ai-summary">Both Access user revocation routes removed the `devices` query parameter without a version bump. Callers that rely on device-specific behavior should verify the scope of revocation before omitting it.</span></div>
+  <ol class="ai-steps"><li>Find calls to either `revoke_user` route that send `devices`, including calls through SDK wrappers.</li><li>Verify the documented revocation scope without `devices`; if device-specific behavior is required, confirm a supported alternative before migrating.</li><li>Once the scope is confirmed, remove `devices` from the query and regression-test the affected calls.</li></ol>
+  <details class="ai-details"><summary>Migration snippet &amp; Japanese summary</summary><p class="ai-ja">バージョン番号が据え置かれたまま、Access のユーザー失効用エンドポイント2つからクエリパラメーター `devices` が削除されました。デバイス単位の制御に依存している場合は、このパラメーターを省く前に失効の対象範囲を確認してください。</p><pre><code>const path = `/accounts/${accountId}/access/organizations/revoke_user`;
+const options = { method: &#39;POST&#39;, headers, body: JSON.stringify(payload) };
+// Before
+await fetch(`${baseUrl}${path}?devices=${encodeURIComponent(devices)}`, options);
+// After: only once the revocation scope is verified
+await fetch(`${baseUrl}${path}`, options);</code></pre></details>
+</div>
   <ul><li><span class="badge badge-break">BREAKING</span> <code>POST /accounts/{account_id}/access/organizations/revoke_user (query:devices)</code> — Parameter &#39;devices&#39; (query) was removed.</li>
 <li><span class="badge badge-break">BREAKING</span> <code>POST /{account_or_zone}/{account_or_zone_id}/access/organizations/revoke_user (query:devices)</code> — Parameter &#39;devices&#39; (query) was removed.</li>
 <li><span class="badge badge-info">NON_BREAKING</span> <code>POST /accounts/{account_id}/ai/v1/chat/completions</code> — New endpoint operation &#39;POST /accounts/{account_id}/ai/v1/chat/completions&#39; added.</li>

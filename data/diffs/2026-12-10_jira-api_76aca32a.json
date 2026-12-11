@@ -37,5 +37,22 @@
       "location": "POST /rest/api/3/project requestBody.projectTemplateKey",
       "detail": "Enum value(s) removed: com.atlassian.servicedesk:simplified-it-service-management-operations."
     }
-  ]
+  ],
+  "aiAnalysis": {
+    "model": "gpt-6.2-sol",
+    "analyzedAt": "2026-12-11T05:57:37.474Z",
+    "riskLevel": "MEDIUM",
+    "summaryEn": "The project creation API no longer lists the Jira Service Management Operations template as an allowed value. Clients that send this key may fail to create projects; clients using other supported keys are unaffected by this change.",
+    "summaryJa": "プロジェクト作成 API の許可値から Jira Service Management の Operations テンプレートが削除されました。このキーを送信するクライアントでは作成に失敗する可能性がありますが、他のサポート対象キーには影響しません。",
+    "impactedUseCases": [
+      "Automated provisioning of Jira Service Management Operations projects",
+      "Project creation forms that offer the removed template"
+    ],
+    "migrationSteps": [
+      "Find hard-coded references to the removed key and remove it from template selectors.",
+      "Choose a supported template compatible with your project type and verify that it meets your workflow requirements.",
+      "Update the request payload and test project creation on a non-production Jira site."
+    ],
+    "codeExample": "// Before: POST /rest/api/3/project request body\nconst before = { ...project, projectTemplateKey:\n  'com.atlassian.servicedesk:simplified-it-service-management-operations' };\n// After: use a supported key verified for this site and project type\nconst after = { ...project, projectTemplateKey: verifiedTemplateKey };"
+  }
 }

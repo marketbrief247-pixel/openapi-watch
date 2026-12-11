@@ -24,5 +24,22 @@
       "location": "GET /rest/api/3/workflow/rule/config (query:draft)",
       "detail": "Parameter 'draft' (query) was removed."
     }
-  ]
+  ],
+  "aiAnalysis": {
+    "model": "gpt-6.2-sol",
+    "analyzedAt": "2026-12-11T05:57:54.561Z",
+    "riskLevel": "MEDIUM",
+    "summaryEn": "GET /rest/api/3/workflow/rule/config no longer documents the draft query parameter. Clients that use it to select draft or published workflow rule configurations can no longer rely on that selection.",
+    "summaryJa": "GET /rest/api/3/workflow/rule/config の仕様から draft クエリパラメーターが削除されました。下書き版と公開版のルール設定を切り替えていたクライアントは、このパラメーターによる選択に依存できなくなります。",
+    "impactedUseCases": [
+      "Reading draft workflow rule configurations",
+      "Comparing draft and published workflow rule configurations"
+    ],
+    "migrationSteps": [
+      "Remove draft from requests and regenerate any clients built from the OpenAPI spec.",
+      "Test which rule configurations are returned without draft using a workflow whose draft and published rules differ.",
+      "If explicit draft selection is required, verify whether Jira offers a supported alternative before migrating that use case."
+    ],
+    "codeExample": "# Before\ncurl \"$JIRA_BASE_URL/rest/api/3/workflow/rule/config?draft=true\"\n# After: verify which configuration is returned\ncurl \"$JIRA_BASE_URL/rest/api/3/workflow/rule/config\""
+  }
 }

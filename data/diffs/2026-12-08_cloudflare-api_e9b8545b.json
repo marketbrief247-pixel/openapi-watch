@@ -97,5 +97,23 @@
       "location": "PUT /accounts/{account_id}/queues/{queue_id} requestBody.settings.message_retention_period",
       "detail": "Property 'message_retention_period' was removed from request schema."
     }
-  ]
+  ],
+  "aiAnalysis": {
+    "model": "gpt-6.2-sol",
+    "analyzedAt": "2026-12-11T05:58:00.222Z",
+    "riskLevel": "HIGH",
+    "summaryEn": "Queue update requests (PATCH and PUT) no longer declare delivery_delay, delivery_paused, or message_retention_period in the request schema, despite the unchanged API version. Queue creation (POST) now accepts optional delivery_paused, but this does not replace the ability to pause an existing queue.",
+    "summaryJa": "API バージョンは変わっていませんが、キュー更新（PATCH・PUT）のリクエストスキーマから delivery_delay、delivery_paused、message_retention_period が削除されました。キュー作成（POST）では delivery_paused を任意で指定できますが、既存キューの一時停止の代替にはなりません。",
+    "impactedUseCases": [
+      "Changing delivery delays on existing queues",
+      "Pausing or resuming delivery on existing queues",
+      "Changing retention periods on existing queues"
+    ],
+    "migrationSteps": [
+      "Remove the three fields from PATCH and PUT payloads, and regenerate any schema-derived clients.",
+      "Use POST settings.delivery_paused if a new queue should start paused.",
+      "Verify supported alternatives before migrating workflows that change these settings on existing queues."
+    ],
+    "codeExample": "// Before: PATCH or PUT body\nconst before = { queue_name: 'jobs', settings: {\n  delivery_delay: 30, delivery_paused: true, message_retention_period: 3600,\n} };\n// After: PATCH or PUT body; no delivery or retention changes requested\nconst after = { queue_name: 'jobs' };\n// POST only: create a queue that starts paused\nconst create = { queue_name: 'new-jobs', settings: { delivery_paused: true } };"
+  }
 }
