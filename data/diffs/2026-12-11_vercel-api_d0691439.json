@@ -1,0 +1,28 @@
+{
+  "targetId": "vercel-api",
+  "targetName": "Vercel REST API",
+  "category": "Cloud & Hosting",
+  "docsUrl": "https://vercel.com/docs/rest-api",
+  "detectedAt": "2026-12-11T21:00:03.081Z",
+  "prevVersion": "0.0.1",
+  "nextVersion": "0.0.1",
+  "breakingCount": 0,
+  "nonBreakingCount": 1,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /v1/organizations/{organizationId}/teams (query:billingPlan)",
+      "detail": "Optional parameter 'billingPlan' (query) added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /v1/organizations/{organizationId}/teams (query:billingPlan)",
+      "detail": "Optional parameter 'billingPlan' (query) added."
+    }
+  ]
+}

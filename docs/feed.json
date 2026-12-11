@@ -3,8 +3,43 @@
   "title": "OpenAPI Watch — Silent Breaking-Change Digest",
   "home_page_url": "https://marketbrief247-pixel.github.io/openapi-watch",
   "feed_url": "https://marketbrief247-pixel.github.io/openapi-watch/feed.json",
-  "updated_at": "2026-12-11T05:58:06.366Z",
+  "updated_at": "2026-12-11T21:00:31.692Z",
   "items": [
+    {
+      "id": "vercel-api-2026-12-11T21:00:03.081Z",
+      "title": "Vercel REST API: 0 breaking, 1 non-breaking",
+      "url": "https://vercel.com/docs/rest-api",
+      "date_published": "2026-12-11T21:00:03.081Z",
+      "summary": "0 breaking change(s) detected."
+    },
+    {
+      "id": "pagerduty-api-2026-12-11T21:00:03.081Z",
+      "title": "PagerDuty REST API v2: 0 breaking, 10 non-breaking",
+      "url": "https://developer.pagerduty.com/api-reference/",
+      "date_published": "2026-12-11T21:00:03.081Z",
+      "summary": "0 breaking change(s) detected."
+    },
+    {
+      "id": "github-rest-2026-12-11T21:00:03.081Z",
+      "title": "GitHub REST API: 0 breaking, 2 non-breaking",
+      "url": "https://docs.github.com/en/rest",
+      "date_published": "2026-12-11T21:00:03.081Z",
+      "summary": "0 breaking change(s) detected."
+    },
+    {
+      "id": "discord-api-2026-12-11T21:00:03.081Z",
+      "title": "Discord HTTP API: 1034 breaking, 0 non-breaking",
+      "url": "https://discord.com/developers/docs/intro",
+      "date_published": "2026-12-11T21:00:03.081Z",
+      "summary": "AI Brief (MEDIUM): The diff reports 1,034 breaking changes, but every shown entry lists identical before-and-after types, so the sample does not establish a breaking change. Verify the full schema diff before changing client code. — 1034 breaking change(s) detected."
+    },
+    {
+      "id": "cloudflare-api-2026-12-11T21:00:03.081Z",
+      "title": "Cloudflare API: 1 breaking, 20 non-breaking",
+      "url": "https://developers.cloudflare.com/api/",
+      "date_published": "2026-12-11T21:00:03.081Z",
+      "summary": "AI Brief (HIGH): The OpenAPI spec removes the certificate-specific Gateway CA DELETE operation without a version bump, which can break existing cleanup and rotation clients. The new DELETE route omits the certificate ID from the path; the diff does not establish how it selects certificates or what it deletes. — 1 breaking change(s) detected."
+    },
     {
       "id": "vercel-api-2026-12-10T21:00:03.540Z",
       "title": "Vercel REST API: 0 breaking, 53 non-breaking",

@@ -3,8 +3,43 @@
   <channel>
     <title>OpenAPI Watch — Silent Breaking-Change Digest</title>
     <link>https://marketbrief247-pixel.github.io/openapi-watch</link>
-    <description>Daily automated OpenAPI &amp; Swagger diff monitor tracking 22 major developer and SaaS APIs (11,314 endpoints) for silent breaking changes.</description>
-    <lastBuildDate>Fri, 11 Dec 2026 05:58:06 GMT</lastBuildDate>
+    <description>Daily automated OpenAPI &amp; Swagger diff monitor tracking 22 major developer and SaaS APIs (11,332 endpoints) for silent breaking changes.</description>
+    <lastBuildDate>Fri, 11 Dec 2026 21:00:31 GMT</lastBuildDate>
+    <item>
+      <title>Vercel REST API: 0 breaking, 1 non-breaking change(s)</title>
+      <link>https://vercel.com/docs/rest-api</link>
+      <guid isPermaLink="false">vercel-api-2026-12-11T21:00:03.081Z</guid>
+      <pubDate>Fri, 11 Dec 2026 21:00:03 GMT</pubDate>
+      <description>[NON_BREAKING] GET /v1/organizations/{organizationId}/teams (query:billingPlan): Optional parameter &#39;billingPlan&#39; (query) added.</description>
+    </item>
+    <item>
+      <title>PagerDuty REST API v2: 0 breaking, 10 non-breaking change(s)</title>
+      <link>https://developer.pagerduty.com/api-reference/</link>
+      <guid isPermaLink="false">pagerduty-api-2026-12-11T21:00:03.081Z</guid>
+      <pubDate>Fri, 11 Dec 2026 21:00:03 GMT</pubDate>
+      <description>[NON_BREAKING] POST /incidents/{id}/review response:201.warnings: Optional/new response property &#39;warnings&#39; added. | [NON_BREAKING] PUT /incidents/{id}/review response:200.warnings: Optional/new response property &#39;warnings&#39; added. | [NON_BREAKING] GET /incidents/{id}/review/markers: New endpoint operation &#39;GET /incidents/{id}/review/markers&#39; added. | [NON_BREAKING] POST /incidents/{id}/review/markers response:201.marker.summary: Optional/new response property &#39;summary&#39; added. | [NON_BREAKING] POST /incidents/{id}/review/markers response:201.marker.start_time: Optional/new response property &#39;start_time&#39; added.</description>
+    </item>
+    <item>
+      <title>GitHub REST API: 0 breaking, 2 non-breaking change(s)</title>
+      <link>https://docs.github.com/en/rest</link>
+      <guid isPermaLink="false">github-rest-2026-12-11T21:00:03.081Z</guid>
+      <pubDate>Fri, 11 Dec 2026 21:00:03 GMT</pubDate>
+      <description>[NON_BREAKING] GET /agents/repos/{owner}/{repo}/automations/configuration: New endpoint operation &#39;GET /agents/repos/{owner}/{repo}/automations/configuration&#39; added. | [NON_BREAKING] POST /repos/{owner}/{repo}/transfer requestBody.custom_properties: Optional/new request property &#39;custom_properties&#39; added.</description>
+    </item>
+    <item>
+      <title>Discord HTTP API: 1034 breaking, 0 non-breaking change(s)</title>
+      <link>https://discord.com/developers/docs/intro</link>
+      <guid isPermaLink="false">discord-api-2026-12-11T21:00:03.081Z</guid>
+      <pubDate>Fri, 11 Dec 2026 21:00:03 GMT</pubDate>
+      <description>AI Brief (MEDIUM): The diff reports 1,034 breaking changes, but every shown entry lists identical before-and-after types, so the sample does not establish a breaking change. Verify the full schema diff before changing client code. — [BREAKING] GET /applications/@me response:200.icon: Type changed from &#39;string,null&#39; to &#39;string,null&#39;. | [BREAKING] GET /applications/@me response:200.bot.avatar: Type changed from &#39;string,null&#39; to &#39;string,null&#39;. | [BREAKING] GET /applications/@me response:200.bot.banner: Type changed from &#39;string,null&#39; to &#39;string,null&#39;. | [BREAKING] GET /applications/@me response:200.bot.accent_color: Type changed from &#39;integer,null&#39; to &#39;integer,null&#39;. | [BREAKING] GET /applications/@me response:200.bot.global_name: Type changed from &#39;string,null&#39; to &#39;string,null&#39;.</description>
+    </item>
+    <item>
+      <title>Cloudflare API: 1 breaking, 20 non-breaking change(s)</title>
+      <link>https://developers.cloudflare.com/api/</link>
+      <guid isPermaLink="false">cloudflare-api-2026-12-11T21:00:03.081Z</guid>
+      <pubDate>Fri, 11 Dec 2026 21:00:03 GMT</pubDate>
+      <description>AI Brief (HIGH): The OpenAPI spec removes the certificate-specific Gateway CA DELETE operation without a version bump, which can break existing cleanup and rotation clients. The new DELETE route omits the certificate ID from the path; the diff does not establish how it selects certificates or what it deletes. — [BREAKING] DELETE /accounts/{account_id}/access/gateway_ca/{certificate_id}: Endpoint operation &#39;DELETE /accounts/{account_id}/access/gateway_ca/{certificate_id}&#39; was removed. | [NON_BREAKING] GET /accounts/{account_id}/abuse-reports/{report_id}/appeals/eligibility response:200.result.allowed_types: Optional/new response property &#39;allowed_types&#39; added. | [NON_BREAKING] DELETE /accounts/{account_id}/access/gateway_ca: New endpoint operation &#39;DELETE /accounts/{account_id}/access/gateway_ca&#39; added. | [NON_BREAKING] POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policies/simulate: New endpoint operation &#39;POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policies/simulate&#39; added. | [NON_BREAKING] DELETE /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts: New endpoint operation &#39;DELETE /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts&#39; added.</description>
+    </item>
     <item>
       <title>Vercel REST API: 0 breaking, 53 non-breaking change(s)</title>
       <link>https://vercel.com/docs/rest-api</link>

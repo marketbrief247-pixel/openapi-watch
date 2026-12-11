@@ -1,0 +1,287 @@
+{
+  "targetId": "cloudflare-api",
+  "targetName": "Cloudflare API",
+  "category": "Infrastructure",
+  "docsUrl": "https://developers.cloudflare.com/api/",
+  "detectedAt": "2026-12-11T21:00:03.081Z",
+  "prevVersion": "4.0.0",
+  "nextVersion": "4.0.0",
+  "breakingCount": 1,
+  "nonBreakingCount": 20,
+  "breaking": [
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "DELETE /accounts/{account_id}/access/gateway_ca/{certificate_id}",
+      "detail": "Endpoint operation 'DELETE /accounts/{account_id}/access/gateway_ca/{certificate_id}' was removed."
+    }
+  ],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/abuse-reports/{report_id}/appeals/eligibility response:200.result.allowed_types",
+      "detail": "Optional/new response property 'allowed_types' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/access/gateway_ca",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/access/gateway_ca' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policies/simulate",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policies/simulate' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts/commit",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts/commit' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts/{id}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts/{id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts/{id}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts/{id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts/{id}",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts/{id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/artifacts/namespaces/{namespace}/repos/{name}/shallow-fork",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/artifacts/namespaces/{namespace}/repos/{name}/shallow-fork' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/billable/usage requestBody.FilterBy.Dimensions",
+      "detail": "Optional/new request property 'Dimensions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-isolation/watermarks",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-isolation/watermarks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-isolation/watermarks",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-isolation/watermarks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/browser-isolation/watermarks/{watermarkId}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/browser-isolation/watermarks/{watermarkId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-isolation/watermarks/{watermarkId}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-isolation/watermarks/{watermarkId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/browser-isolation/watermarks/{watermarkId}",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/browser-isolation/watermarks/{watermarkId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/gateway/certificates (query:key_type)",
+      "detail": "Optional parameter 'key_type' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/gateway/certificates (query:key_type_ne)",
+      "detail": "Optional parameter 'key_type_ne' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /versions/calendar",
+      "detail": "New endpoint operation 'GET /versions/calendar' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "DELETE /accounts/{account_id}/access/gateway_ca/{certificate_id}",
+      "detail": "Endpoint operation 'DELETE /accounts/{account_id}/access/gateway_ca/{certificate_id}' was removed."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/abuse-reports/{report_id}/appeals/eligibility response:200.result.allowed_types",
+      "detail": "Optional/new response property 'allowed_types' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/access/gateway_ca",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/access/gateway_ca' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policies/simulate",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policies/simulate' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts/commit",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts/commit' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts/{id}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts/{id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts/{id}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts/{id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts/{id}",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/policy_drafts/{id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/artifacts/namespaces/{namespace}/repos/{name}/shallow-fork",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/artifacts/namespaces/{namespace}/repos/{name}/shallow-fork' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/billable/usage requestBody.FilterBy.Dimensions",
+      "detail": "Optional/new request property 'Dimensions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-isolation/watermarks",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-isolation/watermarks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-isolation/watermarks",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-isolation/watermarks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/browser-isolation/watermarks/{watermarkId}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/browser-isolation/watermarks/{watermarkId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-isolation/watermarks/{watermarkId}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-isolation/watermarks/{watermarkId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/browser-isolation/watermarks/{watermarkId}",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/browser-isolation/watermarks/{watermarkId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/gateway/certificates (query:key_type)",
+      "detail": "Optional parameter 'key_type' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/gateway/certificates (query:key_type_ne)",
+      "detail": "Optional parameter 'key_type_ne' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /versions/calendar",
+      "detail": "New endpoint operation 'GET /versions/calendar' added."
+    }
+  ],
+  "aiAnalysis": {
+    "model": "gpt-6.2-sol",
+    "analyzedAt": "2026-12-11T21:00:31.586Z",
+    "riskLevel": "HIGH",
+    "summaryEn": "The OpenAPI spec removes the certificate-specific Gateway CA DELETE operation without a version bump, which can break existing cleanup and rotation clients. The new DELETE route omits the certificate ID from the path; the diff does not establish how it selects certificates or what it deletes.",
+    "summaryJa": "バージョン番号は据え置きですが、証明書を指定する Gateway CA の DELETE 操作が OpenAPI 仕様から削除され、既存の削除やローテーション処理に影響する可能性があります。新しい DELETE のパスには証明書 ID がなく、対象の指定方法や削除範囲は差分だけでは判断できません。",
+    "impactedUseCases": [
+      "Deleting a specific Gateway CA certificate",
+      "Automated certificate rotation and cleanup",
+      "Clients generated from the OpenAPI spec"
+    ],
+    "migrationSteps": [
+      "Find callers of the removed route, including generated SDK methods.",
+      "Check the new operation's documentation for certificate selection and deletion scope before switching.",
+      "Update or regenerate clients and verify that only the intended certificates are deleted in a test account."
+    ],
+    "codeExample": "// Before: certificate ID in the path\nconst oldUrl = `${base}/accounts/${accountId}/access/gateway_ca/${certificateId}`;\n// After: new route; do not send DELETE until its scope is verified.\nconst newUrl = `${base}/accounts/${accountId}/access/gateway_ca`;\n// Supply any documented certificate selector before sending the request."
+  }
+}

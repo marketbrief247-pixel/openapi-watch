@@ -1,0 +1,40 @@
+{
+  "targetId": "github-rest",
+  "targetName": "GitHub REST API",
+  "category": "Developer Tools",
+  "docsUrl": "https://docs.github.com/en/rest",
+  "detectedAt": "2026-12-11T21:00:03.081Z",
+  "prevVersion": "1.1.4",
+  "nextVersion": "1.1.4",
+  "breakingCount": 0,
+  "nonBreakingCount": 2,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /agents/repos/{owner}/{repo}/automations/configuration",
+      "detail": "New endpoint operation 'GET /agents/repos/{owner}/{repo}/automations/configuration' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /repos/{owner}/{repo}/transfer requestBody.custom_properties",
+      "detail": "Optional/new request property 'custom_properties' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /agents/repos/{owner}/{repo}/automations/configuration",
+      "detail": "New endpoint operation 'GET /agents/repos/{owner}/{repo}/automations/configuration' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /repos/{owner}/{repo}/transfer requestBody.custom_properties",
+      "detail": "Optional/new request property 'custom_properties' added."
+    }
+  ]
+}

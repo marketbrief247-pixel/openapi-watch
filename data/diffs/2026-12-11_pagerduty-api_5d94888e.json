@@ -1,0 +1,136 @@
+{
+  "targetId": "pagerduty-api",
+  "targetName": "PagerDuty REST API v2",
+  "category": "Incident Ops",
+  "docsUrl": "https://developer.pagerduty.com/api-reference/",
+  "detectedAt": "2026-12-11T21:00:03.081Z",
+  "prevVersion": "2.0.0",
+  "nextVersion": "2.0.0",
+  "breakingCount": 0,
+  "nonBreakingCount": 10,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /incidents/{id}/review response:201.warnings",
+      "detail": "Optional/new response property 'warnings' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /incidents/{id}/review response:200.warnings",
+      "detail": "Optional/new response property 'warnings' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /incidents/{id}/review/markers",
+      "detail": "New endpoint operation 'GET /incidents/{id}/review/markers' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /incidents/{id}/review/markers response:201.marker.summary",
+      "detail": "Optional/new response property 'summary' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /incidents/{id}/review/markers response:201.marker.start_time",
+      "detail": "Optional/new response property 'start_time' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /incidents/{id}/review/markers response:201.marker.end_time",
+      "detail": "Optional/new response property 'end_time' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /incidents/{id}/review/markers response:201.marker.ai_generated",
+      "detail": "Optional/new response property 'ai_generated' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /incidents/{id}/review/markers response:201.marker.attachments",
+      "detail": "Optional/new response property 'attachments' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /incidents/{id}/review/markers response:201.marker.updated_at",
+      "detail": "Optional/new response property 'updated_at' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /incidents/{id}/review/markers/{marker_id}",
+      "detail": "New endpoint operation 'GET /incidents/{id}/review/markers/{marker_id}' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /incidents/{id}/review response:201.warnings",
+      "detail": "Optional/new response property 'warnings' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /incidents/{id}/review response:200.warnings",
+      "detail": "Optional/new response property 'warnings' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /incidents/{id}/review/markers",
+      "detail": "New endpoint operation 'GET /incidents/{id}/review/markers' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /incidents/{id}/review/markers response:201.marker.summary",
+      "detail": "Optional/new response property 'summary' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /incidents/{id}/review/markers response:201.marker.start_time",
+      "detail": "Optional/new response property 'start_time' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /incidents/{id}/review/markers response:201.marker.end_time",
+      "detail": "Optional/new response property 'end_time' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /incidents/{id}/review/markers response:201.marker.ai_generated",
+      "detail": "Optional/new response property 'ai_generated' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /incidents/{id}/review/markers response:201.marker.attachments",
+      "detail": "Optional/new response property 'attachments' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /incidents/{id}/review/markers response:201.marker.updated_at",
+      "detail": "Optional/new response property 'updated_at' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /incidents/{id}/review/markers/{marker_id}",
+      "detail": "New endpoint operation 'GET /incidents/{id}/review/markers/{marker_id}' added."
+    }
+  ]
+}
