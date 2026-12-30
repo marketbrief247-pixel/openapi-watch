@@ -287,9 +287,26 @@ describe("OpenAPI Diff & Static Site Generator", () => {
         }),
         "utf8"
       );
+      fs.writeFileSync(
+        path.join(tmp, "data", "diffs", "2026-12-05_rawdemo_efgh5678.json"),
+        JSON.stringify({
+          targetId: "rawdemo",
+          targetName: "Raw Hash API",
+          docsUrl: "https://example.com/raw",
+          detectedAt: "2026-12-05T12:00:00Z",
+          prevVersion: "raw",
+          nextVersion: "raw",
+          breakingCount: 0,
+          nonBreakingCount: 0,
+          breaking: [],
+          nonBreaking: [],
+          changes: [{ severity: "INFO", kind: "RAW_CONTENT_CHANGED", location: "https://example.com/openapi.yml", detail: "Non-JSON spec content hash changed." }]
+        }),
+        "utf8"
+      );
 
       const out = buildSite({ rootDir: tmp });
-      assert.equal(out.diffCount, 1);
+      assert.equal(out.diffCount, 2);
       assert.ok(fs.existsSync(path.join(tmp, "site", "index.html")));
       assert.ok(fs.existsSync(path.join(tmp, "site", "rss.xml")));
       assert.ok(fs.existsSync(path.join(tmp, "site", "feed.json")));
@@ -299,10 +316,13 @@ describe("OpenAPI Diff & Static Site Generator", () => {
       const feed = JSON.parse(fs.readFileSync(path.join(tmp, "site", "feed.json"), "utf8"));
       assert.match(html, /Demo API/);
       assert.match(html, /DELETE \/v1\/old/);
+      assert.match(html, /Non-JSON spec content hash changed\./);
       assert.match(html, /https:\/\/buy\.polar\.sh\/polar_cl_EFBV7sfR2NgpfTnptbOss4zg38AHsuC1gslO01A4GO8/);
       assert.match(rss, /<link>https:\/\/marketbrief247-pixel\.github\.io\/openapi-watch\/#diff-demo-0<\/link>/);
+      assert.match(rss, /Non-JSON spec content hash changed\./);
       assert.equal(feed.items[0].url, "https://marketbrief247-pixel.github.io/openapi-watch/#diff-demo-0");
       assert.equal(feed.items[0].external_url, "https://example.com");
+      assert.equal(feed.items[1].summary, "1 spec update(s): Non-JSON spec content hash changed.");
     } finally {
       fs.rmSync(tmp, { recursive: true, force: true });
     }

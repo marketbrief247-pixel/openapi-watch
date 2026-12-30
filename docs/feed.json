@@ -3,7 +3,7 @@
   "title": "OpenAPI Watch — Silent Breaking-Change Digest",
   "home_page_url": "https://marketbrief247-pixel.github.io/openapi-watch",
   "feed_url": "https://marketbrief247-pixel.github.io/openapi-watch/feed.json",
-  "updated_at": "2026-12-30T21:00:20.339Z",
+  "updated_at": "2026-12-30T23:02:11.008Z",
   "items": [
     {
       "id": "openai-api-2026-12-30T21:00:02.624Z",
@@ -11,7 +11,7 @@
       "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-0",
       "external_url": "https://platform.openai.com/docs/api-reference",
       "date_published": "2026-12-30T21:00:02.624Z",
-      "summary": "0 breaking change(s) detected."
+      "summary": "1 spec update(s): Non-JSON spec content hash changed."
     },
     {
       "id": "jira-api-2026-12-29T21:00:02.764Z",
@@ -59,7 +59,7 @@
       "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-6",
       "external_url": "https://platform.openai.com/docs/api-reference",
       "date_published": "2026-12-24T21:00:02.104Z",
-      "summary": "0 breaking change(s) detected."
+      "summary": "1 spec update(s): Non-JSON spec content hash changed."
     },
     {
       "id": "vercel-api-2026-12-23T21:00:02.066Z",
@@ -75,7 +75,7 @@
       "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-8",
       "external_url": "https://platform.openai.com/docs/api-reference",
       "date_published": "2026-12-23T21:00:02.066Z",
-      "summary": "0 breaking change(s) detected."
+      "summary": "1 spec update(s): Non-JSON spec content hash changed."
     },
     {
       "id": "vercel-api-2026-12-22T21:00:02.247Z",
@@ -107,7 +107,7 @@
       "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-12",
       "external_url": "https://platform.openai.com/docs/api-reference",
       "date_published": "2026-12-22T21:00:02.247Z",
-      "summary": "0 breaking change(s) detected."
+      "summary": "1 spec update(s): Non-JSON spec content hash changed."
     },
     {
       "id": "discord-api-2026-12-22T21:00:02.247Z",
@@ -139,7 +139,7 @@
       "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-16",
       "external_url": "https://platform.openai.com/docs/api-reference",
       "date_published": "2026-12-21T21:00:02.941Z",
-      "summary": "0 breaking change(s) detected."
+      "summary": "1 spec update(s): Non-JSON spec content hash changed."
     },
     {
       "id": "jira-api-2026-12-21T21:00:02.941Z",
@@ -171,7 +171,7 @@
       "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-20",
       "external_url": "https://platform.openai.com/docs/api-reference",
       "date_published": "2026-12-19T21:00:02.901Z",
-      "summary": "0 breaking change(s) detected."
+      "summary": "1 spec update(s): Non-JSON spec content hash changed."
     },
     {
       "id": "cloudflare-api-2026-12-19T21:00:02.901Z",
@@ -195,7 +195,7 @@
       "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-23",
       "external_url": "https://platform.openai.com/docs/api-reference",
       "date_published": "2026-12-18T21:00:03.451Z",
-      "summary": "0 breaking change(s) detected."
+      "summary": "1 spec update(s): Non-JSON spec content hash changed."
     },
     {
       "id": "grafana-api-2026-12-18T21:00:03.451Z",
@@ -235,7 +235,7 @@
       "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-28",
       "external_url": "https://platform.openai.com/docs/api-reference",
       "date_published": "2026-12-17T21:00:02.860Z",
-      "summary": "0 breaking change(s) detected."
+      "summary": "1 spec update(s): Non-JSON spec content hash changed."
     },
     {
       "id": "github-rest-2026-12-17T21:00:02.860Z",
@@ -275,7 +275,7 @@
       "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-33",
       "external_url": "https://platform.openai.com/docs/api-reference",
       "date_published": "2026-12-16T21:00:02.344Z",
-      "summary": "0 breaking change(s) detected."
+      "summary": "1 spec update(s): Non-JSON spec content hash changed."
     },
     {
       "id": "cloudflare-api-2026-12-16T21:00:02.344Z",
@@ -315,7 +315,7 @@
       "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-38",
       "external_url": "https://platform.openai.com/docs/api-reference",
       "date_published": "2026-12-15T21:00:02.315Z",
-      "summary": "0 breaking change(s) detected."
+      "summary": "1 spec update(s): Non-JSON spec content hash changed."
     },
     {
       "id": "github-rest-2026-12-15T21:00:02.315Z",
@@ -371,7 +371,7 @@
       "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-45",
       "external_url": "https://platform.openai.com/docs/api-reference",
       "date_published": "2026-12-13T21:00:02.849Z",
-      "summary": "0 breaking change(s) detected."
+      "summary": "1 spec update(s): Non-JSON spec content hash changed."
     },
     {
       "id": "openai-api-2026-12-13T23:02:16.420Z",
@@ -379,7 +379,7 @@
       "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-46",
       "external_url": "https://platform.openai.com/docs/api-reference",
       "date_published": "2026-12-13T23:02:16.420Z",
-      "summary": "0 breaking change(s) detected."
+      "summary": "1 spec update(s): Non-JSON spec content hash changed."
     },
     {
       "id": "cloudflare-api-2026-12-13T23:02:16.420Z",

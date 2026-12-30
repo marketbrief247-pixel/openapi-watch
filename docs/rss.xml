@@ -4,13 +4,13 @@
     <title>OpenAPI Watch — Silent Breaking-Change Digest</title>
     <link>https://marketbrief247-pixel.github.io/openapi-watch</link>
     <description>Daily automated OpenAPI &amp; Swagger diff monitor tracking 22 major developer and SaaS APIs (11,547 endpoints) for silent breaking changes.</description>
-    <lastBuildDate>Wed, 30 Dec 2026 21:00:20 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:02:11 GMT</lastBuildDate>
     <item>
       <title>OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking change(s)</title>
       <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-0</link>
       <guid isPermaLink="false">openai-api-2026-12-30T21:00:02.624Z</guid>
       <pubDate>Wed, 30 Dec 2026 21:00:02 GMT</pubDate>
-      <description> (Docs: https://platform.openai.com/docs/api-reference)</description>
+      <description>[INFO] https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml: Non-JSON spec content hash changed. (Docs: https://platform.openai.com/docs/api-reference)</description>
     </item>
     <item>
       <title>Jira Cloud Platform API: 0 breaking, 5 non-breaking change(s)</title>
@@ -52,7 +52,7 @@
       <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-6</link>
       <guid isPermaLink="false">openai-api-2026-12-24T21:00:02.104Z</guid>
       <pubDate>Thu, 24 Dec 2026 21:00:02 GMT</pubDate>
-      <description> (Docs: https://platform.openai.com/docs/api-reference)</description>
+      <description>[INFO] https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml: Non-JSON spec content hash changed. (Docs: https://platform.openai.com/docs/api-reference)</description>
     </item>
     <item>
       <title>Vercel REST API: 0 breaking, 3 non-breaking change(s)</title>
@@ -66,7 +66,7 @@
       <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-8</link>
       <guid isPermaLink="false">openai-api-2026-12-23T21:00:02.066Z</guid>
       <pubDate>Wed, 23 Dec 2026 21:00:02 GMT</pubDate>
-      <description> (Docs: https://platform.openai.com/docs/api-reference)</description>
+      <description>[INFO] https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml: Non-JSON spec content hash changed. (Docs: https://platform.openai.com/docs/api-reference)</description>
     </item>
     <item>
       <title>Vercel REST API: 0 breaking, 5 non-breaking change(s)</title>
@@ -94,7 +94,7 @@
       <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-12</link>
       <guid isPermaLink="false">openai-api-2026-12-22T21:00:02.247Z</guid>
       <pubDate>Tue, 22 Dec 2026 21:00:02 GMT</pubDate>
-      <description> (Docs: https://platform.openai.com/docs/api-reference)</description>
+      <description>[INFO] https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml: Non-JSON spec content hash changed. (Docs: https://platform.openai.com/docs/api-reference)</description>
     </item>
     <item>
       <title>Discord HTTP API: 7 breaking, 10 non-breaking change(s)</title>
@@ -122,7 +122,7 @@
       <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-16</link>
       <guid isPermaLink="false">openai-api-2026-12-21T21:00:02.941Z</guid>
       <pubDate>Mon, 21 Dec 2026 21:00:02 GMT</pubDate>
-      <description> (Docs: https://platform.openai.com/docs/api-reference)</description>
+      <description>[INFO] https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml: Non-JSON spec content hash changed. (Docs: https://platform.openai.com/docs/api-reference)</description>
     </item>
     <item>
       <title>Jira Cloud Platform API: 0 breaking, 1 non-breaking change(s)</title>
@@ -150,7 +150,7 @@
       <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-20</link>
       <guid isPermaLink="false">openai-api-2026-12-19T21:00:02.901Z</guid>
       <pubDate>Sat, 19 Dec 2026 21:00:02 GMT</pubDate>
-      <description> (Docs: https://platform.openai.com/docs/api-reference)</description>
+      <description>[INFO] https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml: Non-JSON spec content hash changed. (Docs: https://platform.openai.com/docs/api-reference)</description>
     </item>
     <item>
       <title>Cloudflare API: 0 breaking, 3 non-breaking change(s)</title>
@@ -171,7 +171,7 @@
       <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-23</link>
       <guid isPermaLink="false">openai-api-2026-12-18T21:00:03.451Z</guid>
       <pubDate>Fri, 18 Dec 2026 21:00:03 GMT</pubDate>
-      <description> (Docs: https://platform.openai.com/docs/api-reference)</description>
+      <description>[INFO] https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml: Non-JSON spec content hash changed. (Docs: https://platform.openai.com/docs/api-reference)</description>
     </item>
     <item>
       <title>Grafana HTTP API: 2 breaking, 0 non-breaking change(s)</title>
@@ -206,7 +206,7 @@
       <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-28</link>
       <guid isPermaLink="false">openai-api-2026-12-17T21:00:02.860Z</guid>
       <pubDate>Thu, 17 Dec 2026 21:00:02 GMT</pubDate>
-      <description> (Docs: https://platform.openai.com/docs/api-reference)</description>
+      <description>[INFO] https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml: Non-JSON spec content hash changed. (Docs: https://platform.openai.com/docs/api-reference)</description>
     </item>
     <item>
       <title>GitHub REST API: 0 breaking, 6 non-breaking change(s)</title>
@@ -241,7 +241,7 @@
       <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-33</link>
       <guid isPermaLink="false">openai-api-2026-12-16T21:00:02.344Z</guid>
       <pubDate>Wed, 16 Dec 2026 21:00:02 GMT</pubDate>
-      <description> (Docs: https://platform.openai.com/docs/api-reference)</description>
+      <description>[INFO] https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml: Non-JSON spec content hash changed. (Docs: https://platform.openai.com/docs/api-reference)</description>
     </item>
     <item>
       <title>Cloudflare API: 21 breaking, 174 non-breaking change(s)</title>
@@ -276,7 +276,7 @@
       <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-38</link>
       <guid isPermaLink="false">openai-api-2026-12-15T21:00:02.315Z</guid>
       <pubDate>Tue, 15 Dec 2026 21:00:02 GMT</pubDate>
-      <description> (Docs: https://platform.openai.com/docs/api-reference)</description>
+      <description>[INFO] https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml: Non-JSON spec content hash changed. (Docs: https://platform.openai.com/docs/api-reference)</description>
     </item>
     <item>
       <title>GitHub REST API: 0 breaking, 3 non-breaking change(s)</title>
@@ -325,14 +325,14 @@
       <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-45</link>
       <guid isPermaLink="false">openai-api-2026-12-13T21:00:02.849Z</guid>
       <pubDate>Sun, 13 Dec 2026 21:00:02 GMT</pubDate>
-      <description> (Docs: https://platform.openai.com/docs/api-reference)</description>
+      <description>[INFO] https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml: Non-JSON spec content hash changed. (Docs: https://platform.openai.com/docs/api-reference)</description>
     </item>
     <item>
       <title>OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking change(s)</title>
       <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-46</link>
       <guid isPermaLink="false">openai-api-2026-12-13T23:02:16.420Z</guid>
       <pubDate>Sun, 13 Dec 2026 23:02:16 GMT</pubDate>
-      <description> (Docs: https://platform.openai.com/docs/api-reference)</description>
+      <description>[INFO] https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml: Non-JSON spec content hash changed. (Docs: https://platform.openai.com/docs/api-reference)</description>
     </item>
     <item>
       <title>Cloudflare API: 0 breaking, 1 non-breaking change(s)</title>

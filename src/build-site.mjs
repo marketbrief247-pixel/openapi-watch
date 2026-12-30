@@ -75,7 +75,8 @@ export function buildSite(options = {}) {
       ? `<div class="empty">No breaking or schema diffs recorded yet. Daily baseline snapshots are active across ${targets.length} APIs (${totalEndpoints.toLocaleString("en-US")} endpoints).</div>`
       : diffs
           .map((d, idx) => {
-            const ordered = (d.breaking || []).concat(d.nonBreaking || []);
+            const structured = (d.breaking || []).concat(d.nonBreaking || []);
+            const ordered = structured.length > 0 ? structured : (d.changes || []);
             const visible = ordered.slice(0, 8);
             const rest = ordered.slice(8);
             const renderItem = (c) =>
@@ -94,7 +95,7 @@ export function buildSite(options = {}) {
               : "";
             const anchorId = diffAnchorId(d, idx);
             const searchText = escapeHtml(
-              `${d.targetName || d.targetId} ${d.category || ""} ${ordered.map((c) => c.location).join(" ")}`.toLowerCase()
+              `${d.targetName || d.targetId} ${d.category || ""} ${ordered.map((c) => `${c.kind || ""} ${c.location || ""}`).join(" ")}`.toLowerCase()
             );
 
             let aiBriefHtml = "";
@@ -304,7 +305,9 @@ export function buildSite(options = {}) {
     .map((d, idx) => {
       const permalink = `${baseUrl}/#${diffAnchorId(d, idx)}`;
       const title = `${d.targetName || d.targetId}: ${d.breakingCount} breaking, ${d.nonBreakingCount} non-breaking change(s)`;
-      const changesDesc = (d.breaking || []).concat(d.nonBreaking || []).slice(0, 5).map((c) => `[${c.severity}] ${c.location}: ${c.detail}`).join(" | ");
+      const structuredChanges = (d.breaking || []).concat(d.nonBreaking || []);
+      const effectiveChanges = structuredChanges.length > 0 ? structuredChanges : (d.changes || []);
+      const changesDesc = effectiveChanges.slice(0, 5).map((c) => `[${c.severity}] ${c.location}: ${c.detail}`).join(" | ");
       const aiPrefix = d.aiAnalysis?.summaryEn
         ? `AI Brief (${d.aiAnalysis.riskLevel || "MEDIUM"}): ${d.aiAnalysis.summaryEn} — `
         : "";
@@ -346,7 +349,9 @@ ${rssItems}
       date_published: d.detectedAt,
       summary: d.aiAnalysis?.summaryEn
         ? `AI Brief (${d.aiAnalysis.riskLevel || "MEDIUM"}): ${d.aiAnalysis.summaryEn} — ${d.breakingCount} breaking change(s) detected.`
-        : `${d.breakingCount} breaking change(s) detected.`
+        : (d.breakingCount === 0 && d.nonBreakingCount === 0 && Array.isArray(d.changes) && d.changes.length > 0)
+          ? `${d.changes.length} spec update(s): ${d.changes[0].detail || d.changes[0].kind}`
+          : `${d.breakingCount} breaking change(s) detected.`
     }))
   };
 
@@ -381,6 +386,10 @@ ${rssItems}
     fs.writeFileSync(path.join(outDir, "feed.json"), jsonText, "utf8");
     fs.writeFileSync(path.join(outDir, "robots.txt"), robotsTxt, "utf8");
     fs.writeFileSync(path.join(outDir, "sitemap.xml"), sitemapXml, "utf8");
+  }
+  const extDataDir = path.join(rootDir, "vscode-extension", "data");
+  if (fs.existsSync(extDataDir)) {
+    fs.writeFileSync(path.join(extDataDir, "feed.json"), jsonText, "utf8");
   }
 
   return {
