@@ -1,0 +1,21 @@
+{
+  "targetId": "openai-api",
+  "targetName": "OpenAI API (YAML hash monitor)",
+  "category": "AI",
+  "docsUrl": "https://platform.openai.com/docs/api-reference",
+  "detectedAt": "2026-12-31T21:00:02.408Z",
+  "prevVersion": "raw",
+  "nextVersion": "raw",
+  "breakingCount": 0,
+  "nonBreakingCount": 0,
+  "breaking": [],
+  "nonBreaking": [],
+  "changes": [
+    {
+      "severity": "INFO",
+      "kind": "RAW_CONTENT_CHANGED",
+      "location": "https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml",
+      "detail": "Non-JSON spec content hash changed."
+    }
+  ]
+}

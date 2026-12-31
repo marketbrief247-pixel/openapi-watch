@@ -3,12 +3,28 @@
   "title": "OpenAPI Watch — Silent Breaking-Change Digest",
   "home_page_url": "https://marketbrief247-pixel.github.io/openapi-watch",
   "feed_url": "https://marketbrief247-pixel.github.io/openapi-watch/feed.json",
-  "updated_at": "2026-12-30T23:02:11.008Z",
+  "updated_at": "2026-12-31T21:00:14.531Z",
   "items": [
+    {
+      "id": "vercel-api-2026-12-31T21:00:02.408Z",
+      "title": "Vercel REST API: 0 breaking, 1 non-breaking",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-0",
+      "external_url": "https://vercel.com/docs/rest-api",
+      "date_published": "2026-12-31T21:00:02.408Z",
+      "summary": "0 breaking change(s) detected."
+    },
+    {
+      "id": "openai-api-2026-12-31T21:00:02.408Z",
+      "title": "OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-1",
+      "external_url": "https://platform.openai.com/docs/api-reference",
+      "date_published": "2026-12-31T21:00:02.408Z",
+      "summary": "1 spec update(s): Non-JSON spec content hash changed."
+    },
     {
       "id": "openai-api-2026-12-30T21:00:02.624Z",
       "title": "OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-0",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-2",
       "external_url": "https://platform.openai.com/docs/api-reference",
       "date_published": "2026-12-30T21:00:02.624Z",
       "summary": "1 spec update(s): Non-JSON spec content hash changed."
@@ -16,7 +32,7 @@
     {
       "id": "jira-api-2026-12-29T21:00:02.764Z",
       "title": "Jira Cloud Platform API: 0 breaking, 5 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-jira-api-1",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-jira-api-3",
       "external_url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/",
       "date_published": "2026-12-29T21:00:02.764Z",
       "summary": "0 breaking change(s) detected."
@@ -24,7 +40,7 @@
     {
       "id": "cloudflare-api-2026-12-29T21:00:02.764Z",
       "title": "Cloudflare API: 0 breaking, 2 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-2",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-4",
       "external_url": "https://developers.cloudflare.com/api/",
       "date_published": "2026-12-29T21:00:02.764Z",
       "summary": "0 breaking change(s) detected."
@@ -32,7 +48,7 @@
     {
       "id": "cloudflare-api-2026-12-28T21:00:02.765Z",
       "title": "Cloudflare API: 0 breaking, 7 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-3",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-5",
       "external_url": "https://developers.cloudflare.com/api/",
       "date_published": "2026-12-28T21:00:02.765Z",
       "summary": "0 breaking change(s) detected."
@@ -40,7 +56,7 @@
     {
       "id": "vercel-api-2026-12-25T21:00:02.080Z",
       "title": "Vercel REST API: 0 breaking, 2 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-4",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-6",
       "external_url": "https://vercel.com/docs/rest-api",
       "date_published": "2026-12-25T21:00:02.080Z",
       "summary": "0 breaking change(s) detected."
@@ -48,7 +64,7 @@
     {
       "id": "vercel-api-2026-12-24T21:00:02.104Z",
       "title": "Vercel REST API: 0 breaking, 3 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-5",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-7",
       "external_url": "https://vercel.com/docs/rest-api",
       "date_published": "2026-12-24T21:00:02.104Z",
       "summary": "0 breaking change(s) detected."
@@ -56,7 +72,7 @@
     {
       "id": "openai-api-2026-12-24T21:00:02.104Z",
       "title": "OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-6",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-8",
       "external_url": "https://platform.openai.com/docs/api-reference",
       "date_published": "2026-12-24T21:00:02.104Z",
       "summary": "1 spec update(s): Non-JSON spec content hash changed."
@@ -64,7 +80,7 @@
     {
       "id": "vercel-api-2026-12-23T21:00:02.066Z",
       "title": "Vercel REST API: 0 breaking, 3 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-7",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-9",
       "external_url": "https://vercel.com/docs/rest-api",
       "date_published": "2026-12-23T21:00:02.066Z",
       "summary": "0 breaking change(s) detected."
@@ -72,7 +88,7 @@
     {
       "id": "openai-api-2026-12-23T21:00:02.066Z",
       "title": "OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-8",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-10",
       "external_url": "https://platform.openai.com/docs/api-reference",
       "date_published": "2026-12-23T21:00:02.066Z",
       "summary": "1 spec update(s): Non-JSON spec content hash changed."
@@ -80,7 +96,7 @@
     {
       "id": "vercel-api-2026-12-22T21:00:02.247Z",
       "title": "Vercel REST API: 0 breaking, 5 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-9",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-11",
       "external_url": "https://vercel.com/docs/rest-api",
       "date_published": "2026-12-22T21:00:02.247Z",
       "summary": "0 breaking change(s) detected."
@@ -88,7 +104,7 @@
     {
       "id": "supabase-api-2026-12-22T21:00:02.247Z",
       "title": "Supabase Management API: 0 breaking, 4 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-supabase-api-10",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-supabase-api-12",
       "external_url": "https://supabase.com/docs/reference/api/introduction",
       "date_published": "2026-12-22T21:00:02.247Z",
       "summary": "0 breaking change(s) detected."
@@ -96,7 +112,7 @@
     {
       "id": "pagerduty-api-2026-12-22T21:00:02.247Z",
       "title": "PagerDuty REST API v2: 0 breaking, 2 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-pagerduty-api-11",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-pagerduty-api-13",
       "external_url": "https://developer.pagerduty.com/api-reference/",
       "date_published": "2026-12-22T21:00:02.247Z",
       "summary": "0 breaking change(s) detected."
@@ -104,7 +120,7 @@
     {
       "id": "openai-api-2026-12-22T21:00:02.247Z",
       "title": "OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-12",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-14",
       "external_url": "https://platform.openai.com/docs/api-reference",
       "date_published": "2026-12-22T21:00:02.247Z",
       "summary": "1 spec update(s): Non-JSON spec content hash changed."
@@ -112,7 +128,7 @@
     {
       "id": "discord-api-2026-12-22T21:00:02.247Z",
       "title": "Discord HTTP API: 7 breaking, 10 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-discord-api-13",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-discord-api-15",
       "external_url": "https://discord.com/developers/docs/intro",
       "date_published": "2026-12-22T21:00:02.247Z",
       "summary": "AI Brief (MEDIUM): Discord API v10 removes vibegrations_project_id from seven application, attachment, and OAuth2 response schemas, which can break clients that require the field. The optional conjure_project_id added to message and webhook responses is not a documented replacement. — 7 breaking change(s) detected."
@@ -120,7 +136,7 @@
     {
       "id": "cloudflare-api-2026-12-22T21:00:02.247Z",
       "title": "Cloudflare API: 0 breaking, 2 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-14",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-16",
       "external_url": "https://developers.cloudflare.com/api/",
       "date_published": "2026-12-22T21:00:02.247Z",
       "summary": "0 breaking change(s) detected."
@@ -128,7 +144,7 @@
     {
       "id": "vercel-api-2026-12-21T21:00:02.941Z",
       "title": "Vercel REST API: 0 breaking, 29 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-15",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-17",
       "external_url": "https://vercel.com/docs/rest-api",
       "date_published": "2026-12-21T21:00:02.941Z",
       "summary": "0 breaking change(s) detected."
@@ -136,7 +152,7 @@
     {
       "id": "openai-api-2026-12-21T21:00:02.941Z",
       "title": "OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-16",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-18",
       "external_url": "https://platform.openai.com/docs/api-reference",
       "date_published": "2026-12-21T21:00:02.941Z",
       "summary": "1 spec update(s): Non-JSON spec content hash changed."
@@ -144,7 +160,7 @@
     {
       "id": "jira-api-2026-12-21T21:00:02.941Z",
       "title": "Jira Cloud Platform API: 0 breaking, 1 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-jira-api-17",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-jira-api-19",
       "external_url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/",
       "date_published": "2026-12-21T21:00:02.941Z",
       "summary": "0 breaking change(s) detected."
@@ -152,7 +168,7 @@
     {
       "id": "cloudflare-api-2026-12-21T21:00:02.941Z",
       "title": "Cloudflare API: 0 breaking, 1 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-18",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-20",
       "external_url": "https://developers.cloudflare.com/api/",
       "date_published": "2026-12-21T21:00:02.941Z",
       "summary": "0 breaking change(s) detected."
@@ -160,7 +176,7 @@
     {
       "id": "vercel-api-2026-12-19T21:00:02.901Z",
       "title": "Vercel REST API: 0 breaking, 51 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-19",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-21",
       "external_url": "https://vercel.com/docs/rest-api",
       "date_published": "2026-12-19T21:00:02.901Z",
       "summary": "0 breaking change(s) detected."
@@ -168,7 +184,7 @@
     {
       "id": "openai-api-2026-12-19T21:00:02.901Z",
       "title": "OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-20",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-22",
       "external_url": "https://platform.openai.com/docs/api-reference",
       "date_published": "2026-12-19T21:00:02.901Z",
       "summary": "1 spec update(s): Non-JSON spec content hash changed."
@@ -176,7 +192,7 @@
     {
       "id": "cloudflare-api-2026-12-19T21:00:02.901Z",
       "title": "Cloudflare API: 0 breaking, 3 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-21",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-23",
       "external_url": "https://developers.cloudflare.com/api/",
       "date_published": "2026-12-19T21:00:02.901Z",
       "summary": "0 breaking change(s) detected."
@@ -184,7 +200,7 @@
     {
       "id": "vercel-api-2026-12-18T21:00:03.451Z",
       "title": "Vercel REST API: 0 breaking, 6 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-22",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-24",
       "external_url": "https://vercel.com/docs/rest-api",
       "date_published": "2026-12-18T21:00:03.451Z",
       "summary": "0 breaking change(s) detected."
@@ -192,7 +208,7 @@
     {
       "id": "openai-api-2026-12-18T21:00:03.451Z",
       "title": "OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-23",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-25",
       "external_url": "https://platform.openai.com/docs/api-reference",
       "date_published": "2026-12-18T21:00:03.451Z",
       "summary": "1 spec update(s): Non-JSON spec content hash changed."
@@ -200,7 +216,7 @@
     {
       "id": "grafana-api-2026-12-18T21:00:03.451Z",
       "title": "Grafana HTTP API: 2 breaking, 0 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-grafana-api-24",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-grafana-api-26",
       "external_url": "https://grafana.com/docs/grafana/latest/developers/http_api/",
       "date_published": "2026-12-18T21:00:03.451Z",
       "summary": "AI Brief (HIGH): PATCH /library-elements/{library_element_uid} now requires both kind and version in the request body, despite the unchanged API version. Requests that omit either field may be rejected. — 2 breaking change(s) detected."
@@ -208,7 +224,7 @@
     {
       "id": "github-rest-2026-12-18T21:00:03.451Z",
       "title": "GitHub REST API: 0 breaking, 6 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-github-rest-25",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-github-rest-27",
       "external_url": "https://docs.github.com/en/rest",
       "date_published": "2026-12-18T21:00:03.451Z",
       "summary": "0 breaking change(s) detected."
@@ -216,7 +232,7 @@
     {
       "id": "cloudflare-api-2026-12-18T21:00:03.451Z",
       "title": "Cloudflare API: 86 breaking, 20 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-26",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-28",
       "external_url": "https://developers.cloudflare.com/api/",
       "date_published": "2026-12-18T21:00:03.451Z",
       "summary": "AI Brief (HIGH): Despite the unchanged 4.0.0 version, the OpenAPI diff reports 86 breaking changes, including removal of three Workers trace operations. Trace list and detail operations appear under a new path, but no replacement for trace events is shown; several account and CWS response fields were also removed from the schema. — 86 breaking change(s) detected."
@@ -224,7 +240,7 @@
     {
       "id": "vercel-api-2026-12-17T21:00:02.860Z",
       "title": "Vercel REST API: 4 breaking, 30 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-27",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-29",
       "external_url": "https://vercel.com/docs/rest-api",
       "date_published": "2026-12-17T21:00:02.860Z",
       "summary": "AI Brief (HIGH): The new spec removes API key creation and quota update endpoints without listing replacements. GET /v1/log-drains no longer supports the includeMetadata or includeDeliveryStats query parameters. — 4 breaking change(s) detected."
@@ -232,7 +248,7 @@
     {
       "id": "openai-api-2026-12-17T21:00:02.860Z",
       "title": "OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-28",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-30",
       "external_url": "https://platform.openai.com/docs/api-reference",
       "date_published": "2026-12-17T21:00:02.860Z",
       "summary": "1 spec update(s): Non-JSON spec content hash changed."
@@ -240,7 +256,7 @@
     {
       "id": "github-rest-2026-12-17T21:00:02.860Z",
       "title": "GitHub REST API: 0 breaking, 6 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-github-rest-29",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-github-rest-31",
       "external_url": "https://docs.github.com/en/rest",
       "date_published": "2026-12-17T21:00:02.860Z",
       "summary": "0 breaking change(s) detected."
@@ -248,7 +264,7 @@
     {
       "id": "cloudflare-api-2026-12-17T21:00:02.860Z",
       "title": "Cloudflare API: 2 breaking, 47 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-30",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-32",
       "external_url": "https://developers.cloudflare.com/api/",
       "date_published": "2026-12-17T21:00:02.860Z",
       "summary": "AI Brief (MEDIUM): The Cloudflare API removed `secret_name_format` from AI Gateway create (POST) and update (PUT) request schemas without changing the API version. Clients that send the field may fail schema validation, and workflows that rely on custom secret naming should verify the resulting behavior. — 2 breaking change(s) detected."
@@ -256,7 +272,7 @@
     {
       "id": "vercel-api-2026-12-16T21:00:02.344Z",
       "title": "Vercel REST API: 0 breaking, 1 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-31",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-33",
       "external_url": "https://vercel.com/docs/rest-api",
       "date_published": "2026-12-16T21:00:02.344Z",
       "summary": "0 breaking change(s) detected."
@@ -264,7 +280,7 @@
     {
       "id": "supabase-api-2026-12-16T21:00:02.344Z",
       "title": "Supabase Management API: 0 breaking, 1 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-supabase-api-32",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-supabase-api-34",
       "external_url": "https://supabase.com/docs/reference/api/introduction",
       "date_published": "2026-12-16T21:00:02.344Z",
       "summary": "0 breaking change(s) detected."
@@ -272,7 +288,7 @@
     {
       "id": "openai-api-2026-12-16T21:00:02.344Z",
       "title": "OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-33",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-35",
       "external_url": "https://platform.openai.com/docs/api-reference",
       "date_published": "2026-12-16T21:00:02.344Z",
       "summary": "1 spec update(s): Non-JSON spec content hash changed."
@@ -280,7 +296,7 @@
     {
       "id": "cloudflare-api-2026-12-16T21:00:02.344Z",
       "title": "Cloudflare API: 21 breaking, 174 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-34",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-36",
       "external_url": "https://developers.cloudflare.com/api/",
       "date_published": "2026-12-16T21:00:02.344Z",
       "summary": "AI Brief (HIGH): Despite the unchanged 4.0.0 version, the OpenAPI spec removes 13 account- and zone-level pay-per-use operations. Buyer configuration PATCH now requires name, PATCH and PUT no longer accept enabled or default_price_usd_microcents in the schema, and GET and PATCH no longer declare the default price in responses. — 21 breaking change(s) detected."
@@ -288,7 +304,7 @@
     {
       "id": "vercel-api-2026-12-15T21:00:02.315Z",
       "title": "Vercel REST API: 4 breaking, 8 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-35",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-37",
       "external_url": "https://vercel.com/docs/rest-api",
       "date_published": "2026-12-15T21:00:02.315Z",
       "summary": "AI Brief (MEDIUM): Both CI invocation endpoints (tree and attempt) no longer expose the cancellation requester’s or stop initiator’s user ID. Consumers that require these fields may fail response validation or lose user attribution. — 4 breaking change(s) detected."
@@ -296,7 +312,7 @@
     {
       "id": "twilio-verify-2026-12-15T21:00:02.315Z",
       "title": "Twilio Verify API v2: 0 breaking, 11 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-twilio-verify-36",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-twilio-verify-38",
       "external_url": "https://www.twilio.com/docs/verify/api",
       "date_published": "2026-12-15T21:00:02.315Z",
       "summary": "0 breaking change(s) detected."
@@ -304,7 +320,7 @@
     {
       "id": "supabase-api-2026-12-15T21:00:02.315Z",
       "title": "Supabase Management API: 0 breaking, 2 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-supabase-api-37",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-supabase-api-39",
       "external_url": "https://supabase.com/docs/reference/api/introduction",
       "date_published": "2026-12-15T21:00:02.315Z",
       "summary": "0 breaking change(s) detected."
@@ -312,7 +328,7 @@
     {
       "id": "openai-api-2026-12-15T21:00:02.315Z",
       "title": "OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-38",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-40",
       "external_url": "https://platform.openai.com/docs/api-reference",
       "date_published": "2026-12-15T21:00:02.315Z",
       "summary": "1 spec update(s): Non-JSON spec content hash changed."
@@ -320,7 +336,7 @@
     {
       "id": "github-rest-2026-12-15T21:00:02.315Z",
       "title": "GitHub REST API: 0 breaking, 3 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-github-rest-39",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-github-rest-41",
       "external_url": "https://docs.github.com/en/rest",
       "date_published": "2026-12-15T21:00:02.315Z",
       "summary": "0 breaking change(s) detected."
@@ -328,7 +344,7 @@
     {
       "id": "cloudflare-api-2026-12-15T21:00:02.315Z",
       "title": "Cloudflare API: 0 breaking, 24 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-40",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-42",
       "external_url": "https://developers.cloudflare.com/api/",
       "date_published": "2026-12-15T21:00:02.315Z",
       "summary": "0 breaking change(s) detected."
@@ -336,7 +352,7 @@
     {
       "id": "vercel-api-2026-12-14T21:00:02.306Z",
       "title": "Vercel REST API: 0 breaking, 28 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-41",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-43",
       "external_url": "https://vercel.com/docs/rest-api",
       "date_published": "2026-12-14T21:00:02.306Z",
       "summary": "0 breaking change(s) detected."
@@ -344,7 +360,7 @@
     {
       "id": "supabase-api-2026-12-14T21:00:02.306Z",
       "title": "Supabase Management API: 0 breaking, 8 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-supabase-api-42",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-supabase-api-44",
       "external_url": "https://supabase.com/docs/reference/api/introduction",
       "date_published": "2026-12-14T21:00:02.306Z",
       "summary": "0 breaking change(s) detected."
@@ -352,7 +368,7 @@
     {
       "id": "github-rest-2026-12-14T21:00:02.306Z",
       "title": "GitHub REST API: 0 breaking, 8 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-github-rest-43",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-github-rest-45",
       "external_url": "https://docs.github.com/en/rest",
       "date_published": "2026-12-14T21:00:02.306Z",
       "summary": "0 breaking change(s) detected."
@@ -360,7 +376,7 @@
     {
       "id": "cloudflare-api-2026-12-14T21:00:02.306Z",
       "title": "Cloudflare API: 5 breaking, 28 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-44",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-46",
       "external_url": "https://developers.cloudflare.com/api/",
       "date_published": "2026-12-14T21:00:02.306Z",
       "summary": "AI Brief (HIGH): The OpenAPI spec removes five operations without changing the 4.0.0 version. Regenerated clients may lose those methods, and existing calls may fail if the routes were also removed at runtime; the diff does not identify replacements. — 5 breaking change(s) detected."
@@ -368,7 +384,7 @@
     {
       "id": "openai-api-2026-12-13T21:00:02.849Z",
       "title": "OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-45",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-47",
       "external_url": "https://platform.openai.com/docs/api-reference",
       "date_published": "2026-12-13T21:00:02.849Z",
       "summary": "1 spec update(s): Non-JSON spec content hash changed."
@@ -376,7 +392,7 @@
     {
       "id": "openai-api-2026-12-13T23:02:16.420Z",
       "title": "OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-46",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-48",
       "external_url": "https://platform.openai.com/docs/api-reference",
       "date_published": "2026-12-13T23:02:16.420Z",
       "summary": "1 spec update(s): Non-JSON spec content hash changed."
@@ -384,25 +400,9 @@
     {
       "id": "cloudflare-api-2026-12-13T23:02:16.420Z",
       "title": "Cloudflare API: 0 breaking, 1 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-47",
+      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-49",
       "external_url": "https://developers.cloudflare.com/api/",
       "date_published": "2026-12-13T23:02:16.420Z",
-      "summary": "0 breaking change(s) detected."
-    },
-    {
-      "id": "vercel-api-2026-12-12T21:00:01.956Z",
-      "title": "Vercel REST API: 0 breaking, 4 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-48",
-      "external_url": "https://vercel.com/docs/rest-api",
-      "date_published": "2026-12-12T21:00:01.956Z",
-      "summary": "0 breaking change(s) detected."
-    },
-    {
-      "id": "vercel-api-2026-12-11T21:00:03.081Z",
-      "title": "Vercel REST API: 0 breaking, 1 non-breaking",
-      "url": "https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-49",
-      "external_url": "https://vercel.com/docs/rest-api",
-      "date_published": "2026-12-11T21:00:03.081Z",
       "summary": "0 breaking change(s) detected."
     }
   ]

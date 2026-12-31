@@ -1,0 +1,28 @@
+{
+  "targetId": "vercel-api",
+  "targetName": "Vercel REST API",
+  "category": "Cloud & Hosting",
+  "docsUrl": "https://vercel.com/docs/rest-api",
+  "detectedAt": "2026-12-31T21:00:02.408Z",
+  "prevVersion": "0.0.1",
+  "nextVersion": "0.0.1",
+  "breakingCount": 0,
+  "nonBreakingCount": 1,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /aliases/{id}/protection-bypass",
+      "detail": "New endpoint operation 'GET /aliases/{id}/protection-bypass' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /aliases/{id}/protection-bypass",
+      "detail": "New endpoint operation 'GET /aliases/{id}/protection-bypass' added."
+    }
+  ]
+}

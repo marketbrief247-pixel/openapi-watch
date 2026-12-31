@@ -3,357 +3,357 @@
   <channel>
     <title>OpenAPI Watch — Silent Breaking-Change Digest</title>
     <link>https://marketbrief247-pixel.github.io/openapi-watch</link>
-    <description>Daily automated OpenAPI &amp; Swagger diff monitor tracking 22 major developer and SaaS APIs (11,547 endpoints) for silent breaking changes.</description>
-    <lastBuildDate>Wed, 30 Dec 2026 23:02:11 GMT</lastBuildDate>
+    <description>Daily automated OpenAPI &amp; Swagger diff monitor tracking 22 major developer and SaaS APIs (11,548 endpoints) for silent breaking changes.</description>
+    <lastBuildDate>Thu, 31 Dec 2026 21:00:14 GMT</lastBuildDate>
+    <item>
+      <title>Vercel REST API: 0 breaking, 1 non-breaking change(s)</title>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-0</link>
+      <guid isPermaLink="false">vercel-api-2026-12-31T21:00:02.408Z</guid>
+      <pubDate>Thu, 31 Dec 2026 21:00:02 GMT</pubDate>
+      <description>[NON_BREAKING] GET /aliases/{id}/protection-bypass: New endpoint operation &#39;GET /aliases/{id}/protection-bypass&#39; added. (Docs: https://vercel.com/docs/rest-api)</description>
+    </item>
     <item>
       <title>OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-0</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-1</link>
+      <guid isPermaLink="false">openai-api-2026-12-31T21:00:02.408Z</guid>
+      <pubDate>Thu, 31 Dec 2026 21:00:02 GMT</pubDate>
+      <description>[INFO] https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml: Non-JSON spec content hash changed. (Docs: https://platform.openai.com/docs/api-reference)</description>
+    </item>
+    <item>
+      <title>OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking change(s)</title>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-2</link>
       <guid isPermaLink="false">openai-api-2026-12-30T21:00:02.624Z</guid>
       <pubDate>Wed, 30 Dec 2026 21:00:02 GMT</pubDate>
       <description>[INFO] https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml: Non-JSON spec content hash changed. (Docs: https://platform.openai.com/docs/api-reference)</description>
     </item>
     <item>
       <title>Jira Cloud Platform API: 0 breaking, 5 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-jira-api-1</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-jira-api-3</link>
       <guid isPermaLink="false">jira-api-2026-12-29T21:00:02.764Z</guid>
       <pubDate>Tue, 29 Dec 2026 21:00:02 GMT</pubDate>
       <description>[NON_BREAKING] POST /rest/api/3/issue (query:notifyUsers): Optional parameter &#39;notifyUsers&#39; (query) added. | [NON_BREAKING] POST /rest/api/3/issue/bulk (query:notifyUsers): Optional parameter &#39;notifyUsers&#39; (query) added. | [NON_BREAKING] DELETE /rest/api/3/issue/{issueIdOrKey} (query:notifyUsers): Optional parameter &#39;notifyUsers&#39; (query) added. | [NON_BREAKING] PUT /rest/api/3/issue/{issueIdOrKey}/assignee (query:notifyUsers): Optional parameter &#39;notifyUsers&#39; (query) added. | [NON_BREAKING] POST /rest/api/3/issue/{issueIdOrKey}/transitions (query:notifyUsers): Optional parameter &#39;notifyUsers&#39; (query) added. (Docs: https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/)</description>
     </item>
     <item>
       <title>Cloudflare API: 0 breaking, 2 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-2</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-4</link>
       <guid isPermaLink="false">cloudflare-api-2026-12-29T21:00:02.764Z</guid>
       <pubDate>Tue, 29 Dec 2026 21:00:02 GMT</pubDate>
       <description>[NON_BREAKING] PUT /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} requestBody.aws_role.role_arn: Optional/new request property &#39;role_arn&#39; added. | [NON_BREAKING] PUT /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} requestBody.aws_role.sts_region: Optional/new request property &#39;sts_region&#39; added. (Docs: https://developers.cloudflare.com/api/)</description>
     </item>
     <item>
       <title>Cloudflare API: 0 breaking, 7 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-3</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-5</link>
       <guid isPermaLink="false">cloudflare-api-2026-12-28T21:00:02.765Z</guid>
       <pubDate>Mon, 28 Dec 2026 21:00:02 GMT</pubDate>
       <description>[NON_BREAKING] POST /accounts/{account_id}/hyperdrive/configs response:200.result.startup_options: Optional/new response property &#39;startup_options&#39; added. | [NON_BREAKING] GET /accounts/{account_id}/hyperdrive/configs/{hyperdrive_id} response:200.result.startup_options: Optional/new response property &#39;startup_options&#39; added. | [NON_BREAKING] PATCH /accounts/{account_id}/hyperdrive/configs/{hyperdrive_id} requestBody.startup_options: Optional/new request property &#39;startup_options&#39; added. | [NON_BREAKING] PATCH /accounts/{account_id}/hyperdrive/configs/{hyperdrive_id} response:200.result.startup_options: Optional/new response property &#39;startup_options&#39; added. | [NON_BREAKING] PUT /accounts/{account_id}/hyperdrive/configs/{hyperdrive_id} requestBody.startup_options: Optional/new request property &#39;startup_options&#39; added. (Docs: https://developers.cloudflare.com/api/)</description>
     </item>
     <item>
       <title>Vercel REST API: 0 breaking, 2 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-4</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-6</link>
       <guid isPermaLink="false">vercel-api-2026-12-25T21:00:02.080Z</guid>
       <pubDate>Fri, 25 Dec 2026 21:00:02 GMT</pubDate>
       <description>[NON_BREAKING] POST /v3/user/tokens response:200.token.organizationId: Optional/new response property &#39;organizationId&#39; added. | [NON_BREAKING] GET /v5/user/tokens/{tokenId} response:200.token.organizationId: Optional/new response property &#39;organizationId&#39; added. (Docs: https://vercel.com/docs/rest-api)</description>
     </item>
     <item>
       <title>Vercel REST API: 0 breaking, 3 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-5</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-7</link>
       <guid isPermaLink="false">vercel-api-2026-12-24T21:00:02.104Z</guid>
       <pubDate>Thu, 24 Dec 2026 21:00:02 GMT</pubDate>
       <description>[NON_BREAKING] POST /v1/organizations/{organizationId}/teams response:200.dsyncExitStartedAt: Optional/new response property &#39;dsyncExitStartedAt&#39; added. | [NON_BREAKING] PUT /v1/organizations/{organizationId}/teams/{targetTeamId}/dsync requestBody.replaceLocalDirectory: Optional/new request property &#39;replaceLocalDirectory&#39; added. | [NON_BREAKING] PUT /v1/organizations/{organizationId}/teams/{targetTeamId}/dsync response:200.dsyncExitStartedAt: Optional/new response property &#39;dsyncExitStartedAt&#39; added. (Docs: https://vercel.com/docs/rest-api)</description>
     </item>
     <item>
       <title>OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-6</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-8</link>
       <guid isPermaLink="false">openai-api-2026-12-24T21:00:02.104Z</guid>
       <pubDate>Thu, 24 Dec 2026 21:00:02 GMT</pubDate>
       <description>[INFO] https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml: Non-JSON spec content hash changed. (Docs: https://platform.openai.com/docs/api-reference)</description>
     </item>
     <item>
       <title>Vercel REST API: 0 breaking, 3 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-7</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-9</link>
       <guid isPermaLink="false">vercel-api-2026-12-23T21:00:02.066Z</guid>
       <pubDate>Wed, 23 Dec 2026 21:00:02 GMT</pubDate>
       <description>[NON_BREAKING] GET /v1/installations/{integrationConfigurationId}/resources/{resourceId} response:200.callerClaims: Optional/new response property &#39;callerClaims&#39; added. | [NON_BREAKING] PUT /v1/installations/{integrationConfigurationId}/resources/{resourceId} requestBody.callerClaims: Optional/new request property &#39;callerClaims&#39; added. | [NON_BREAKING] PATCH /v1/installations/{integrationConfigurationId}/resources/{resourceId} requestBody.callerClaims: Optional/new request property &#39;callerClaims&#39; added. (Docs: https://vercel.com/docs/rest-api)</description>
     </item>
     <item>
       <title>OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-8</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-10</link>
       <guid isPermaLink="false">openai-api-2026-12-23T21:00:02.066Z</guid>
       <pubDate>Wed, 23 Dec 2026 21:00:02 GMT</pubDate>
       <description>[INFO] https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml: Non-JSON spec content hash changed. (Docs: https://platform.openai.com/docs/api-reference)</description>
     </item>
     <item>
       <title>Vercel REST API: 0 breaking, 5 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-9</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-11</link>
       <guid isPermaLink="false">vercel-api-2026-12-22T21:00:02.247Z</guid>
       <pubDate>Tue, 22 Dec 2026 21:00:02 GMT</pubDate>
       <description>[NON_BREAKING] PATCH /v12/deployments/{id}/cancel response:200.integrations.envVarWarning: Optional/new response property &#39;envVarWarning&#39; added. | [NON_BREAKING] POST /v1/integrations/resources/{resource}/token: New endpoint operation &#39;POST /v1/integrations/resources/{resource}/token&#39; added. | [NON_BREAKING] POST /v1/storage/stores/integration/direct response:200.store.product.integration.oidcResourceTokens: Optional/new response property &#39;oidcResourceTokens&#39; added. | [NON_BREAKING] POST /v1/vercel-ci/invocations/{invocationId}/attempts/{attempt}/cancel: New endpoint operation &#39;POST /v1/vercel-ci/invocations/{invocationId}/attempts/{attempt}/cancel&#39; added. | [NON_BREAKING] POST /v1/vercel-ci/invocations/{invocationId}/attempts/{attempt}/stop: New endpoint operation &#39;POST /v1/vercel-ci/invocations/{invocationId}/attempts/{attempt}/stop&#39; added. (Docs: https://vercel.com/docs/rest-api)</description>
     </item>
     <item>
       <title>Supabase Management API: 0 breaking, 4 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-supabase-api-10</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-supabase-api-12</link>
       <guid isPermaLink="false">supabase-api-2026-12-22T21:00:02.247Z</guid>
       <pubDate>Tue, 22 Dec 2026 21:00:02 GMT</pubDate>
       <description>[NON_BREAKING] GET /v1/branches/{branch_id_or_ref} response:200.region: Optional/new response property &#39;region&#39; added. | [NON_BREAKING] PATCH /v1/branches/{branch_id_or_ref} response:200.region: Optional/new response property &#39;region&#39; added. | [NON_BREAKING] POST /v1/projects/{ref}/branches response:201.region: Optional/new response property &#39;region&#39; added. | [NON_BREAKING] GET /v1/projects/{ref}/branches/{name} response:200.region: Optional/new response property &#39;region&#39; added. (Docs: https://supabase.com/docs/reference/api/introduction)</description>
     </item>
     <item>
       <title>PagerDuty REST API v2: 0 breaking, 2 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-pagerduty-api-11</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-pagerduty-api-13</link>
       <guid isPermaLink="false">pagerduty-api-2026-12-22T21:00:02.247Z</guid>
       <pubDate>Tue, 22 Dec 2026 21:00:02 GMT</pubDate>
       <description>[NON_BREAKING] POST /incidents/{id}/review/ai_draft: New endpoint operation &#39;POST /incidents/{id}/review/ai_draft&#39; added. | [NON_BREAKING] GET /incidents/{id}/review/ai_draft/{draft_id}: New endpoint operation &#39;GET /incidents/{id}/review/ai_draft/{draft_id}&#39; added. (Docs: https://developer.pagerduty.com/api-reference/)</description>
     </item>
     <item>
       <title>OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-12</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-14</link>
       <guid isPermaLink="false">openai-api-2026-12-22T21:00:02.247Z</guid>
       <pubDate>Tue, 22 Dec 2026 21:00:02 GMT</pubDate>
       <description>[INFO] https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml: Non-JSON spec content hash changed. (Docs: https://platform.openai.com/docs/api-reference)</description>
     </item>
     <item>
       <title>Discord HTTP API: 7 breaking, 10 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-discord-api-13</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-discord-api-15</link>
       <guid isPermaLink="false">discord-api-2026-12-22T21:00:02.247Z</guid>
       <pubDate>Tue, 22 Dec 2026 21:00:02 GMT</pubDate>
       <description>AI Brief (MEDIUM): Discord API v10 removes vibegrations_project_id from seven application, attachment, and OAuth2 response schemas, which can break clients that require the field. The optional conjure_project_id added to message and webhook responses is not a documented replacement. — [BREAKING] GET /applications/@me response:200.vibegrations_project_id: Property &#39;vibegrations_project_id&#39; was removed from response schema. | [BREAKING] PATCH /applications/@me response:200.vibegrations_project_id: Property &#39;vibegrations_project_id&#39; was removed from response schema. | [BREAKING] GET /applications/{application_id} response:200.vibegrations_project_id: Property &#39;vibegrations_project_id&#39; was removed from response schema. | [BREAKING] PATCH /applications/{application_id} response:200.vibegrations_project_id: Property &#39;vibegrations_project_id&#39; was removed from response schema. | [BREAKING] POST /applications/{application_id}/attachment response:200.attachment.application.vibegrations_project_id: Property &#39;vibegrations_project_id&#39; was removed from response schema. (Docs: https://discord.com/developers/docs/intro)</description>
     </item>
     <item>
       <title>Cloudflare API: 0 breaking, 2 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-14</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-16</link>
       <guid isPermaLink="false">cloudflare-api-2026-12-22T21:00:02.247Z</guid>
       <pubDate>Tue, 22 Dec 2026 21:00:02 GMT</pubDate>
       <description>[NON_BREAKING] POST /accounts/{account_id}/mtls_certificates requestBody.geo_key_policy: Optional/new request property &#39;geo_key_policy&#39; added. | [NON_BREAKING] GET /accounts/{account_id}/observability/agents/traces/{traceId} response:200.result.cachedInputTokens: Optional/new response property &#39;cachedInputTokens&#39; added. (Docs: https://developers.cloudflare.com/api/)</description>
     </item>
     <item>
       <title>Vercel REST API: 0 breaking, 29 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-15</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-17</link>
       <guid isPermaLink="false">vercel-api-2026-12-21T21:00:02.941Z</guid>
       <pubDate>Mon, 21 Dec 2026 21:00:02 GMT</pubDate>
       <description>[NON_BREAKING] GET /v1/observability/metrics/schema: New endpoint operation &#39;GET /v1/observability/metrics/schema&#39; added. | [NON_BREAKING] POST /v1/observability/metrics: New endpoint operation &#39;POST /v1/observability/metrics&#39; added. | [NON_BREAKING] GET /v1/observability/metrics/attributes: New endpoint operation &#39;GET /v1/observability/metrics/attributes&#39; added. | [NON_BREAKING] GET /v1/observability/metrics/metadata: New endpoint operation &#39;GET /v1/observability/metrics/metadata&#39; added. | [NON_BREAKING] PUT /v1/observability/metrics/metadata: New endpoint operation &#39;PUT /v1/observability/metrics/metadata&#39; added. (Docs: https://vercel.com/docs/rest-api)</description>
     </item>
     <item>
       <title>OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-16</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-18</link>
       <guid isPermaLink="false">openai-api-2026-12-21T21:00:02.941Z</guid>
       <pubDate>Mon, 21 Dec 2026 21:00:02 GMT</pubDate>
       <description>[INFO] https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml: Non-JSON spec content hash changed. (Docs: https://platform.openai.com/docs/api-reference)</description>
     </item>
     <item>
       <title>Jira Cloud Platform API: 0 breaking, 1 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-jira-api-17</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-jira-api-19</link>
       <guid isPermaLink="false">jira-api-2026-12-21T21:00:02.941Z</guid>
       <pubDate>Mon, 21 Dec 2026 21:00:02 GMT</pubDate>
       <description>[NON_BREAKING] GET /rest/api/3/issue/{issueIdOrKey}/agents/sessions/{conversationId}/repositories: New endpoint operation &#39;GET /rest/api/3/issue/{issueIdOrKey}/agents/sessions/{conversationId}/repositories&#39; added. (Docs: https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/)</description>
     </item>
     <item>
       <title>Cloudflare API: 0 breaking, 1 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-18</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-20</link>
       <guid isPermaLink="false">cloudflare-api-2026-12-21T21:00:02.941Z</guid>
       <pubDate>Mon, 21 Dec 2026 21:00:02 GMT</pubDate>
       <description>[NON_BREAKING] GET /accounts/{account_id}/observability/agents/traces (query:conversation_id): Optional parameter &#39;conversation_id&#39; (query) added. (Docs: https://developers.cloudflare.com/api/)</description>
     </item>
     <item>
       <title>Vercel REST API: 0 breaking, 51 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-19</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-21</link>
       <guid isPermaLink="false">vercel-api-2026-12-19T21:00:02.901Z</guid>
       <pubDate>Sat, 19 Dec 2026 21:00:02 GMT</pubDate>
       <description>[NON_BREAKING] GET /v1/drives/{name}/fs/capabilities: New endpoint operation &#39;GET /v1/drives/{name}/fs/capabilities&#39; added. | [NON_BREAKING] GET /v1/drives/{name}/fs/stat: New endpoint operation &#39;GET /v1/drives/{name}/fs/stat&#39; added. | [NON_BREAKING] GET /v1/drives/{name}/fs/list: New endpoint operation &#39;GET /v1/drives/{name}/fs/list&#39; added. | [NON_BREAKING] GET /v1/drives/{name}/fs/read: New endpoint operation &#39;GET /v1/drives/{name}/fs/read&#39; added. | [NON_BREAKING] POST /v1/drives/{name}/fs/flush: New endpoint operation &#39;POST /v1/drives/{name}/fs/flush&#39; added. (Docs: https://vercel.com/docs/rest-api)</description>
     </item>
     <item>
       <title>OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-20</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-22</link>
       <guid isPermaLink="false">openai-api-2026-12-19T21:00:02.901Z</guid>
       <pubDate>Sat, 19 Dec 2026 21:00:02 GMT</pubDate>
       <description>[INFO] https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml: Non-JSON spec content hash changed. (Docs: https://platform.openai.com/docs/api-reference)</description>
     </item>
     <item>
       <title>Cloudflare API: 0 breaking, 3 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-21</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-23</link>
       <guid isPermaLink="false">cloudflare-api-2026-12-19T21:00:02.901Z</guid>
       <pubDate>Sat, 19 Dec 2026 21:00:02 GMT</pubDate>
       <description>[NON_BREAKING] POST /accounts/{account_id}/cloudforce-one/events/queries/create (query:dry_run): Optional parameter &#39;dry_run&#39; (query) added. | [NON_BREAKING] PATCH /accounts/{account_id}/cloudforce-one/events/queries/{query_id} (query:dry_run): Optional parameter &#39;dry_run&#39; (query) added. | [NON_BREAKING] POST /accounts/{account_id}/cloudforce-one/events/queries/{query_id} (query:dry_run): Optional parameter &#39;dry_run&#39; (query) added. (Docs: https://developers.cloudflare.com/api/)</description>
     </item>
     <item>
       <title>Vercel REST API: 0 breaking, 6 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-22</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-24</link>
       <guid isPermaLink="false">vercel-api-2026-12-18T21:00:03.451Z</guid>
       <pubDate>Fri, 18 Dec 2026 21:00:03 GMT</pubDate>
       <description>[NON_BREAKING] POST /v11/projects response:200.permissions.kmsSignature: Optional/new response property &#39;kmsSignature&#39; added. | [NON_BREAKING] GET /v9/projects/{idOrName} response:200.permissions.kmsSignature: Optional/new response property &#39;kmsSignature&#39; added. | [NON_BREAKING] PATCH /v9/projects/{idOrName} response:200.permissions.kmsSignature: Optional/new response property &#39;kmsSignature&#39; added. | [NON_BREAKING] POST /v1/projects/{idOrName}/avatar response:200.permissions.kmsSignature: Optional/new response property &#39;kmsSignature&#39; added. | [NON_BREAKING] DELETE /v1/projects/{idOrName}/avatar response:200.permissions.kmsSignature: Optional/new response property &#39;kmsSignature&#39; added. (Docs: https://vercel.com/docs/rest-api)</description>
     </item>
     <item>
       <title>OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-23</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-25</link>
       <guid isPermaLink="false">openai-api-2026-12-18T21:00:03.451Z</guid>
       <pubDate>Fri, 18 Dec 2026 21:00:03 GMT</pubDate>
       <description>[INFO] https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml: Non-JSON spec content hash changed. (Docs: https://platform.openai.com/docs/api-reference)</description>
     </item>
     <item>
       <title>Grafana HTTP API: 2 breaking, 0 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-grafana-api-24</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-grafana-api-26</link>
       <guid isPermaLink="false">grafana-api-2026-12-18T21:00:03.451Z</guid>
       <pubDate>Fri, 18 Dec 2026 21:00:03 GMT</pubDate>
       <description>AI Brief (HIGH): PATCH /library-elements/{library_element_uid} now requires both kind and version in the request body, despite the unchanged API version. Requests that omit either field may be rejected. — [BREAKING] PATCH /library-elements/{library_element_uid} requestBody.kind: Existing request property &#39;kind&#39; became required. | [BREAKING] PATCH /library-elements/{library_element_uid} requestBody.version: Existing request property &#39;version&#39; became required. (Docs: https://grafana.com/docs/grafana/latest/developers/http_api/)</description>
     </item>
     <item>
       <title>GitHub REST API: 0 breaking, 6 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-github-rest-25</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-github-rest-27</link>
       <guid isPermaLink="false">github-rest-2026-12-18T21:00:03.451Z</guid>
       <pubDate>Fri, 18 Dec 2026 21:00:03 GMT</pubDate>
       <description>[NON_BREAKING] GET /app (query:client_id): Optional parameter &#39;client_id&#39; (query) added. | [NON_BREAKING] POST /app/installations/{installation_id}/access_tokens (query:client_id): Optional parameter &#39;client_id&#39; (query) added. | [NON_BREAKING] GET /organizations/{org}/settings/billing/budgets/{budget_id} response:200.budget_entity_id: Optional/new response property &#39;budget_entity_id&#39; added. | [NON_BREAKING] GET /orgs/{org}/installation (query:client_id): Optional parameter &#39;client_id&#39; (query) added. | [NON_BREAKING] GET /repos/{owner}/{repo}/installation (query:client_id): Optional parameter &#39;client_id&#39; (query) added. (Docs: https://docs.github.com/en/rest)</description>
     </item>
     <item>
       <title>Cloudflare API: 86 breaking, 20 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-26</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-28</link>
       <guid isPermaLink="false">cloudflare-api-2026-12-18T21:00:03.451Z</guid>
       <pubDate>Fri, 18 Dec 2026 21:00:03 GMT</pubDate>
       <description>AI Brief (HIGH): Despite the unchanged 4.0.0 version, the OpenAPI diff reports 86 breaking changes, including removal of three Workers trace operations. Trace list and detail operations appear under a new path, but no replacement for trace events is shown; several account and CWS response fields were also removed from the schema. — [BREAKING] GET /accounts/{account_id}/workers/observability/agents/traces: Endpoint operation &#39;GET /accounts/{account_id}/workers/observability/agents/traces&#39; was removed. | [BREAKING] GET /accounts/{account_id}/workers/observability/agents/traces/{traceId}: Endpoint operation &#39;GET /accounts/{account_id}/workers/observability/agents/traces/{traceId}&#39; was removed. | [BREAKING] GET /accounts/{account_id}/workers/observability/agents/traces/{traceId}/events: Endpoint operation &#39;GET /accounts/{account_id}/workers/observability/agents/traces/{traceId}/events&#39; was removed. | [BREAKING] POST /accounts/{account_id}/move response:200.errors: Property &#39;errors&#39; was removed from response schema. | [BREAKING] POST /accounts/{account_id}/move response:200.messages: Property &#39;messages&#39; was removed from response schema. (Docs: https://developers.cloudflare.com/api/)</description>
     </item>
     <item>
       <title>Vercel REST API: 4 breaking, 30 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-27</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-29</link>
       <guid isPermaLink="false">vercel-api-2026-12-17T21:00:02.860Z</guid>
       <pubDate>Thu, 17 Dec 2026 21:00:02 GMT</pubDate>
       <description>AI Brief (HIGH): The new spec removes API key creation and quota update endpoints without listing replacements. GET /v1/log-drains no longer supports the includeMetadata or includeDeliveryStats query parameters. — [BREAKING] POST /api-keys: Endpoint operation &#39;POST /api-keys&#39; was removed. | [BREAKING] PATCH /api-keys/{apiKeyID}/quota: Endpoint operation &#39;PATCH /api-keys/{apiKeyID}/quota&#39; was removed. | [BREAKING] GET /v1/log-drains (query:includeMetadata): Parameter &#39;includeMetadata&#39; (query) was removed. | [BREAKING] GET /v1/log-drains (query:includeDeliveryStats): Parameter &#39;includeDeliveryStats&#39; (query) was removed. | [NON_BREAKING] GET /v1/log-drains/{id} (query:includeSecrets): Optional parameter &#39;includeSecrets&#39; (query) added. (Docs: https://vercel.com/docs/rest-api)</description>
     </item>
     <item>
       <title>OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-28</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-30</link>
       <guid isPermaLink="false">openai-api-2026-12-17T21:00:02.860Z</guid>
       <pubDate>Thu, 17 Dec 2026 21:00:02 GMT</pubDate>
       <description>[INFO] https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml: Non-JSON spec content hash changed. (Docs: https://platform.openai.com/docs/api-reference)</description>
     </item>
     <item>
       <title>GitHub REST API: 0 breaking, 6 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-github-rest-29</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-github-rest-31</link>
       <guid isPermaLink="false">github-rest-2026-12-17T21:00:02.860Z</guid>
       <pubDate>Thu, 17 Dec 2026 21:00:02 GMT</pubDate>
       <description>[NON_BREAKING] PUT /enterprises/{enterprise}/copilot/policies/copilot_in_the_cloud: New endpoint operation &#39;PUT /enterprises/{enterprise}/copilot/policies/copilot_in_the_cloud&#39; added. | [NON_BREAKING] POST /enterprises/{enterprise}/copilot/policies/copilot_in_the_cloud/organizations: New endpoint operation &#39;POST /enterprises/{enterprise}/copilot/policies/copilot_in_the_cloud/organizations&#39; added. | [NON_BREAKING] DELETE /enterprises/{enterprise}/copilot/policies/copilot_in_the_cloud/organizations: New endpoint operation &#39;DELETE /enterprises/{enterprise}/copilot/policies/copilot_in_the_cloud/organizations&#39; added. | [NON_BREAKING] GET /repos/{owner}/{repo}/code-scanning/ai-scan response:200.scheduled_repository_scan: Optional/new response property &#39;scheduled_repository_scan&#39; added. | [NON_BREAKING] PATCH /repos/{owner}/{repo}/code-scanning/ai-scan requestBody.scheduled_repository_scan: Optional/new request property &#39;scheduled_repository_scan&#39; added. (Docs: https://docs.github.com/en/rest)</description>
     </item>
     <item>
       <title>Cloudflare API: 2 breaking, 47 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-30</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-32</link>
       <guid isPermaLink="false">cloudflare-api-2026-12-17T21:00:02.860Z</guid>
       <pubDate>Thu, 17 Dec 2026 21:00:02 GMT</pubDate>
       <description>AI Brief (MEDIUM): The Cloudflare API removed `secret_name_format` from AI Gateway create (POST) and update (PUT) request schemas without changing the API version. Clients that send the field may fail schema validation, and workflows that rely on custom secret naming should verify the resulting behavior. — [BREAKING] POST /accounts/{account_id}/ai-gateway/gateways requestBody.secret_name_format: Property &#39;secret_name_format&#39; was removed from request schema. | [BREAKING] PUT /accounts/{account_id}/ai-gateway/gateways/{id} requestBody.secret_name_format: Property &#39;secret_name_format&#39; was removed from request schema. | [NON_BREAKING] PUT /accounts/{account_id}/access/keys requestBody.enable_post_quantum_keys: Optional/new request property &#39;enable_post_quantum_keys&#39; added. | [NON_BREAKING] POST /accounts/{account_id}/access/keys/rotate (query:algorithm): Optional parameter &#39;algorithm&#39; (query) added. | [NON_BREAKING] GET /accounts/{account_id}/access/logs/idp_diagnostics: New endpoint operation &#39;GET /accounts/{account_id}/access/logs/idp_diagnostics&#39; added. (Docs: https://developers.cloudflare.com/api/)</description>
     </item>
     <item>
       <title>Vercel REST API: 0 breaking, 1 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-31</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-33</link>
       <guid isPermaLink="false">vercel-api-2026-12-16T21:00:02.344Z</guid>
       <pubDate>Wed, 16 Dec 2026 21:00:02 GMT</pubDate>
       <description>[NON_BREAKING] GET /v10/projects (query:ids): Optional parameter &#39;ids&#39; (query) added. (Docs: https://vercel.com/docs/rest-api)</description>
     </item>
     <item>
       <title>Supabase Management API: 0 breaking, 1 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-supabase-api-32</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-supabase-api-34</link>
       <guid isPermaLink="false">supabase-api-2026-12-16T21:00:02.344Z</guid>
       <pubDate>Wed, 16 Dec 2026 21:00:02 GMT</pubDate>
       <description>[NON_BREAKING] POST /v1/projects/{ref}/oauth/token: New endpoint operation &#39;POST /v1/projects/{ref}/oauth/token&#39; added. (Docs: https://supabase.com/docs/reference/api/introduction)</description>
     </item>
     <item>
       <title>OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-33</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-35</link>
       <guid isPermaLink="false">openai-api-2026-12-16T21:00:02.344Z</guid>
       <pubDate>Wed, 16 Dec 2026 21:00:02 GMT</pubDate>
       <description>[INFO] https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml: Non-JSON spec content hash changed. (Docs: https://platform.openai.com/docs/api-reference)</description>
     </item>
     <item>
       <title>Cloudflare API: 21 breaking, 174 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-34</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-36</link>
       <guid isPermaLink="false">cloudflare-api-2026-12-16T21:00:02.344Z</guid>
       <pubDate>Wed, 16 Dec 2026 21:00:02 GMT</pubDate>
       <description>AI Brief (HIGH): Despite the unchanged 4.0.0 version, the OpenAPI spec removes 13 account- and zone-level pay-per-use operations. Buyer configuration PATCH now requires name, PATCH and PUT no longer accept enabled or default_price_usd_microcents in the schema, and GET and PATCH no longer declare the default price in responses. — [BREAKING] GET /accounts/{account_id}/pay-per-use/enabled-domains: Endpoint operation &#39;GET /accounts/{account_id}/pay-per-use/enabled-domains&#39; was removed. | [BREAKING] GET /accounts/{account_id}/pay-per-use/proposals: Endpoint operation &#39;GET /accounts/{account_id}/pay-per-use/proposals&#39; was removed. | [BREAKING] POST /accounts/{account_id}/pay-per-use/proposals: Endpoint operation &#39;POST /accounts/{account_id}/pay-per-use/proposals&#39; was removed. | [BREAKING] GET /accounts/{account_id}/pay-per-use/usage-stats: Endpoint operation &#39;GET /accounts/{account_id}/pay-per-use/usage-stats&#39; was removed. | [BREAKING] PATCH /accounts/{account_id}/pay-per-use/zones_can_be_enabled: Endpoint operation &#39;PATCH /accounts/{account_id}/pay-per-use/zones_can_be_enabled&#39; was removed. (Docs: https://developers.cloudflare.com/api/)</description>
     </item>
     <item>
       <title>Vercel REST API: 4 breaking, 8 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-35</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-37</link>
       <guid isPermaLink="false">vercel-api-2026-12-15T21:00:02.315Z</guid>
       <pubDate>Tue, 15 Dec 2026 21:00:02 GMT</pubDate>
       <description>AI Brief (MEDIUM): Both CI invocation endpoints (tree and attempt) no longer expose the cancellation requester’s or stop initiator’s user ID. Consumers that require these fields may fail response validation or lose user attribution. — [BREAKING] GET /v1/vercel-ci/invocations/{invocationId}/tree response:200.invocation.cancellation.requestedBy.userId: Property &#39;userId&#39; was removed from response schema. | [BREAKING] GET /v1/vercel-ci/invocations/{invocationId}/tree response:200.invocation.cancellation.raisedToStop.raisedBy.userId: Property &#39;userId&#39; was removed from response schema. | [BREAKING] GET /v1/vercel-ci/invocations/{invocationId}/attempts/{attempt} response:200.invocation.cancellation.requestedBy.userId: Property &#39;userId&#39; was removed from response schema. | [BREAKING] GET /v1/vercel-ci/invocations/{invocationId}/attempts/{attempt} response:200.invocation.cancellation.raisedToStop.raisedBy.userId: Property &#39;userId&#39; was removed from response schema. | [NON_BREAKING] PATCH /v12/deployments/{id}/cancel response:200.oidcTokenClaims.project_tier: Optional/new response property &#39;project_tier&#39; added. (Docs: https://vercel.com/docs/rest-api)</description>
     </item>
     <item>
       <title>Twilio Verify API v2: 0 breaking, 11 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-twilio-verify-36</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-twilio-verify-38</link>
       <guid isPermaLink="false">twilio-verify-2026-12-15T21:00:02.315Z</guid>
       <pubDate>Tue, 15 Dec 2026 21:00:02 GMT</pubDate>
       <description>[NON_BREAKING] GET /v2/Services/{ServiceSid}/AitProtection/{Channel}: New endpoint operation &#39;GET /v2/Services/{ServiceSid}/AitProtection/{Channel}&#39; added. | [NON_BREAKING] PUT /v2/Services/{ServiceSid}/AitProtection/{Channel}: New endpoint operation &#39;PUT /v2/Services/{ServiceSid}/AitProtection/{Channel}&#39; added. | [NON_BREAKING] POST /v2/Services requestBody.Email.From: Optional/new request property &#39;Email.From&#39; added. | [NON_BREAKING] POST /v2/Services requestBody.Email.FromName: Optional/new request property &#39;Email.FromName&#39; added. | [NON_BREAKING] POST /v2/Services requestBody.Email.TemplateId: Optional/new request property &#39;Email.TemplateId&#39; added. (Docs: https://www.twilio.com/docs/verify/api)</description>
     </item>
     <item>
       <title>Supabase Management API: 0 breaking, 2 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-supabase-api-37</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-supabase-api-39</link>
       <guid isPermaLink="false">supabase-api-2026-12-15T21:00:02.315Z</guid>
       <pubDate>Tue, 15 Dec 2026 21:00:02 GMT</pubDate>
       <description>[NON_BREAKING] GET /v1/oauth/authorize (query:idp_hint): Optional parameter &#39;idp_hint&#39; (query) added. | [NON_BREAKING] GET /v1/projects/{ref}/analytics/metrics: New endpoint operation &#39;GET /v1/projects/{ref}/analytics/metrics&#39; added. (Docs: https://supabase.com/docs/reference/api/introduction)</description>
     </item>
     <item>
       <title>OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-38</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-40</link>
       <guid isPermaLink="false">openai-api-2026-12-15T21:00:02.315Z</guid>
       <pubDate>Tue, 15 Dec 2026 21:00:02 GMT</pubDate>
       <description>[INFO] https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml: Non-JSON spec content hash changed. (Docs: https://platform.openai.com/docs/api-reference)</description>
     </item>
     <item>
       <title>GitHub REST API: 0 breaking, 3 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-github-rest-39</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-github-rest-41</link>
       <guid isPermaLink="false">github-rest-2026-12-15T21:00:02.315Z</guid>
       <pubDate>Tue, 15 Dec 2026 21:00:02 GMT</pubDate>
       <description>[NON_BREAKING] POST /repos/{owner}/{repo}/dependabot/updates: New endpoint operation &#39;POST /repos/{owner}/{repo}/dependabot/updates&#39; added. | [NON_BREAKING] POST /repos/{owner}/{repo}/dependabot/updates/multi-ecosystem-groups/{group_name}: New endpoint operation &#39;POST /repos/{owner}/{repo}/dependabot/updates/multi-ecosystem-groups/{group_name}&#39; added. | [NON_BREAKING] GET /repos/{owner}/{repo}/dependabot/updates/{update_job_id}: New endpoint operation &#39;GET /repos/{owner}/{repo}/dependabot/updates/{update_job_id}&#39; added. (Docs: https://docs.github.com/en/rest)</description>
     </item>
     <item>
       <title>Cloudflare API: 0 breaking, 24 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-40</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-42</link>
       <guid isPermaLink="false">cloudflare-api-2026-12-15T21:00:02.315Z</guid>
       <pubDate>Tue, 15 Dec 2026 21:00:02 GMT</pubDate>
       <description>[NON_BREAKING] GET /accounts/{account_id}/artifacts/namespaces/{namespace}/repos/{name}/refs: New endpoint operation &#39;GET /accounts/{account_id}/artifacts/namespaces/{namespace}/repos/{name}/refs&#39; added. | [NON_BREAKING] GET /accounts/{account_id}/artifacts/namespaces/{namespace}/repos/{name}/tree: New endpoint operation &#39;GET /accounts/{account_id}/artifacts/namespaces/{namespace}/repos/{name}/tree&#39; added. | [NON_BREAKING] POST /accounts/{account_id}/browser-rendering/devtools/browser requestBody.guardrails.deniedDomainSets: Optional/new request property &#39;deniedDomainSets&#39; added. | [NON_BREAKING] POST /accounts/{account_id}/browser-rendering/devtools/browser requestBody.guardrails.deniedDomains: Optional/new request property &#39;deniedDomains&#39; added. | [NON_BREAKING] POST /accounts/{account_id}/cloudforce-one/v2/requests/{project_type}/{request_id}/assets/multipart: New endpoint operation &#39;POST /accounts/{account_id}/cloudforce-one/v2/requests/{project_type}/{request_id}/assets/multipart&#39; added. (Docs: https://developers.cloudflare.com/api/)</description>
     </item>
     <item>
       <title>Vercel REST API: 0 breaking, 28 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-41</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-43</link>
       <guid isPermaLink="false">vercel-api-2026-12-14T21:00:02.306Z</guid>
       <pubDate>Mon, 14 Dec 2026 21:00:02 GMT</pubDate>
       <description>[NON_BREAKING] POST /v1/networking/networks/{networkId}/privatelink/endpoints: New endpoint operation &#39;POST /v1/networking/networks/{networkId}/privatelink/endpoints&#39; added. | [NON_BREAKING] GET /v1/networking/networks/{networkId}/privatelink/endpoints: New endpoint operation &#39;GET /v1/networking/networks/{networkId}/privatelink/endpoints&#39; added. | [NON_BREAKING] GET /v1/networking/networks/{networkId}/privatelink/endpoints/{endpointId}: New endpoint operation &#39;GET /v1/networking/networks/{networkId}/privatelink/endpoints/{endpointId}&#39; added. | [NON_BREAKING] PATCH /v1/networking/networks/{networkId}/privatelink/endpoints/{endpointId}: New endpoint operation &#39;PATCH /v1/networking/networks/{networkId}/privatelink/endpoints/{endpointId}&#39; added. | [NON_BREAKING] DELETE /v1/networking/networks/{networkId}/privatelink/endpoints/{endpointId}: New endpoint operation &#39;DELETE /v1/networking/networks/{networkId}/privatelink/endpoints/{endpointId}&#39; added. (Docs: https://vercel.com/docs/rest-api)</description>
     </item>
     <item>
       <title>Supabase Management API: 0 breaking, 8 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-supabase-api-42</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-supabase-api-44</link>
       <guid isPermaLink="false">supabase-api-2026-12-14T21:00:02.306Z</guid>
       <pubDate>Mon, 14 Dec 2026 21:00:02 GMT</pubDate>
       <description>[NON_BREAKING] GET /v1/projects/{ref}/analytics/endpoints/metrics (query:instance_id): Optional parameter &#39;instance_id&#39; (query) added. | [NON_BREAKING] POST /v1/projects/{ref}/functions (query:source_sha256): Optional parameter &#39;source_sha256&#39; (query) added. | [NON_BREAKING] POST /v1/projects/{ref}/functions response:201.source_sha256: Optional/new response property &#39;source_sha256&#39; added. | [NON_BREAKING] POST /v1/projects/{ref}/functions/deploy (query:forceBundle): Optional parameter &#39;forceBundle&#39; (query) added. | [NON_BREAKING] POST /v1/projects/{ref}/functions/deploy response:201.source_sha256: Optional/new response property &#39;source_sha256&#39; added. (Docs: https://supabase.com/docs/reference/api/introduction)</description>
     </item>
     <item>
       <title>GitHub REST API: 0 breaking, 8 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-github-rest-43</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-github-rest-45</link>
       <guid isPermaLink="false">github-rest-2026-12-14T21:00:02.306Z</guid>
       <pubDate>Mon, 14 Dec 2026 21:00:02 GMT</pubDate>
       <description>[NON_BREAKING] GET /organizations/{org}/settings/billing/budgets/{budget_id} response:200.budget_thresholds: Optional/new response property &#39;budget_thresholds&#39; added. | [NON_BREAKING] GET /organizations/{org}/settings/billing/budgets/{budget_id} response:200.has_next_page: Optional/new response property &#39;has_next_page&#39; added. | [NON_BREAKING] POST /repos/{owner}/{repo}/code-scanning/agentic-autofixes: New endpoint operation &#39;POST /repos/{owner}/{repo}/code-scanning/agentic-autofixes&#39; added. | [NON_BREAKING] GET /repos/{owner}/{repo}/pulls/{pull_number}/artifacts: New endpoint operation &#39;GET /repos/{owner}/{repo}/pulls/{pull_number}/artifacts&#39; added. | [NON_BREAKING] GET /repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier}: New endpoint operation &#39;GET /repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier}&#39; added. (Docs: https://docs.github.com/en/rest)</description>
     </item>
     <item>
       <title>Cloudflare API: 5 breaking, 28 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-44</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-46</link>
       <guid isPermaLink="false">cloudflare-api-2026-12-14T21:00:02.306Z</guid>
       <pubDate>Mon, 14 Dec 2026 21:00:02 GMT</pubDate>
       <description>AI Brief (HIGH): The OpenAPI spec removes five operations without changing the 4.0.0 version. Regenerated clients may lose those methods, and existing calls may fail if the routes were also removed at runtime; the diff does not identify replacements. — [BREAKING] PUT /accounts/{account_id}/resource-library/applications/{id}/tags: Endpoint operation &#39;PUT /accounts/{account_id}/resource-library/applications/{id}/tags&#39; was removed. | [BREAKING] POST /v1/verify: Endpoint operation &#39;POST /v1/verify&#39; was removed. | [BREAKING] GET /v2/domainTemplates/providers/{provider}/services/{service}: Endpoint operation &#39;GET /v2/domainTemplates/providers/{provider}/services/{service}&#39; was removed. | [BREAKING] GET /v2/provconf/{provider}/{service}/{account}: Endpoint operation &#39;GET /v2/provconf/{provider}/{service}/{account}&#39; was removed. | [BREAKING] GET /v2/{domain}/settings: Endpoint operation &#39;GET /v2/{domain}/settings&#39; was removed. (Docs: https://developers.cloudflare.com/api/)</description>
     </item>
     <item>
       <title>OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-45</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-47</link>
       <guid isPermaLink="false">openai-api-2026-12-13T21:00:02.849Z</guid>
       <pubDate>Sun, 13 Dec 2026 21:00:02 GMT</pubDate>
       <description>[INFO] https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml: Non-JSON spec content hash changed. (Docs: https://platform.openai.com/docs/api-reference)</description>
     </item>
     <item>
       <title>OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-46</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-openai-api-48</link>
       <guid isPermaLink="false">openai-api-2026-12-13T23:02:16.420Z</guid>
       <pubDate>Sun, 13 Dec 2026 23:02:16 GMT</pubDate>
       <description>[INFO] https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml: Non-JSON spec content hash changed. (Docs: https://platform.openai.com/docs/api-reference)</description>
     </item>
     <item>
       <title>Cloudflare API: 0 breaking, 1 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-47</link>
+      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-cloudflare-api-49</link>
       <guid isPermaLink="false">cloudflare-api-2026-12-13T23:02:16.420Z</guid>
       <pubDate>Sun, 13 Dec 2026 23:02:16 GMT</pubDate>
       <description>[NON_BREAKING] GET /accounts/{account_id}/browser-rendering/crawl/{job_id}/records/{record_id}/{format}: New endpoint operation &#39;GET /accounts/{account_id}/browser-rendering/crawl/{job_id}/records/{record_id}/{format}&#39; added. (Docs: https://developers.cloudflare.com/api/)</description>
-    </item>
-    <item>
-      <title>Vercel REST API: 0 breaking, 4 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-48</link>
-      <guid isPermaLink="false">vercel-api-2026-12-12T21:00:01.956Z</guid>
-      <pubDate>Sat, 12 Dec 2026 21:00:01 GMT</pubDate>
-      <description>[NON_BREAKING] GET /v1/microfrontends/groups response:200.groups: Optional/new response property &#39;groups&#39; added. | [NON_BREAKING] GET /v1/microfrontends/groups response:200.maxMicrofrontendsGroupsPerTeam: Optional/new response property &#39;maxMicrofrontendsGroupsPerTeam&#39; added. | [NON_BREAKING] GET /v1/microfrontends/groups response:200.maxMicrofrontendsPerGroup: Optional/new response property &#39;maxMicrofrontendsPerGroup&#39; added. | [NON_BREAKING] POST /v1/storage/stores/integration/direct response:200.store.resourceTokenMetadata: Optional/new response property &#39;resourceTokenMetadata&#39; added. (Docs: https://vercel.com/docs/rest-api)</description>
-    </item>
-    <item>
-      <title>Vercel REST API: 0 breaking, 1 non-breaking change(s)</title>
-      <link>https://marketbrief247-pixel.github.io/openapi-watch/#diff-vercel-api-49</link>
-      <guid isPermaLink="false">vercel-api-2026-12-11T21:00:03.081Z</guid>
-      <pubDate>Fri, 11 Dec 2026 21:00:03 GMT</pubDate>
-      <description>[NON_BREAKING] GET /v1/organizations/{organizationId}/teams (query:billingPlan): Optional parameter &#39;billingPlan&#39; (query) added. (Docs: https://vercel.com/docs/rest-api)</description>
     </item>
   </channel>
 </rss>
