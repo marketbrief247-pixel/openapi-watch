@@ -1,4 +1,4 @@
-const PRO_CHECKOUT_URL = "https://buy.polar.sh/polar_cl_EFBV7sfR2NgpfTnptbOss4zg38AHsuC1gslO01A4GO8";
+const PRO_CHECKOUT_URL = "https://buy.polar.sh/polar_cl_EFBV7sfR2NgpfTnptbOss4zg38AHsuC1gslO01A4GO8?utm_source=ide-ext&utm_medium=dashboard&utm_campaign=openapi-watch";
 const PRIVATE_ONBOARDING_MAILTO =
   "mailto:marketbrief247@gmail.com?subject=OpenAPI%20Watch%20Pro%20Onboarding&body=Polar%20Order%20Email%3A%20%0AOpenAPI%20URL(s)%3A%20%0ASlack%20or%20Discord%20Webhook%20URL%20(kept%20private)%3A%20";
 

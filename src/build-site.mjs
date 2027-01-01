@@ -244,7 +244,7 @@ export function buildSite(options = {}) {
         </ol>
       </div>
       <div class="cta-actions">
-        <a class="cta-btn" href="https://buy.polar.sh/polar_cl_EFBV7sfR2NgpfTnptbOss4zg38AHsuC1gslO01A4GO8" rel="noopener noreferrer">Subscribe to Pro ($19/mo or $99/yr)</a>
+        <a class="cta-btn" href="https://buy.polar.sh/polar_cl_EFBV7sfR2NgpfTnptbOss4zg38AHsuC1gslO01A4GO8?utm_source=github-pages&amp;utm_medium=lp-cta&amp;utm_campaign=openapi-watch" rel="noopener noreferrer">Subscribe to Pro ($19/mo or $99/yr)</a>
         <a class="cta-btn-secondary" href="mailto:marketbrief247@gmail.com?subject=OpenAPI%20Watch%20Pro%20Onboarding&amp;body=Polar%20Order%20Email%3A%20%0AOpenAPI%20URL(s)%3A%20%0ASlack%20or%20Discord%20Webhook%20URL%20(kept%20private)%3A%20">Private Email Setup</a>
         <a class="cta-btn-secondary" href="https://github.com/marketbrief247-pixel/openapi-watch/issues/new?title=Custom+API+Alert+Request" rel="noopener noreferrer">Public Request Form</a>
       </div>

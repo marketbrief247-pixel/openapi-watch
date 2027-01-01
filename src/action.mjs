@@ -4,7 +4,7 @@ import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { diffOpenApiSpecs } from "./diff.mjs";
 
-const PRO_CHECKOUT_URL = "https://buy.polar.sh/polar_cl_EFBV7sfR2NgpfTnptbOss4zg38AHsuC1gslO01A4GO8";
+const PRO_CHECKOUT_URL = "https://buy.polar.sh/polar_cl_EFBV7sfR2NgpfTnptbOss4zg38AHsuC1gslO01A4GO8?utm_source=github-action&utm_medium=ci-summary&utm_campaign=openapi-watch";
 
 function parseBool(value, defaultValue) {
   if (value === undefined || value === null || value === "") return defaultValue;
